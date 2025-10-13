@@ -1,0 +1,19 @@
+# SPDX-FileCopyrightText: 2024 Ludwig Hülk <https://github.com/Ludee> © Reiner Lemoine Institut
+# SPDX-FileCopyrightText: {{ cookiecutter.project_title }} <https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}>
+# SPDX-License-Identifier: CC0-1.0
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+authors:
+  - family-names: "Hülk"
+    given-names: "Ludwig"
+    alias: "Ludee"
+    affiliation: "Reiner Lemoine Institut"
+    orcid: "https://orcid.org/0000-0003-4655-2321"
+title: "{{ cookiecutter.project_title }} ({{ cookiecutter.project_acronym }})"
+type: software
+license: CC0-1.0
+version: 0.1.0
+doi: null
+date-released: 2025-06-27
+url: "https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/"
