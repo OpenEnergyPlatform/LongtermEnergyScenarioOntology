@@ -38,14 +38,14 @@ jobs:
           java -jar robot.jar \
             --catalog src/ontology/catalog-v001.xml \
             merge \
-              --input src/ontology/{{ cookiecutter.project_acronym_lower }}.ttl \
+              --input src/ontology/oto.ttl \
             unmerge \
               --input-iri https://raw.githubusercontent.com/BFO-ontology/BFO/v2.0/bfo.owl \
-              --output build/{{ cookiecutter.project_acronym_lower }}.ttl
+              --output build/oto.ttl
       - name: build documentation
         run: |
           java -jar widoco.jar \
-            -ontFile build/{{ cookiecutter.project_acronym_lower }}.ttl \
+            -ontFile build/oto.ttl \
             -rewriteAll \
             -uniteSections \
             -noPlaceHolderText \
