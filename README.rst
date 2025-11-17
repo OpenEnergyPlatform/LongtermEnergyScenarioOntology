@@ -9,7 +9,7 @@
     :alt: Repo logo
 
 =======================
-{{ cookiecutter.project_title }}
+Long-term Energy Scenario Ontology
 =======================
 
 **A common ontology for ... ToDo **
