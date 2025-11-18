@@ -37,7 +37,7 @@ Long-term Energy Scenario Ontology
 
 Introduction
 ============
-| ToDo
+The Long-term Energy Scenario Ontology provides a standardized vocabulary, definitions, and semantic relationships for describing input parameters, output variables, assumptions, and constraints in long-term (2030-2100) energy system planning studies. It enables consistent classification, comparison, and integration of scenarios across different models and studies, supporting meta-analysis, policy assessment, and knowledge synthesis in energy systems research.
 
 Documentation
 =============
