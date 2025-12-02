@@ -1,8 +1,8 @@
 {
   "github_group": "OpenEnergyPlatform",
-  "project_name": "ClimateEnergyPolicyOntology",
-  "project_title": "Climate and Energy Policy Ontology",
-  "project_acronym": "CEPO",
+  "project_name": "LongtermEnergyScenarioOntology",
+  "project_title": "Long-term Energy Scenario Ontology",
+  "project_acronym": "LESO",
   "project_acronym_lower": "cookiecutter.project_acronym|lower",
   "project_slug": "{{cookiecutter.project_name|lower|replace('-', '_')}}",
   "github_handle": "@Ludee"
