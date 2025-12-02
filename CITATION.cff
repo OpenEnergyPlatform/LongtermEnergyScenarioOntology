@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2024 Ludwig Hülk <https://github.com/Ludee> © Reiner Lemoine Institut
-# SPDX-FileCopyrightText: {{ cookiecutter.project_title }} <https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}>
+# SPDX-FileCopyrightText: Long-term Energy Scenario Ontology (LESO) <https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/>
 # SPDX-License-Identifier: CC0-1.0
 
 cff-version: 1.2.0
@@ -10,10 +10,10 @@ authors:
     alias: "Ludee"
     affiliation: "Reiner Lemoine Institut"
     orcid: "https://orcid.org/0000-0003-4655-2321"
-title: "{{ cookiecutter.project_title }} ({{ cookiecutter.project_acronym }})"
+title: "Long-term Energy Scenario Ontology (LESO)"
 type: software
 license: CC0-1.0
 version: 0.1.0
 doi: null
 date-released: 2025-06-27
-url: "https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/"
+url: "https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/"

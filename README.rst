@@ -61,12 +61,16 @@ Contributors:
     :target: https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/graphs/contributors
     :alt: [contrib.rocks](https://contrib.rocks)
 
-License and Citation
-====================
-| The code of this repository is licensed under the **MIT License** (MIT).
-| See `LICENSE.txt <LICENSE.txt>`_ for rights and obligations.
-| See the *Cite this repository* function or `CITATION.cff <https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/blob/production/CITATION.cff>`_ for citation of this repository.
-| Copyright: `Open Transport Ontology <https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/>`_ | `CC0-1.0 <LICENSE.txt>`_
+License
+=======
+| This repository is **dual-licensed** under `Creative Commons Zero v1.0 Universal (CC0-1.0) <https://creativecommons.org/publicdomain/zero/1.0/legalcode>`_ or `MIT License (MIT) <https://opensource.org/license/mit>`_.
+| You can choose between one of them if you use this work.
+| See `LICENSE-CC0.txt <LICENSE-CC0.txt>`_ and `LICENSE-MIT.txt <LICENSE-MIT.txt>`_ for rights and obligations.
+| Copyright: `Long-term Energy Scenario Ontology <https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/>`_ | `CC0-1.0 <http://creativecommons.org/publicdomain/zero/1.0/>`_ OR `MIT <https://opensource.org/license/mit>`_
+
+Citation
+========
+| For **scientific citation** of this ontology, please refer to the `CITATION.cff <https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/blob/production/CITATION.cff>`_ file.
 
 
 .. |badge_license_CC0| image:: https://img.shields.io/badge/License-CC0%201.0-green.svg

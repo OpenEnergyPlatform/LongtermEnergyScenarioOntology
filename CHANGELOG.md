@@ -1,6 +1,6 @@
 <!--
 SPDX-FileCopyrightText: 2024 Ludwig Hülk <https://github.com/Ludee> © Reiner Lemoine Institut
-SPDX-FileCopyrightText: {{ cookiecutter.project_title }} <https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/>
+SPDX-FileCopyrightText: Long-term Energy Scenario Ontology (LESO) <https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/>
 SPDX-License-Identifier: CC0-1.0
 -->
 
@@ -35,4 +35,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - GitHub repository
 - .gitignore
-- LICENSE (CC0-1.0 License)
+- LICENSES (CC0-1.0 License OR MIT)
