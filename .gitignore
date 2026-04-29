@@ -1,2 +1,7 @@
-build/
+﻿build/
 .idea/
+src/ontology/leso-edit.owl
+src/ontology/leso-full.owl
+src/ontology/leso-protege-view.owl
+src/ontology/modules/leso-transport.owl
+
