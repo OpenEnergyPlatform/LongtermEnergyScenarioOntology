@@ -1,0 +1,1260 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://openenergyplatform.org/ontology/leso/"
+     xml:base="https://openenergyplatform.org/ontology/leso/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:dct="http://purl.org/dc/terms/"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:oeo="https://openenergyplatform.org/ontology/oeo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:leso="https://openenergyplatform.org/ontology/leso/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
+    <owl:Ontology rdf:about="https://openenergyplatform.org/ontology/leso/">
+        <owl:versionIRI rdf:resource="https://openenergyplatform.org/ontology/leso/releases/0.1.0/leso-edit.omn"/>
+        <owl:imports rdf:resource="https://openenergyplatform.org/ontology/leso/modules/transport/"/>
+        <owl:imports rdf:resource="https://openenergyplatform.org/ontology/oeo/"/>
+        <dc:description>LESO is an application ontology for representing terms used in long-term energy scenario studies. It imports OEO and extends it with study-specific classes that are not intended for immediate inclusion in OEO.</dc:description>
+        <dct:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/"/>
+        <dct:title>Long-term Energy Scenario Ontology</dct:title>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000118 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000118"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000119 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000119"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#comment -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#comment"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#label -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#label"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000051 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000051"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0000057 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000057"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0000087 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000087"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0000091 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000091"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000529 -->
+
+    <owl:ObjectProperty rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000529"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000530 -->
+
+    <owl:ObjectProperty rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000530"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000532 -->
+
+    <owl:ObjectProperty rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000533 -->
+
+    <owl:ObjectProperty rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00010234 -->
+
+    <owl:ObjectProperty rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00010234"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00240025 -->
+
+    <owl:ObjectProperty rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240025"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000015 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000015"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000023 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000023"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000001 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000001">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240003"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                        <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240032"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240003"/>
+        <obo:IAO_0000115 xml:lang="en">Metal production is a production process that has a metal as physical output.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">metal production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000004 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000004">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000001"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240034"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Steel production is metal production that has steel as physical output.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">steel production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000005 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000005">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000004"/>
+        <obo:IAO_0000115 xml:lang="en">Primary steel production is steel production based predominantly on virgin iron-bearing raw materials or intermediate iron products produced from virgin iron-bearing raw materials.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">primary steel production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000006 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000006">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000004"/>
+        <obo:IAO_0000115 xml:lang="en">Secondary steel production is steel production based predominantly on recycled steel feedstocks such as steel scrap.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">secondary steel production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000007 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000007">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000005"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000015"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000016"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010218"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Blast furnace-basic oxygen furnace steel production is primary steel production in which iron ore and metallurgical coke are used to produce steel via a blast furnace and basic oxygen furnace route.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">BF-BOF steel production</obo:IAO_0000118>
+        <rdfs:comment xml:lang="en">This class intentionally represents the combined route as one production process for scenario annotation, rather than separately modeling blast furnace iron production and basic oxygen furnace steelmaking.</rdfs:comment>
+        <rdfs:label xml:lang="en">blast furnace-basic oxygen furnace steel production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000008 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000008">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000001"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000015"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000017"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Direct reduction iron production is metal production in which iron ore is reduced to direct reduced iron.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">The reducing energy carrier, such as hydrogen or natural gas, should be represented at the data level unless a scenario requires process-specific subclasses.</rdfs:comment>
+        <rdfs:label xml:lang="en">direct reduction iron production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000009 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000009">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000004"/>
+        <obo:IAO_0000115 xml:lang="en">Electric arc furnace steel production is steel production in which steel is produced using an electric arc furnace.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">EAF steel production</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">electric arc furnace steel production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000010 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000010">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000005"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000017"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010234"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000139"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Direct reduced iron-electric arc furnace steel production is primary steel production in which direct reduced iron is used as an input to electric arc furnace steel production.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">DRI-EAF steel production</obo:IAO_0000118>
+        <rdfs:comment xml:lang="en">Steel scrap can be represented as an additional input at the data level if the scenario reports a mixed DRI and scrap charge.</rdfs:comment>
+        <rdfs:label xml:lang="en">direct reduced iron-electric arc furnace steel production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000011 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000011">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000006"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000019"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010234"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000139"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Scrap-electric arc furnace steel production is secondary steel production in which steel scrap is used as an input to electric arc furnace steel production.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">scrap-EAF steel production</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">scrap-electric arc furnace steel production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000012 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000012">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000001"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000048"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Aluminium production is metal production that has aluminium as physical output.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">aluminium production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000013 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000013">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000012"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010234"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000139"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Primary aluminium production is aluminium production based predominantly on virgin aluminium-bearing raw materials.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">primary aluminium production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000014 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000014">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000012"/>
+        <obo:IAO_0000115 xml:lang="en">Secondary aluminium production is aluminium production based predominantly on recycled aluminium feedstocks.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">secondary aluminium production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000015 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000015">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240030"/>
+        <obo:IAO_0000115 xml:lang="en">Iron ore is a mineral portion of matter that contains iron-bearing minerals and is used as a raw material for iron and steel production.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">iron ore</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000016 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000016">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000331"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000091"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000097"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000091"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00140076"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000529"/>
+                <owl:hasValue rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000390"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Metallurgical coke is a solid carbon-rich portion of matter produced from coal and used as a fuel and reducing agent in metallurgical processes.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">coke</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">metallurgical coke</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000017 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000017">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240032"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000529"/>
+                <owl:hasValue rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000390"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Direct reduced iron is a solid metal portion of matter produced by reducing iron ore without melting it.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">DRI</obo:IAO_0000118>
+        <rdfs:comment xml:lang="en">Keeping direct reduced iron as a material class allows scenario data to distinguish locally produced DRI from imported DRI in energy balances.</rdfs:comment>
+        <rdfs:label xml:lang="en">direct reduced iron</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000018 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000018">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000331"/>
+        <obo:IAO_0000115 xml:lang="en">Scrap is a portion of matter consisting of recovered or discarded material that can be used as a feedstock for recycling or secondary production.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">Scrap is not modeled as only waste, because in scenario data it can also function as a traded secondary raw material.</rdfs:comment>
+        <rdfs:label xml:lang="en">scrap</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000019 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000019">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000018"/>
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240034"/>
+        <obo:IAO_0000115 xml:lang="en">Steel scrap is scrap that consists predominantly of steel.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">steel scrap</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000020 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000020">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000332"/>
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010214"/>
+        <obo:IAO_0000115 xml:lang="en">Traditional biomass is biomass that aggregates wood fuels, agricultural by-products, and dung that are used as a fuel for heating and cooking.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">traditional</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">traditional biomass</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000021 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000021">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000061"/>
+        <obo:IAO_0000115 xml:lang="en">A building is an artificial object that has walls and a roof and is designed to provide indoor space for human activities, storage, or technical functions.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">This class is included because OEO does not currently provide a general building class. It is kept broad enough for scenario variables that distinguish building efficiency categories.</rdfs:comment>
+        <rdfs:label xml:lang="en">building</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000022 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000022">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000023"/>
+        <obo:IAO_0000115 xml:lang="en">A building energy efficiency role is a role borne by a building in a scenario classification according to its energy efficiency relative to other buildings in the same study context.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">The exact threshold for high, medium, or low efficiency should be specified in the scenario study rather than encoded as a universal OWL axiom.</rdfs:comment>
+        <rdfs:label xml:lang="en">building energy efficiency role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000023 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000023">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000022"/>
+        <obo:IAO_0000115 xml:lang="en">A high building energy efficiency role is a building energy efficiency role assigned to a building classified as high-efficiency within a scenario study.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">high building energy efficiency role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000024 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000024">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000022"/>
+        <obo:IAO_0000115 xml:lang="en">A medium building energy efficiency role is a building energy efficiency role assigned to a building classified as medium-efficiency within a scenario study.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">medium building energy efficiency role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000025 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000025">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000022"/>
+        <obo:IAO_0000115 xml:lang="en">A low building energy efficiency role is a building energy efficiency role assigned to a building classified as low-efficiency within a scenario study.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">low building energy efficiency role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000026 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000026">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000021"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000023"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A high-efficiency building is a building that has a high building energy efficiency role in a scenario study.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">high-efficiency building</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000027 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000027">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000021"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000024"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A medium-efficiency building is a building that has a medium building energy efficiency role in a scenario study.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">medium-efficiency building</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000028 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000028">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000021"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000025"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A low-efficiency building is a building that has a low building energy efficiency role in a scenario study.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">low-efficiency building</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000029 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000029">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00020039"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">An energy carrier switch is a process in which the energy carrier used to provide a specified energy service or to perform a specified production activity is replaced by a different energy carrier.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">fuel switch</obo:IAO_0000118>
+        <rdfs:comment xml:lang="en">This class uses a deliberately weak participant axiom. The before-and-after energy carriers of a switch should be represented in scenario data rather than by a universal cardinality restriction in LESO.</rdfs:comment>
+        <rdfs:label xml:lang="en">energy carrier switch</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000030 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000030">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240027"/>
+        <obo:IAO_0000115 xml:lang="en">Olefins are chemical substances that are unsaturated hydrocarbons containing at least one carbon-carbon double bond.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">olefines</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">olefins</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000031 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000031">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240027"/>
+        <obo:IAO_0000115 xml:lang="en">Aromatics are chemical substances containing aromatic ring structures.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">aromatics</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000032 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000032">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240003"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010484"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000030"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Methanol-to-olefins production is a production process in which methanol is used as an input to produce olefins.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">MTO</obo:IAO_0000118>
+        <rdfs:comment xml:lang="en">This class is modeled as a production process because LESO uses it to annotate industrial production routes and scenario investment categories rather than reaction chemistry.</rdfs:comment>
+        <rdfs:label xml:lang="en">methanol-to-olefins production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000033 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000033">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240003"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010484"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000031"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Methanol-to-aromatics production is a production process in which methanol is used as an input to produce aromatics.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">MTA</obo:IAO_0000118>
+        <rdfs:comment xml:lang="en">This class is modeled as a production process because LESO uses it to annotate industrial production routes and scenario investment categories rather than reaction chemistry.</rdfs:comment>
+        <rdfs:label xml:lang="en">methanol-to-aromatics production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000034 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000034">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000331"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000042"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Plastic waste is a portion of matter consisting of discarded plastic material after primary use.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">plastic waste</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000035 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000035">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00360001"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000034"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Plastic waste recycling is recycling that has plastic waste as physical input.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">plastic waste recycling</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000036 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000036">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000035"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240027"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000037"/>
+        <obo:IAO_0000115 xml:lang="en">Chemical recycling of plastic waste is plastic waste recycling in which chemical reactions are used to convert plastic waste into chemical substances or chemical feedstocks.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">chemical recycling of plastic waste</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000037 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000037">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000035"/>
+        <obo:IAO_0000115 xml:lang="en">Mechanical recycling of plastic waste is plastic waste recycling in which plastic waste is processed mechanically without intentionally changing the polymer structure by chemical reaction.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">mechanical recycling of plastic waste</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000038 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000038">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010248"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00020074"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Steam generation and distribution is a process that includes generating steam and distributing it for use in industrial or energy-related activities.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">This is modeled as a process rather than an energy service demand, because scenario variables using this phrase usually denote an activity or end-use process category.</rdfs:comment>
+        <rdfs:label xml:lang="en">steam generation and distribution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000039 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000039">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000210"/>
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00310008"/>
+        <obo:IAO_0000115 xml:lang="en">An industrial furnace is a heater or heat generating unit used in industrial production to provide high-temperature heat to materials or process streams.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">This is modeled as an artificial object rather than a process. Specific furnace operation can be represented separately as a process if needed.</rdfs:comment>
+        <rdfs:label xml:lang="en">industrial furnace</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000040 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000040">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00140101"/>
+        <obo:IAO_0000115 xml:lang="en">Space heating is a heat transfer process that provides thermal energy to indoor spaces in order to maintain or raise indoor temperature.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">This represents the general process or end-use category, not a demand quantity. A separate space heating demand class can be added under energy service demand if needed.</rdfs:comment>
+        <rdfs:label xml:lang="en">space heating</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000041 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000041">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240031"/>
+        <obo:IAO_0000115 xml:lang="en">Cement clinker is a non-metallic mineral consisting of sintered mineral nodules produced in cement manufacture and used as an intermediate material in the production of cement and other hydraulic binders.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">Zementklinker</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">cement clinker</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000042 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000042">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240031"/>
+        <obo:IAO_0000115 xml:lang="en">A hydraulic binder is a non-metallic mineral that reacts with water and hardens by hydration, thereby binding other materials together.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">Bindemittel</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="en">hydraulic binders</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">hydraulic binder</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000043 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000043">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240031"/>
+        <obo:IAO_0000115 xml:lang="en">Glass is a non-metallic mineral consisting of an amorphous inorganic material, typically produced by melting silica-based raw materials and cooling them without crystallization.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">Glas</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">glass</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000044 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000044">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240031"/>
+        <obo:IAO_0000115 xml:lang="en">Calcium oxide is a non-metallic mineral consisting of CaO, typically produced by calcination of limestone and used in industrial processes and construction materials.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">Branntkalk</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="de">Kalk</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="en">quicklime</obo:IAO_0000118>
+        <rdfs:comment xml:lang="en">The German label Kalk can be ambiguous. In this ontology class it means Branntkalk, i.e. calcium oxide.</rdfs:comment>
+        <rdfs:label xml:lang="en">calcium oxide</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000045 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000045">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010316"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00140159"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000091"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000097"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000091"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00140076"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000530"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00030002"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240025"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00010315"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000529"/>
+                <owl:hasValue rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000256"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Petroleum naphtha is a mineral oil product consisting of an intermediate hydrocarbon liquid stream derived from the refining of crude oil.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">naphtha</obo:IAO_0000118>
+        <obo:IAO_0000119 rdf:resource="https://en.wikipedia.org/wiki/Petroleum_naphtha"/>
+        <rdfs:label xml:lang="en">petroleum naphtha</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000046 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000046">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00140033"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000532"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000045"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000030"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Steam cracking is a chemical reaction in which hydrocarbons such as petroleum naphtha are thermally cracked in the presence of steam to produce lighter hydrocarbons, especially olefins.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">This is modeled under chemical reaction rather than mineral oil refining process because the main outputs are petrochemical feedstocks rather than mineral oil products.</rdfs:comment>
+        <rdfs:label xml:lang="en">steam cracking</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000047 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000047">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000331"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000529"/>
+                <owl:hasValue rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000182"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Chlorine is a portion of matter with the chemical formula Cl2. It has a gaseous normal state of matter.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">Cl2</obo:IAO_0000118>
+        <obo:IAO_0000119 rdf:resource="https://en.wikipedia.org/wiki/Chlorine"/>
+        <rdfs:label xml:lang="en">chlorine</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000048 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000048">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240032"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000529"/>
+                <owl:hasValue rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000390"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Aluminium is a solid metal portion of matter consisting predominantly of aluminium.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">aluminum</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">aluminium</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000075 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000075">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240003"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                        <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240031"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240003"/>
+        <obo:IAO_0000115 xml:lang="en">Non-metallic mineral production is a production process that has a non-metallic mineral as physical output.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">non-metallic mineral production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000076 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000076">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000075"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240029"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Cement production is non-metallic mineral production that has cement as physical output.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">cement production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000077 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000077">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000075"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000043"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Glass production is non-metallic mineral production that has glass as physical output.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">glass production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000078 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000078">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000075"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/leso/LESO_00000044"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Calcium oxide production is non-metallic mineral production that has calcium oxide as physical output.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">calcium oxide production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/leso/LESO_00000079 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/leso/LESO_00000079">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240003"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000533"/>
+                <owl:someValuesFrom rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00240028"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">Pulp and paper production is a production process representing the industrial production of pulp, paper, or both as an aggregated reporting category used in scenario studies.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">This class is modeled as an aggregate LESO production category for harmonising scenario variables. It uses paper as output anchor because OEO currently provides a paper class but no corresponding pulp class in LESO.</rdfs:comment>
+        <rdfs:label xml:lang="en">pulp and paper production</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000001 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000001"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000042 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000042"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000061 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000061"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000097 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000097"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000139 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000139"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000210 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000210"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000331 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000331"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000332 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000332"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00010214 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00010214"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00010218 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00010218"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00010248 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00010248"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00010315 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00010315"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00010316 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00010316"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00010484 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00010484"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00020039 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00020039"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00020074 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00020074"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00030002 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00030002"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00140033 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00140033"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00140076 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00140076"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00140101 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00140101"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00140159 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00140159"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00240003 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240003"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00240027 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240027"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00240028 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240028"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00240029 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240029"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00240030 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240030"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00240031 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240031"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00240032 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240032"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00240034 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00240034"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00310008 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00310008"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00360001 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00360001"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000182 -->
+
+    <owl:NamedIndividual rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000182"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000256 -->
+
+    <owl:NamedIndividual rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000256"/>
+    
+
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00000390 -->
+
+    <owl:NamedIndividual rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00000390"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
+

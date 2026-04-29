@@ -1,0 +1,369 @@
+Prefix: dc: <http://purl.org/dc/elements/1.1/>
+Prefix: dct: <http://purl.org/dc/terms/>
+Prefix: obo: <http://purl.obolibrary.org/obo/>
+Prefix: oeo: <https://openenergyplatform.org/ontology/oeo/>
+Prefix: leso: <https://openenergyplatform.org/ontology/leso/>
+Prefix: oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+Prefix: owl: <http://www.w3.org/2002/07/owl#>
+Prefix: rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
+
+
+Ontology: <https://openenergyplatform.org/ontology/leso/modules/transport/>
+<https://openenergyplatform.org/ontology/leso/releases/0.1.0/modules/leso-transport.omn>
+
+Import: <https://openenergyplatform.org/ontology/oeo/>
+
+Annotations:
+    dct:title "LESO transport module",
+    dc:description "The LESO transport module contains transport-sector categories used for harmonising long-term energy scenario variables. The classes in this module are LESO-specific unless later moved to OEO.",
+    dct:license <http://creativecommons.org/publicdomain/zero/1.0/>
+
+
+AnnotationProperty: dc:description
+
+
+AnnotationProperty: dct:license
+
+
+AnnotationProperty: dct:title
+
+
+Class: leso:LESO_00000049
+
+    Annotations:
+        rdfs:label "vehicle category role"@en,
+        obo:IAO_0000115 "A vehicle category role is a role borne by a vehicle when it is represented in scenario data as belonging to a vehicle reporting category based on use, size segment, or gross vehicle weight."@en,
+        rdfs:comment "This role hierarchy is used to harmonise scenario and model result categories. It intentionally avoids replacing OEO vehicle classes or OEO drivetrain-specific vehicle classes."@en
+
+    SubClassOf:
+        obo:BFO_0000023,
+        obo:RO_0000081 some oeo:OEO_00010023
+
+
+Class: leso:LESO_00000050
+
+    Annotations:
+        rdfs:label "passenger car segment role"@en,
+        obo:IAO_0000115 "A passenger car segment role is a vehicle category role borne by a car when it is represented in scenario data as belonging to a passenger car size segment."@en,
+        rdfs:comment "Passenger car segments in LESO are reporting categories for scenario harmonisation and are not defined here by exact physical dimensions."@en
+
+    SubClassOf:
+        leso:LESO_00000049,
+        obo:RO_0000081 some oeo:OEO_00010276
+
+
+Class: leso:LESO_00000051
+
+    Annotations:
+        rdfs:label "compact car segment role"@en,
+        obo:IAO_0000115 "A compact car segment role is a passenger car segment role borne by a car when it is represented in scenario data as belonging to a compact car category."@en,
+        oboInOwl:hasExactSynonym "Compact Car"@en
+
+    SubClassOf:
+        leso:LESO_00000050
+
+
+Class: leso:LESO_00000052
+
+    Annotations:
+        rdfs:label "midsize car segment role"@en,
+        obo:IAO_0000115 "A midsize car segment role is a passenger car segment role borne by a car when it is represented in scenario data as belonging to a midsize car category."@en,
+        oboInOwl:hasExactSynonym "Midsize Car"@en
+
+    SubClassOf:
+        leso:LESO_00000050
+
+
+Class: leso:LESO_00000053
+
+    Annotations:
+        rdfs:label "large car and SUV segment role"@en,
+        obo:IAO_0000115 "A large car and SUV segment role is a passenger car segment role borne by a car when it is represented in scenario data as belonging to an aggregated large-car-and-SUV category."@en,
+        rdfs:comment "This class keeps the source aggregation 'Large Car and SUV' intact. It should not be interpreted as asserting that all SUVs are cars in a stricter vehicle taxonomy."@en,
+        oboInOwl:hasExactSynonym "Large Car and SUV"@en
+
+    SubClassOf:
+        leso:LESO_00000050
+
+
+Class: leso:LESO_00000054
+
+    Annotations:
+        rdfs:label "commercial vehicle category role"@en,
+        obo:IAO_0000115 "A commercial vehicle category role is a vehicle category role borne by a motorised road vehicle when it is represented in scenario data as belonging to a commercial vehicle category."@en,
+        rdfs:comment "Commercial vehicle categories in this module are reporting categories for harmonising scenario data and are mainly distinguished by gross vehicle weight."@en
+
+    SubClassOf:
+        leso:LESO_00000049,
+        obo:RO_0000081 some oeo:OEO_00010275
+
+
+Class: leso:LESO_00000055
+
+    Annotations:
+        rdfs:label "light commercial vehicle role"@en,
+        obo:IAO_0000115 "A light commercial vehicle role is a commercial vehicle category role borne by a motorised road vehicle represented as a light commercial vehicle in scenario data, corresponding in LESO to a commercial vehicle with a gross vehicle weight not above 3.5 t."@en,
+        obo:IAO_0000119 "https://en.wikipedia.org/wiki/Light_commercial_vehicle"@en,
+        rdfs:comment "This class is used as the canonical LESO role for the source categories 'Truck (0-3.5t)', 'Leichtes Nutzfahrzeug (<3,5t zGG)', and 'Leichte Nutzfahrzeuge (<3,5t zGG)', rather than creating a separate equivalent class for each label."@en,
+        oboInOwl:hasExactSynonym "truck up to 3.5 t gross vehicle weight role"@en,
+        oboInOwl:hasExactSynonym "Truck (0-3.5t)"@en,
+        oboInOwl:hasExactSynonym "Leichtes Nutzfahrzeug (<3,5t zGG)"@de,
+        oboInOwl:hasExactSynonym "Leichte Nutzfahrzeuge (<3,5t zGG)"@de
+
+    SubClassOf:
+        leso:LESO_00000054
+
+
+Class: leso:LESO_00000056
+
+    Annotations:
+        rdfs:label "heavy commercial vehicle role"@en,
+        obo:IAO_0000115 "A heavy commercial vehicle role is a commercial vehicle category role borne by a motorised road vehicle represented as a heavy commercial vehicle in scenario data, corresponding in LESO to a commercial vehicle with a gross vehicle weight above 3.5 t."@en,
+        rdfs:comment "This role is the upper category for heavier truck reporting categories. The source label 'Tractor Truck' is not represented as a LESO class because its model-specific meaning is currently unclear."@en,
+        oboInOwl:hasExactSynonym "truck above 3.5 t gross vehicle weight role"@en,
+        oboInOwl:hasExactSynonym "Lkw (>3,5t zGG)"@de,
+        oboInOwl:hasExactSynonym "Schweres Nutzfahrzeug (>3,5t zGG)"@de,
+        oboInOwl:hasExactSynonym "Schwere Nutzfahrzeuge"@de
+
+    SubClassOf:
+        leso:LESO_00000054
+
+
+Class: leso:LESO_00000057
+
+    Annotations:
+        rdfs:label "truck 12 t gross vehicle weight role"@en,
+        obo:IAO_0000115 "A truck 12 t gross vehicle weight role is a heavy commercial vehicle role borne by a truck when it is represented in scenario data as belonging to a 12 t gross vehicle weight truck category."@en,
+        rdfs:comment "This class follows the source category 'Truck (12t)'. It is modeled as a scenario reporting category rather than as an exact measured mass quality."@en,
+        oboInOwl:hasExactSynonym "Truck (12t)"@en
+
+    SubClassOf:
+        leso:LESO_00000056
+
+
+Class: leso:LESO_00000058
+
+    Annotations:
+        rdfs:label "truck above 12 t gross vehicle weight role"@en,
+        obo:IAO_0000115 "A truck above 12 t gross vehicle weight role is a heavy commercial vehicle role borne by a truck when it is represented in scenario data as belonging to a truck category above 12 t gross vehicle weight."@en,
+        rdfs:comment "This class is used to harmonise source categories that identify trucks above the 12 t gross vehicle weight threshold."@en,
+        oboInOwl:hasExactSynonym "Truck (12t+)"@en,
+        oboInOwl:hasExactSynonym "Lkw (>12t zGG)"@de
+
+    SubClassOf:
+        leso:LESO_00000056
+
+
+Class: leso:LESO_00000059
+
+    Annotations:
+        rdfs:label "domestic transport"@en,
+        obo:IAO_0000118 "national transport"@en,
+        obo:IAO_0000118 "nationaler Verkehr"@de,
+        obo:IAO_0000115 "Domestic transport is transport that starts and ends within the same country and is represented as domestic or national transport in scenario data."@en,
+        rdfs:comment "LESO uses 'domestic' as the canonical label because OEO and IPCC CRF sector terms use domestic/international distinctions. Source labels using 'national' are mapped here."@en
+
+    SubClassOf:
+        oeo:OEO_00140003
+
+
+Class: leso:LESO_00000060
+
+    Annotations:
+        rdfs:label "aviation transport"@en,
+        obo:IAO_0000118 "air transport"@en,
+        obo:IAO_0000118 "Luftverkehr"@de,
+        obo:IAO_0000115 "Aviation transport is transport in which an aircraft participates as the vehicle."@en,
+        rdfs:comment "This class represents a transport process category for scenario variables. It should not be confused with CRF aviation sector individuals, which are emissions inventory sector categories."@en
+
+    SubClassOf:
+        oeo:OEO_00140003,
+        obo:RO_0000057 some oeo:OEO_00010292
+
+
+Class: leso:LESO_00000061
+
+    Annotations:
+        rdfs:label "rail transport"@en,
+        obo:IAO_0000118 "Schienenverkehr"@de,
+        obo:IAO_0000115 "Rail transport is transport in which a train participates as the vehicle."@en,
+        rdfs:comment "This class represents a transport process category for scenario variables. It should not be confused with CRF railway sector individuals, which are emissions inventory sector categories."@en
+
+    SubClassOf:
+        oeo:OEO_00140003,
+        obo:RO_0000057 some oeo:OEO_00010280
+
+
+Class: leso:LESO_00000062
+
+    Annotations:
+        rdfs:label "road transport"@en,
+        obo:IAO_0000118 "Straßenverkehr"@de,
+        obo:IAO_0000115 "Road transport is transport in which a road vehicle participates as the vehicle."@en,
+        rdfs:comment "This class represents a transport process category for scenario variables. It should not be confused with CRF road transportation sector individuals, which are emissions inventory sector categories."@en,
+        oboInOwl:hasExactSynonym "Straßenverkehr"@de
+
+    SubClassOf:
+        oeo:OEO_00140003,
+        obo:RO_0000057 some oeo:OEO_00010274
+
+
+Class: leso:LESO_00000063
+
+    Annotations:
+        rdfs:label "domestic aviation transport"@en,
+        obo:IAO_0000118 "national aviation transport"@en,
+        obo:IAO_0000115 "Domestic aviation transport is aviation transport that starts and ends within the same country and is represented as domestic or national aviation transport in scenario data."@en,
+        oboInOwl:hasExactSynonym "Luftverkehr (national)"@de,
+        oboInOwl:hasExactSynonym "Luftverkehr national"@de
+
+    SubClassOf:
+        leso:LESO_00000059,
+        leso:LESO_00000060
+
+
+Class: leso:LESO_00000064
+
+    Annotations:
+        rdfs:label "international aviation transport"@en,
+        obo:IAO_0000115 "International aviation transport is aviation transport between different countries or within the same country via another country."@en,
+        oboInOwl:hasExactSynonym "Luftverkehr international"@de
+
+    SubClassOf:
+        leso:LESO_00000060,
+        oeo:OEO_00140004
+
+
+Class: leso:LESO_00000065
+
+    Annotations:
+        rdfs:label "domestic aviation passenger transport"@en,
+        obo:IAO_0000118 "national aviation passenger transport"@en,
+        obo:IAO_0000115 "Domestic aviation passenger transport is domestic aviation transport in which people are moved in a vehicle from one place to another."@en,
+        oboInOwl:hasExactSynonym "Luftverkehr Personen (national)"@de,
+        oboInOwl:hasExactSynonym "Luftverkehr Personen national"@de
+
+    SubClassOf:
+        leso:LESO_00000063,
+        oeo:OEO_00010263
+
+
+Class: leso:LESO_00000066
+
+    Annotations:
+        rdfs:label "domestic aviation freight transport"@en,
+        obo:IAO_0000118 "national aviation freight transport"@en,
+        obo:IAO_0000115 "Domestic aviation freight transport is domestic aviation transport in which goods are moved from one place to another."@en,
+        oboInOwl:hasExactSynonym "Luftfracht (national)"@de,
+        oboInOwl:hasExactSynonym "Luftfracht national"@de
+
+    SubClassOf:
+        leso:LESO_00000063,
+        oeo:OEO_00140005
+
+
+Class: leso:LESO_00000067
+
+    Annotations:
+        rdfs:label "international aviation freight transport"@en,
+        obo:IAO_0000115 "International aviation freight transport is international aviation transport in which goods are moved from one place to another."@en,
+        oboInOwl:hasExactSynonym "Luftfracht international"@de
+
+    SubClassOf:
+        leso:LESO_00000064,
+        oeo:OEO_00140005
+
+
+Class: leso:LESO_00000068
+
+    Annotations:
+        rdfs:label "rail passenger transport"@en,
+        obo:IAO_0000115 "Rail passenger transport is rail transport in which people are moved in a vehicle from one place to another."@en,
+        oboInOwl:hasExactSynonym "Schienenpersonenverkehr"@de
+
+    SubClassOf:
+        leso:LESO_00000061,
+        oeo:OEO_00010263,
+        oeo:OEO_00140007
+
+
+Class: leso:LESO_00000069
+
+    Annotations:
+        rdfs:label "rail freight transport"@en,
+        obo:IAO_0000115 "Rail freight transport is rail transport in which goods are moved from one place to another."@en,
+        oboInOwl:hasExactSynonym "Schienengüterverkehr"@de
+
+    SubClassOf:
+        leso:LESO_00000061,
+        oeo:OEO_00140005
+
+
+Class: leso:LESO_00000070
+
+    Annotations:
+        rdfs:label "road freight transport"@en,
+        obo:IAO_0000115 "Road freight transport is road transport in which goods are moved from one place to another."@en,
+        oboInOwl:hasExactSynonym "Straßengüterverkehr"@de
+
+    SubClassOf:
+        leso:LESO_00000062,
+        oeo:OEO_00140005
+
+
+Class: leso:LESO_00000071
+
+    Annotations:
+        rdfs:label "non-motorised transport"@en,
+        obo:IAO_0000118 "non-motorized transport"@en,
+        obo:IAO_0000115 "Non-motorised transport is transport in which people move without using a motorised vehicle, such as by walking or bicycle."@en,
+        rdfs:comment "This class is used to harmonise the source categories 'Rad, Fuß', 'Nichtmotorisierter Verkehr', and IAMC 'Bicycle and Walking'. It is not asserted as passenger transport because walking is not transport in a vehicle."@en,
+        oboInOwl:hasExactSynonym "Bicycle and Walking"@en,
+        oboInOwl:hasExactSynonym "Nichtmotorisierter Verkehr"@de,
+        oboInOwl:hasExactSynonym "Rad, Fuß"@de
+
+    SubClassOf:
+        oeo:OEO_00140003
+
+
+Class: leso:LESO_00000072
+
+    Annotations:
+        rdfs:label "motorised individual transport"@en,
+        obo:IAO_0000118 "motorized individual transport"@en,
+        obo:IAO_0000115 "Motorised individual transport is private transport in which people use a car for movement."@en,
+        rdfs:comment "LESO treats the source labels 'MIV' and 'MIV (Pkw + Kraftrad)' as the same transport-mode category. Motorcycles are included in the source label but are not represented in the axiom because the current OEO import does not provide a suitable motorcycle class."@en,
+        oboInOwl:hasExactSynonym "MIV"@de,
+        oboInOwl:hasExactSynonym "MIV (Pkw + Kraftrad)"@de
+
+    SubClassOf:
+        oeo:OEO_00140006,
+        obo:RO_0000057 some oeo:OEO_00010276
+
+
+Class: leso:LESO_00000073
+
+    Annotations:
+        rdfs:label "public road transport"@en,
+        obo:IAO_0000115 "Public road transport is public transport in which a road vehicle participates as the vehicle."@en,
+        oboInOwl:hasExactSynonym "Öffentlicher Straßenverkehr"@de
+
+    SubClassOf:
+        leso:LESO_00000062,
+        oeo:OEO_00140007
+
+
+Class: leso:LESO_00000074
+
+    Annotations:
+        rdfs:label "ride-sharing and pooling"@en,
+        obo:IAO_0000118 "ride-sharing and ride-pooling"@en,
+        obo:IAO_0000115 "Ride-sharing and pooling is passenger transport in which multiple passengers share a road vehicle for a trip or part of a trip."@en,
+        rdfs:comment "This class is not asserted as public transport or private transport because the source category can cover both informal carpooling and pooled ride-hailing services."@en,
+        oboInOwl:hasExactSynonym "Ride-Sharing und -Pooling"@de
+
+    SubClassOf:
+        leso:LESO_00000062,
+        oeo:OEO_00010263
