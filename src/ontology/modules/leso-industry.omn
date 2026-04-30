@@ -1,0 +1,600 @@
+Prefix: dc: <http://purl.org/dc/elements/1.1/>
+Prefix: dct: <http://purl.org/dc/terms/>
+Prefix: leso: <https://openenergyplatform.org/ontology/leso/>
+Prefix: obo: <http://purl.obolibrary.org/obo/>
+Prefix: oeo: <https://openenergyplatform.org/ontology/oeo/>
+Prefix: owl: <http://www.w3.org/2002/07/owl#>
+Prefix: rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
+
+
+Ontology: <https://openenergyplatform.org/ontology/leso/modules/industry/>
+<https://openenergyplatform.org/ontology/leso/releases/0.1.0/modules/leso-industry.omn>
+
+Import: <https://openenergyplatform.org/ontology/oeo/>
+
+Annotations:
+    dct:title "LESO industry module",
+    dc:description "The LESO industry module contains industry-sector categories used for harmonising long-term energy scenario variables. The classes in this module are LESO-specific unless later moved to OEO.",
+    dct:license <http://creativecommons.org/publicdomain/zero/1.0/>
+
+
+AnnotationProperty: dc:description
+
+
+AnnotationProperty: dct:license
+
+
+AnnotationProperty: dct:title
+
+
+AnnotationProperty: obo:IAO_0000115
+
+
+AnnotationProperty: obo:IAO_0000118
+
+
+AnnotationProperty: obo:IAO_0000119
+
+
+AnnotationProperty: rdfs:comment
+
+
+AnnotationProperty: rdfs:label
+
+
+Datatype: rdf:PlainLiteral
+
+
+ObjectProperty: obo:BFO_0000051
+
+
+ObjectProperty: obo:RO_0000057
+
+
+ObjectProperty: obo:RO_0000087
+
+
+ObjectProperty: obo:RO_0000091
+
+
+ObjectProperty: oeo:OEO_00000529
+
+
+ObjectProperty: oeo:OEO_00000530
+
+
+ObjectProperty: oeo:OEO_00000532
+
+
+ObjectProperty: oeo:OEO_00000533
+
+
+ObjectProperty: oeo:OEO_00010234
+
+
+ObjectProperty: oeo:OEO_00240025
+
+
+Class: leso:LESO_00000001
+
+    Annotations:
+        obo:IAO_0000115 "Metal production is a production process that has a metal as physical output."@en,
+        rdfs:label "metal production"@en
+
+    EquivalentTo:
+        oeo:OEO_00240003
+         and (oeo:OEO_00000533 some oeo:OEO_00240032)
+
+    SubClassOf:
+        oeo:OEO_00240003
+
+
+Class: leso:LESO_00000004
+
+    Annotations:
+        obo:IAO_0000115 "Steel production is metal production that has steel as physical output."@en,
+        rdfs:label "steel production"@en
+
+    SubClassOf:
+        leso:LESO_00000001,
+        oeo:OEO_00000533 some oeo:OEO_00240034
+
+
+Class: leso:LESO_00000005
+
+    Annotations:
+        obo:IAO_0000115 "Primary steel production is steel production based predominantly on virgin iron-bearing raw materials or intermediate iron products produced from virgin iron-bearing raw materials."@en,
+        rdfs:label "primary steel production"@en
+
+    SubClassOf:
+        leso:LESO_00000004
+
+
+Class: leso:LESO_00000006
+
+    Annotations:
+        obo:IAO_0000115 "Secondary steel production is steel production based predominantly on recycled steel feedstocks such as steel scrap."@en,
+        rdfs:label "secondary steel production"@en
+
+    SubClassOf:
+        leso:LESO_00000004
+
+
+Class: leso:LESO_00000007
+
+    Annotations:
+        obo:IAO_0000115 "Blast furnace-basic oxygen furnace steel production is primary steel production in which iron ore and metallurgical coke are used to produce steel via a blast furnace and basic oxygen furnace route."@en,
+        obo:IAO_0000118 "BF-BOF steel production"@en,
+        rdfs:comment "This class intentionally represents the combined route as one production process for scenario annotation, rather than separately modeling blast furnace iron production and basic oxygen furnace steelmaking."@en,
+        rdfs:label "blast furnace-basic oxygen furnace steel production"@en
+
+    SubClassOf:
+        leso:LESO_00000005,
+        oeo:OEO_00000532 some leso:LESO_00000015,
+        oeo:OEO_00000532 some leso:LESO_00000016,
+        oeo:OEO_00000532 some oeo:OEO_00010218
+
+
+Class: leso:LESO_00000008
+
+    Annotations:
+        obo:IAO_0000115 "Direct reduction iron production is metal production in which iron ore is reduced to direct reduced iron."@en,
+        rdfs:comment "The reducing energy carrier, such as hydrogen or natural gas, should be represented at the data level unless a scenario requires process-specific subclasses."@en,
+        rdfs:label "direct reduction iron production"@en
+
+    SubClassOf:
+        leso:LESO_00000001,
+        oeo:OEO_00000532 some leso:LESO_00000015,
+        oeo:OEO_00000533 some leso:LESO_00000017
+
+
+Class: leso:LESO_00000009
+
+    Annotations:
+        obo:IAO_0000115 "Electric arc furnace steel production is steel production in which steel is produced using an electric arc furnace."@en,
+        obo:IAO_0000118 "EAF steel production"@en,
+        rdfs:label "electric arc furnace steel production"@en
+
+    SubClassOf:
+        leso:LESO_00000004
+
+
+Class: leso:LESO_00000010
+
+    Annotations:
+        obo:IAO_0000115 "Direct reduced iron-electric arc furnace steel production is primary steel production in which direct reduced iron is used as an input to electric arc furnace steel production."@en,
+        obo:IAO_0000118 "DRI-EAF steel production"@en,
+        rdfs:comment "Steel scrap can be represented as an additional input at the data level if the scenario reports a mixed DRI and scrap charge."@en,
+        rdfs:label "direct reduced iron-electric arc furnace steel production"@en
+
+    SubClassOf:
+        leso:LESO_00000005,
+        oeo:OEO_00000532 some leso:LESO_00000017,
+        oeo:OEO_00010234 some oeo:OEO_00000139
+
+
+Class: leso:LESO_00000011
+
+    Annotations:
+        obo:IAO_0000115 "Scrap-electric arc furnace steel production is secondary steel production in which steel scrap is used as an input to electric arc furnace steel production."@en,
+        obo:IAO_0000118 "scrap-EAF steel production"@en,
+        rdfs:label "scrap-electric arc furnace steel production"@en
+
+    SubClassOf:
+        leso:LESO_00000006,
+        oeo:OEO_00000532 some leso:LESO_00000019,
+        oeo:OEO_00010234 some oeo:OEO_00000139
+
+
+Class: leso:LESO_00000012
+
+    Annotations:
+        obo:IAO_0000115 "Aluminium production is metal production that has aluminium as physical output."@en,
+        rdfs:label "aluminium production"@en
+
+    SubClassOf:
+        leso:LESO_00000001,
+        oeo:OEO_00000533 some leso:LESO_00000048
+
+
+Class: leso:LESO_00000013
+
+    Annotations:
+        obo:IAO_0000115 "Primary aluminium production is aluminium production based predominantly on virgin aluminium-bearing raw materials."@en,
+        rdfs:label "primary aluminium production"@en
+
+    SubClassOf:
+        leso:LESO_00000012,
+        oeo:OEO_00010234 some oeo:OEO_00000139
+
+
+Class: leso:LESO_00000014
+
+    Annotations:
+        obo:IAO_0000115 "Secondary aluminium production is aluminium production based predominantly on recycled aluminium feedstocks."@en,
+        rdfs:label "secondary aluminium production"@en
+
+    SubClassOf:
+        leso:LESO_00000012
+
+
+Class: leso:LESO_00000015
+
+    Annotations:
+        obo:IAO_0000115 "Iron ore is a mineral portion of matter that contains iron-bearing minerals and is used as a raw material for iron and steel production."@en,
+        rdfs:label "iron ore"@en
+
+    SubClassOf:
+        oeo:OEO_00240030
+
+
+Class: leso:LESO_00000016
+
+    Annotations:
+        obo:IAO_0000115 "Metallurgical coke is a solid carbon-rich portion of matter produced from coal and used as a fuel and reducing agent in metallurgical processes."@en,
+        obo:IAO_0000118 "coke"@en,
+        rdfs:label "metallurgical coke"@en
+
+    SubClassOf:
+        oeo:OEO_00000331,
+        obo:RO_0000087 some oeo:OEO_00000001,
+        obo:RO_0000091 some oeo:OEO_00000097,
+        obo:RO_0000091 some oeo:OEO_00140076,
+        oeo:OEO_00000529 value oeo:OEO_00000390
+
+
+Class: leso:LESO_00000017
+
+    Annotations:
+        obo:IAO_0000115 "Direct reduced iron is a solid metal portion of matter produced by reducing iron ore without melting it."@en,
+        obo:IAO_0000118 "DRI"@en,
+        rdfs:comment "Keeping direct reduced iron as a material class allows scenario data to distinguish locally produced DRI from imported DRI in energy balances."@en,
+        rdfs:label "direct reduced iron"@en
+
+    SubClassOf:
+        oeo:OEO_00240032,
+        oeo:OEO_00000529 value oeo:OEO_00000390
+
+
+Class: leso:LESO_00000018
+
+    Annotations:
+        obo:IAO_0000115 "Scrap is a portion of matter consisting of recovered or discarded material that can be used as a feedstock for recycling or secondary production."@en,
+        rdfs:comment "Scrap is not modeled as only waste, because in scenario data it can also function as a traded secondary raw material."@en,
+        rdfs:label "scrap"@en
+
+    SubClassOf:
+        oeo:OEO_00000331
+
+
+Class: leso:LESO_00000019
+
+    Annotations:
+        obo:IAO_0000115 "Steel scrap is scrap that consists predominantly of steel."@en,
+        rdfs:label "steel scrap"@en
+
+    SubClassOf:
+        leso:LESO_00000018,
+        oeo:OEO_00240034
+
+
+Class: leso:LESO_00000029
+
+    Annotations:
+        obo:IAO_0000115 "An energy carrier switch is a process in which the energy carrier used to provide a specified energy service or to perform a specified production activity is replaced by a different energy carrier."@en,
+        obo:IAO_0000118 "fuel switch"@en,
+        rdfs:comment "This class uses a deliberately weak participant axiom. The before-and-after energy carriers of a switch should be represented in scenario data rather than by a universal cardinality restriction in LESO."@en,
+        rdfs:label "energy carrier switch"@en
+
+    SubClassOf:
+        obo:BFO_0000015,
+        obo:RO_0000057 some oeo:OEO_00020039
+
+
+Class: leso:LESO_00000030
+
+    Annotations:
+        obo:IAO_0000115 "Olefins are chemical substances that are unsaturated hydrocarbons containing at least one carbon-carbon double bond."@en,
+        obo:IAO_0000118 "olefines"@en,
+        rdfs:label "olefins"@en
+
+    SubClassOf:
+        oeo:OEO_00240027
+
+
+Class: leso:LESO_00000031
+
+    Annotations:
+        obo:IAO_0000115 "Aromatics are chemical substances containing aromatic ring structures."@en,
+        rdfs:label "aromatics"@en
+
+    SubClassOf:
+        oeo:OEO_00240027
+
+
+Class: leso:LESO_00000032
+
+    Annotations:
+        obo:IAO_0000115 "Methanol-to-olefins production is a production process in which methanol is used as an input to produce olefins."@en,
+        obo:IAO_0000118 "MTO"@en,
+        rdfs:comment "This class is modeled as a production process because LESO uses it to annotate industrial production routes and scenario investment categories rather than reaction chemistry."@en,
+        rdfs:label "methanol-to-olefins production"@en
+
+    SubClassOf:
+        oeo:OEO_00240003,
+        oeo:OEO_00000532 some oeo:OEO_00010484,
+        oeo:OEO_00000533 some leso:LESO_00000030
+
+
+Class: leso:LESO_00000033
+
+    Annotations:
+        obo:IAO_0000115 "Methanol-to-aromatics production is a production process in which methanol is used as an input to produce aromatics."@en,
+        obo:IAO_0000118 "MTA"@en,
+        rdfs:comment "This class is modeled as a production process because LESO uses it to annotate industrial production routes and scenario investment categories rather than reaction chemistry."@en,
+        rdfs:label "methanol-to-aromatics production"@en
+
+    SubClassOf:
+        oeo:OEO_00240003,
+        oeo:OEO_00000532 some oeo:OEO_00010484,
+        oeo:OEO_00000533 some leso:LESO_00000031
+
+
+Class: leso:LESO_00000038
+
+    Annotations:
+        obo:IAO_0000115 "Steam generation and distribution is a process that includes generating steam and distributing it for use in industrial or energy-related activities."@en,
+        rdfs:comment "This is modeled as a process rather than an energy service demand, because scenario variables using this phrase usually denote an activity or end-use process category."@en,
+        rdfs:label "steam generation and distribution"@en
+
+    SubClassOf:
+        obo:BFO_0000015,
+        obo:BFO_0000051 some oeo:OEO_00010248,
+        obo:BFO_0000051 some oeo:OEO_00020074
+
+
+Class: leso:LESO_00000039
+
+    Annotations:
+        obo:IAO_0000115 "An industrial furnace is a heater or heat generating unit used in industrial production to provide high-temperature heat to materials or process streams."@en,
+        rdfs:comment "This is modeled as an artificial object rather than a process. Specific furnace operation can be represented separately as a process if needed."@en,
+        rdfs:label "industrial furnace"@en
+
+    SubClassOf:
+        oeo:OEO_00000210,
+        oeo:OEO_00310008
+
+
+Class: leso:LESO_00000041
+
+    Annotations:
+        obo:IAO_0000115 "Cement clinker is a non-metallic mineral consisting of sintered mineral nodules produced in cement manufacture and used as an intermediate material in the production of cement and other hydraulic binders."@en,
+        obo:IAO_0000118 "Zementklinker"@de,
+        rdfs:label "cement clinker"@en
+
+    SubClassOf:
+        oeo:OEO_00240031
+
+
+Class: leso:LESO_00000042
+
+    Annotations:
+        obo:IAO_0000115 "A hydraulic binder is a non-metallic mineral that reacts with water and hardens by hydration, thereby binding other materials together."@en,
+        obo:IAO_0000118 "Bindemittel"@de,
+        obo:IAO_0000118 "hydraulic binders"@en,
+        rdfs:label "hydraulic binder"@en
+
+    SubClassOf:
+        oeo:OEO_00240031
+
+
+Class: leso:LESO_00000043
+
+    Annotations:
+        obo:IAO_0000115 "Glass is a non-metallic mineral consisting of an amorphous inorganic material, typically produced by melting silica-based raw materials and cooling them without crystallization."@en,
+        obo:IAO_0000118 "Glas"@de,
+        rdfs:label "glass"@en
+
+    SubClassOf:
+        oeo:OEO_00240031
+
+
+Class: leso:LESO_00000044
+
+    Annotations:
+        obo:IAO_0000115 "Calcium oxide is a non-metallic mineral consisting of CaO, typically produced by calcination of limestone and used in industrial processes and construction materials."@en,
+        obo:IAO_0000118 "Branntkalk"@de,
+        obo:IAO_0000118 "Kalk"@de,
+        obo:IAO_0000118 "quicklime"@en,
+        rdfs:comment "The German label Kalk can be ambiguous. In this ontology class it means Branntkalk, i.e. calcium oxide."@en,
+        rdfs:label "calcium oxide"@en
+
+    SubClassOf:
+        oeo:OEO_00240031
+
+
+Class: leso:LESO_00000045
+
+    Annotations: 
+        obo:IAO_0000115 "Petroleum naphtha is a mineral oil product consisting of an intermediate hydrocarbon liquid stream derived from the refining of crude oil."@en,
+        obo:IAO_0000118 "naphtha"@en,
+        obo:IAO_0000119 <https://en.wikipedia.org/wiki/Petroleum_naphtha>,
+        rdfs:label "petroleum naphtha"@en
+    
+    SubClassOf: 
+        oeo:OEO_00010316,
+        obo:BFO_0000051 some oeo:OEO_00140159,
+        obo:RO_0000087 some oeo:OEO_00000001,
+        obo:RO_0000091 some oeo:OEO_00000097,
+        obo:RO_0000091 some oeo:OEO_00140076,
+        oeo:OEO_00000530 some oeo:OEO_00030002,
+        oeo:OEO_00240025 some oeo:OEO_00010315,
+        oeo:OEO_00000529 value oeo:OEO_00000256
+    
+    
+Class: leso:LESO_00000046
+
+    Annotations: 
+        obo:IAO_0000115 "Steam cracking is a chemical reaction in which hydrocarbons such as petroleum naphtha are thermally cracked in the presence of steam to produce lighter hydrocarbons, especially olefins."@en,
+        rdfs:comment "This is modeled under chemical reaction rather than mineral oil refining process because the main outputs are petrochemical feedstocks rather than mineral oil products."@en,
+        rdfs:label "steam cracking"@en
+    
+    SubClassOf: 
+        oeo:OEO_00140033,
+        oeo:OEO_00000532 some leso:LESO_00000045,
+        oeo:OEO_00000533 some leso:LESO_00000030
+    
+    
+Class: leso:LESO_00000047
+
+    Annotations: 
+        obo:IAO_0000115 "Chlorine is a portion of matter with the chemical formula Cl2. It has a gaseous normal state of matter."@en,
+        obo:IAO_0000118 "Cl2"@en,
+        obo:IAO_0000119 <https://en.wikipedia.org/wiki/Chlorine>,
+        rdfs:label "chlorine"@en
+    
+    SubClassOf: 
+        oeo:OEO_00000331,
+        oeo:OEO_00000529 value oeo:OEO_00000182
+    
+    
+Class: leso:LESO_00000048
+
+    Annotations:
+        obo:IAO_0000115 "Aluminium is a solid metal portion of matter consisting predominantly of aluminium."@en,
+        obo:IAO_0000118 "aluminum"@en,
+        rdfs:label "aluminium"@en
+
+    SubClassOf:
+        oeo:OEO_00240032,
+        oeo:OEO_00000529 value oeo:OEO_00000390
+
+
+Class: leso:LESO_00000075
+
+    Annotations:
+        obo:IAO_0000115 "Non-metallic mineral production is a production process that has a non-metallic mineral as physical output."@en,
+        rdfs:label "non-metallic mineral production"@en
+
+    EquivalentTo:
+        oeo:OEO_00240003
+         and (oeo:OEO_00000533 some oeo:OEO_00240031)
+
+    SubClassOf:
+        oeo:OEO_00240003
+
+
+Class: leso:LESO_00000076
+
+    Annotations:
+        obo:IAO_0000115 "Cement production is non-metallic mineral production that has cement as physical output."@en,
+        rdfs:label "cement production"@en
+
+    SubClassOf:
+        leso:LESO_00000075,
+        oeo:OEO_00000533 some oeo:OEO_00240029
+
+
+Class: leso:LESO_00000077
+
+    Annotations:
+        obo:IAO_0000115 "Glass production is non-metallic mineral production that has glass as physical output."@en,
+        rdfs:label "glass production"@en
+
+    SubClassOf:
+        leso:LESO_00000075,
+        oeo:OEO_00000533 some leso:LESO_00000043
+
+
+Class: leso:LESO_00000078
+
+    Annotations:
+        obo:IAO_0000115 "Calcium oxide production is non-metallic mineral production that has calcium oxide as physical output."@en,
+        rdfs:label "calcium oxide production"@en
+
+    SubClassOf:
+        leso:LESO_00000075,
+        oeo:OEO_00000533 some leso:LESO_00000044
+
+
+Class: leso:LESO_00000079
+
+    Annotations:
+        obo:IAO_0000115 "Pulp and paper production is a production process representing the industrial production of pulp, paper, or both as an aggregated reporting category used in scenario studies."@en,
+        rdfs:comment "This class is modeled as an aggregate LESO production category for harmonising scenario variables. It uses paper as output anchor because OEO currently provides a paper class but no corresponding pulp class in LESO."@en,
+        rdfs:label "pulp and paper production"@en
+
+    SubClassOf:
+        oeo:OEO_00240003,
+        oeo:OEO_00000533 some oeo:OEO_00240028
+
+
+Class: obo:BFO_0000015
+
+
+Class: oeo:OEO_00000001
+
+
+Class: oeo:OEO_00000097
+
+
+Class: oeo:OEO_00000139
+
+
+Class: oeo:OEO_00000210
+
+
+Class: oeo:OEO_00000331
+
+
+Class: oeo:OEO_00010218
+
+
+Class: oeo:OEO_00010248
+
+
+Class: oeo:OEO_00010315
+
+
+Class: oeo:OEO_00010484
+
+
+Class: oeo:OEO_00020039
+
+
+Class: oeo:OEO_00020074
+
+
+Class: oeo:OEO_00140076
+
+
+Class: oeo:OEO_00240003
+
+
+Class: oeo:OEO_00240027
+
+
+Class: oeo:OEO_00240028
+
+
+Class: oeo:OEO_00240029
+
+
+Class: oeo:OEO_00240030
+
+
+Class: oeo:OEO_00240031
+
+
+Class: oeo:OEO_00240032
+
+
+Class: oeo:OEO_00240034
+
+
+Class: oeo:OEO_00310008
+
+
+Individual: oeo:OEO_00000390
