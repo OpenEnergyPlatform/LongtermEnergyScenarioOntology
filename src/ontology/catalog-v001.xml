@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
     <uri id="LESO local OEO import" name="https://openenergyplatform.org/ontology/oeo/" uri="imports/oeo_import.owl"/>
     <uri id="LESO local OEO release import" name="https://openenergyplatform.org/ontology/oeo/releases/2.8.0/oeo.owl" uri="imports/oeo_import.owl"/>
@@ -7,4 +7,6 @@
     <uri id="LESO edit ontology OMN version" name="https://openenergyplatform.org/ontology/leso/releases/0.1.0/leso-edit.omn" uri="leso-edit.omn"/>
     <uri id="LESO transport module" name="https://openenergyplatform.org/ontology/leso/modules/transport/" uri="modules/leso-transport.omn"/>
     <uri id="LESO transport module OMN version" name="https://openenergyplatform.org/ontology/leso/releases/0.1.0/modules/leso-transport.omn" uri="modules/leso-transport.omn"/>
+    <uri id="LESO industry module" name="https://openenergyplatform.org/ontology/leso/modules/industry/" uri="modules/leso-industry.omn"/>
+    <uri id="LESO industry module OMN version" name="https://openenergyplatform.org/ontology/leso/releases/0.1.0/modules/leso-industry.omn" uri="modules/leso-industry.omn"/>
 </catalog>
