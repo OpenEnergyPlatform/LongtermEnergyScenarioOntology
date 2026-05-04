@@ -1,3 +1,4 @@
+Prefix: : <https://openenergyplatform.org/ontology/leso/>
 Prefix: dc: <http://purl.org/dc/elements/1.1/>
 Prefix: dct: <http://purl.org/dc/terms/>
 Prefix: leso: <https://openenergyplatform.org/ontology/leso/>
@@ -8,14 +9,13 @@ Prefix: rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 Prefix: xml: <http://www.w3.org/XML/1998/namespace>
 Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
-Prefix: : <https://openenergyplatform.org/ontology/leso/>
 
 
 
 Ontology: <https://openenergyplatform.org/ontology/leso/>
 <https://openenergyplatform.org/ontology/leso/releases/0.1.0/leso-edit.omn>
-Import: <https://openenergyplatform.org/ontology/leso/modules/transport/>
 Import: <https://openenergyplatform.org/ontology/leso/modules/industry/>
+Import: <https://openenergyplatform.org/ontology/leso/modules/transport/>
 Import: <https://openenergyplatform.org/ontology/oeo/>
 
 Annotations: 
@@ -51,6 +51,9 @@ Datatype: rdf:PlainLiteral
 
     
 ObjectProperty: obo:BFO_0000051
+
+    
+ObjectProperty: obo:RO_0000052
 
     
 ObjectProperty: obo:RO_0000057
@@ -250,6 +253,19 @@ Class: leso:LESO_00000080
         oeo:OEO_00010079
     
     
+Class: leso:LESO_00000081
+
+    Annotations: 
+        obo:IAO_0000115 "A Kyoto Protocol greenhouse gas role is a role borne by a greenhouse gas that is included in the greenhouse gas basket defined for Kyoto Protocol reporting."@en,
+        obo:IAO_0000118 "Kyoto gases"@en,
+        rdfs:comment "This role is used for reporting classification. According to https://en.wikipedia.org/wiki/Kyoto_Protocol, the Kyoto Protocol greenhouse gas basket comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), and sulfur hexafluoride (SF6); nitrogen trifluoride (NF3) was added for the second commitment period. The exact basket used in a scenario study should therefore be specified in the study context."@en,
+        rdfs:label "Kyoto Protocol greenhouse gas role"@en
+    
+    SubClassOf: 
+        obo:BFO_0000023,
+        obo:RO_0000052 some oeo:OEO_00000020
+    
+    
 Class: obo:BFO_0000015
 
     
@@ -257,6 +273,9 @@ Class: obo:BFO_0000023
 
     
 Class: oeo:OEO_00000001
+
+    
+Class: oeo:OEO_00000020
 
     
 Class: oeo:OEO_00000042
