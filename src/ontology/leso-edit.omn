@@ -286,6 +286,18 @@ Class: leso:LESO_00000083
     
     SubClassOf: 
         oeo:OEO_00000350
+
+
+Class: leso:LESO_00000084
+
+    Annotations:
+        obo:IAO_0000115 "A heated building area quantity value is an area value that indicates the area of buildings that is heated."@en,
+        obo:IAO_0000118 "heated floor area quantity value"@en,
+        rdfs:comment "This class is used in LESO for scenario variables representing heated building area in the residential and commercial sectors. It is modeled under area value until a broader energy service demand quantity value class is available in OEO."@en,
+        rdfs:label "heated building area quantity value"@en
+
+    SubClassOf:
+        oeo:OEO_00020143
     
     
 Class: obo:BFO_0000015
@@ -352,6 +364,9 @@ Class: oeo:OEO_00020074
 
     
 Class: oeo:OEO_00030002
+
+    
+Class: oeo:OEO_00020143
 
     
 Class: oeo:OEO_00140033

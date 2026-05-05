@@ -367,3 +367,46 @@ Class: leso:LESO_00000074
     SubClassOf:
         leso:LESO_00000062,
         oeo:OEO_00010263
+
+
+Class: leso:LESO_00000085
+
+    Annotations:
+        rdfs:label "passenger transport performance value"@en,
+        obo:IAO_0000115 "A passenger transport performance value is a transport performance value that quantifies the accumulated distance over which people are transported."@en,
+        rdfs:comment "This class is intended for scenario variables reported in passenger-kilometres, for example pkm or PKm."@en,
+        oboInOwl:hasExactSynonym "passenger-kilometre value"@en,
+        oboInOwl:hasExactSynonym "PKm"@en
+
+    SubClassOf:
+        oeo:OEO_00320000,
+        oeo:OEO_00040010 some oeo:OEO_00320002
+
+
+Class: leso:LESO_00000086
+
+    Annotations:
+        rdfs:label "freight transport performance value"@en,
+        obo:IAO_0000115 "A freight transport performance value is a transport performance value that quantifies the accumulated distance over which goods are transported."@en,
+        rdfs:comment "This class is intended for scenario variables reported in tonne-kilometres, for example tkm or TKm."@en,
+        oboInOwl:hasExactSynonym "freight tonne-kilometre value"@en,
+        oboInOwl:hasExactSynonym "TKm"@en
+
+    SubClassOf:
+        oeo:OEO_00320000,
+        oeo:OEO_00040010 some oeo:OEO_00320003
+
+
+Class: leso:LESO_00000087
+
+    Annotations:
+        rdfs:label "vehicle distance value"@en,
+        obo:IAO_0000115 "A vehicle distance value is a transport performance value that quantifies the accumulated distance travelled by vehicles."@en,
+        rdfs:comment "This class is included in LESO for harmonising scenario variables reported in vehicle-kilometres. It is pragmatically modeled as a subclass of transport performance value even though it quantifies travelled vehicle distance rather than passenger- or freight-weighted transport performance."@en,
+        oboInOwl:hasExactSynonym "vehicle-kilometre value"@en,
+        oboInOwl:hasExactSynonym "vehicle-km value"@en,
+        oboInOwl:hasExactSynonym "VehicleKm"@en
+
+    SubClassOf:
+        oeo:OEO_00320000,
+        oeo:OEO_00040010 some oeo:OEO_00320061

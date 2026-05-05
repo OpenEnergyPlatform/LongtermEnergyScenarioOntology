@@ -6,33 +6,367 @@ SPDX-License-Identifier: CC0-1.0
 
 # Changelog
 
-All notable changes to this project will be documented in this file. <br>
+All notable changes to this project will be documented in this file.  
 For each version, important additions, changes and removals are listed here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Maintenance rule:
+Every new LESO term and every new direct OEO import should be recorded in this changelog before the next release is cut.
+
 ## [Unreleased]
 
 ### Added
 
+- Reserve this section for ontology changes after `0.1.0`.
+- Document every new LESO class and every new direct OEO import here before release.
+
 ### Changed
+
+- None.
 
 ### Removed
 
+- None.
 
-## [0.1.0]
+
+## [0.1.0] - 2026-05-05
 
 ### Added
 
+- Initial LESO ontology release with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
+- 85 LESO classes added across the core ontology, the transport module, and the industry module.
+- 213 direct OEO seed imports added for reuse and alignment with OEO terminology.
+
+#### LESO Core Terms
+
+- `LESO_00000020` `traditional biomass`: Biomass aggregate of wood fuels, agricultural by-products, and dung used for heating and cooking.
+- `LESO_00000021` `building`: Broad building class for scenario variables where OEO currently lacks a general building class.
+- `LESO_00000022` `building energy efficiency role`: Role for classifying buildings by scenario-specific energy efficiency.
+- `LESO_00000023` `high building energy efficiency role`: Role for buildings classified as high-efficiency in a study.
+- `LESO_00000024` `medium building energy efficiency role`: Role for buildings classified as medium-efficiency in a study.
+- `LESO_00000025` `low building energy efficiency role`: Role for buildings classified as low-efficiency in a study.
+- `LESO_00000026` `high-efficiency building`: Building that bears a high building energy efficiency role.
+- `LESO_00000027` `medium-efficiency building`: Building that bears a medium building energy efficiency role.
+- `LESO_00000028` `low-efficiency building`: Building that bears a low building energy efficiency role.
+- `LESO_00000034` `plastic waste`: Portion of matter consisting of discarded plastic material after primary use.
+- `LESO_00000035` `plastic waste recycling`: Recycling process with plastic waste as physical input.
+- `LESO_00000036` `chemical recycling of plastic waste`: Plastic waste recycling based on chemical conversion into substances or feedstocks.
+- `LESO_00000037` `mechanical recycling of plastic waste`: Plastic waste recycling based on mechanical treatment without intended polymer-structure change.
+- `LESO_00000040` `space heating`: Heat transfer process for maintaining or raising indoor temperature.
+- `LESO_00000080` `gross fossil CO2 emission value`: Emission value for fossil-origin carbon dioxide before subtraction of captured or stored carbon dioxide.
+- `LESO_00000081` `Kyoto Protocol greenhouse gas role`: Reporting role for greenhouse gases included in the Kyoto Protocol basket.
+- `LESO_00000082` `nameplate capacity addition value`: Quantity value for increases in nameplate capacity over a reporting period.
+- `LESO_00000083` `energy storage capacity addition value`: Quantity value for increases in energy storage capacity over a reporting period.
+- `LESO_00000084` `heated building area quantity value`: Area value for the heated area of buildings.
+
+#### LESO Transport Module Terms
+
+- `LESO_00000049` `vehicle category role`: Role used to classify vehicles in harmonised scenario reporting categories.
+- `LESO_00000050` `passenger car segment role`: Vehicle category role for passenger car size segments.
+- `LESO_00000051` `compact car segment role`: Passenger car segment role for compact cars.
+- `LESO_00000052` `midsize car segment role`: Passenger car segment role for midsize cars.
+- `LESO_00000053` `large car and SUV segment role`: Passenger car segment role for aggregated large-car and SUV categories.
+- `LESO_00000054` `commercial vehicle category role`: Vehicle category role for commercial vehicles.
+- `LESO_00000055` `light commercial vehicle role`: Commercial vehicle role for vehicles up to 3.5 t gross vehicle weight.
+- `LESO_00000056` `heavy commercial vehicle role`: Commercial vehicle role for vehicles above 3.5 t gross vehicle weight.
+- `LESO_00000057` `truck 12 t gross vehicle weight role`: Heavy commercial vehicle role for 12 t truck categories.
+- `LESO_00000058` `truck above 12 t gross vehicle weight role`: Heavy commercial vehicle role for truck categories above 12 t.
+- `LESO_00000059` `domestic transport`: Transport that starts and ends within the same country.
+- `LESO_00000060` `aviation transport`: Transport process in which an aircraft participates as the vehicle.
+- `LESO_00000061` `rail transport`: Transport process in which a train participates as the vehicle.
+- `LESO_00000062` `road transport`: Transport process in which a road vehicle participates as the vehicle.
+- `LESO_00000063` `domestic aviation transport`: Domestic transport by aircraft.
+- `LESO_00000064` `international aviation transport`: Cross-border aviation transport.
+- `LESO_00000065` `domestic aviation passenger transport`: Domestic aviation transport of people.
+- `LESO_00000066` `domestic aviation freight transport`: Domestic aviation transport of goods.
+- `LESO_00000067` `international aviation freight transport`: International aviation transport of goods.
+- `LESO_00000068` `rail passenger transport`: Rail transport of people.
+- `LESO_00000069` `rail freight transport`: Rail transport of goods.
+- `LESO_00000070` `road freight transport`: Road transport of goods.
+- `LESO_00000071` `non-motorised transport`: Transport by walking, bicycle, or similar non-motorised means.
+- `LESO_00000072` `motorised individual transport`: Private transport in which people use a car for movement.
+- `LESO_00000073` `public road transport`: Public transport on roads.
+- `LESO_00000074` `ride-sharing and pooling`: Passenger transport in which multiple passengers share a road vehicle.
+- `LESO_00000085` `passenger transport performance value`: Transport performance value for accumulated passenger transport distance.
+- `LESO_00000086` `freight transport performance value`: Transport performance value for accumulated freight transport distance.
+- `LESO_00000087` `vehicle distance value`: Transport performance value for accumulated vehicle travel distance.
+
+#### LESO Industry Module Terms
+
+- `LESO_00000001` `metal production`: Production process with a metal as physical output.
+- `LESO_00000004` `steel production`: Metal production with steel as physical output.
+- `LESO_00000005` `primary steel production`: Steel production based predominantly on virgin iron-bearing raw materials or intermediates.
+- `LESO_00000006` `secondary steel production`: Steel production based predominantly on recycled steel feedstocks.
+- `LESO_00000007` `blast furnace-basic oxygen furnace steel production`: Primary steel production via a blast furnace and basic oxygen furnace route.
+- `LESO_00000008` `direct reduction iron production`: Metal production in which iron ore is reduced to direct reduced iron.
+- `LESO_00000009` `electric arc furnace steel production`: Steel production using an electric arc furnace.
+- `LESO_00000010` `direct reduced iron-electric arc furnace steel production`: Primary steel production using direct reduced iron in electric arc furnace steelmaking.
+- `LESO_00000011` `scrap-electric arc furnace steel production`: Secondary steel production using steel scrap in electric arc furnace steelmaking.
+- `LESO_00000012` `aluminium production`: Metal production with aluminium as physical output.
+- `LESO_00000013` `primary aluminium production`: Aluminium production based predominantly on virgin aluminium-bearing raw materials.
+- `LESO_00000014` `secondary aluminium production`: Aluminium production based predominantly on recycled aluminium feedstocks.
+- `LESO_00000015` `iron ore`: Iron-bearing mineral feedstock for iron and steel production.
+- `LESO_00000016` `metallurgical coke`: Solid carbon-rich material produced from coal and used as fuel and reducing agent in metallurgy.
+- `LESO_00000017` `direct reduced iron`: Solid metal portion of matter produced by reducing iron ore without melting it.
+- `LESO_00000018` `scrap`: Recovered or discarded material used as feedstock for recycling or secondary production.
+- `LESO_00000019` `steel scrap`: Scrap consisting predominantly of steel.
+- `LESO_00000029` `energy carrier switch`: Process in which one energy carrier is replaced by another for an energy service or production activity.
+- `LESO_00000030` `olefins`: Chemical substances that contain at least one carbon-carbon double bond.
+- `LESO_00000031` `aromatics`: Chemical substances containing aromatic ring structures.
+- `LESO_00000032` `methanol-to-olefins production`: Production process using methanol as input to produce olefins.
+- `LESO_00000033` `methanol-to-aromatics production`: Production process using methanol as input to produce aromatics.
+- `LESO_00000038` `steam generation and distribution`: Process covering the generation and distribution of steam for industrial or energy-related use.
+- `LESO_00000039` `industrial furnace`: Heater or heat-generating unit used in industry to provide high-temperature heat.
+- `LESO_00000041` `cement clinker`: Intermediate non-metallic mineral material produced in cement manufacture.
+- `LESO_00000042` `hydraulic binder`: Non-metallic mineral that reacts with water and hardens by hydration.
+- `LESO_00000043` `glass`: Amorphous inorganic non-metallic mineral material produced by melting and cooling silica-based raw materials.
+- `LESO_00000044` `calcium oxide`: Non-metallic mineral consisting of CaO.
+- `LESO_00000045` `petroleum naphtha`: Refinery-derived intermediate hydrocarbon liquid stream.
+- `LESO_00000046` `steam cracking`: Thermal cracking reaction, typically of hydrocarbons such as petroleum naphtha, to produce lighter hydrocarbons.
+- `LESO_00000047` `chlorine`: Portion of matter with chemical formula Cl2 and gaseous normal state.
+- `LESO_00000048` `aluminium`: Solid metal portion of matter consisting predominantly of aluminium.
+- `LESO_00000075` `non-metallic mineral production`: Production process with a non-metallic mineral as physical output.
+- `LESO_00000076` `cement production`: Non-metallic mineral production with cement as physical output.
+- `LESO_00000077` `glass production`: Non-metallic mineral production with glass as physical output.
+- `LESO_00000078` `calcium oxide production`: Non-metallic mineral production with calcium oxide as physical output.
+- `LESO_00000079` `pulp and paper production`: Aggregated production process for pulp, paper, or both in scenario reporting.
+
+#### Direct OEO Seed Imports
+
+The following direct OEO seed terms are imported and tracked in `src/ontology/imports/oeo_terms.txt`.  
+Supporting dependency terms from BFO, RO, and IAO are resolved separately and are not repeated here.
+
+```text
+OEO_00010035
+OEO_00010000
+OEO_00000068
+OEO_00010024
+OEO_00000074
+OEO_00000073
+OEO_00010223
+OEO_00140003
+OEO_00140004
+OEO_00140006
+OEO_00140007
+OEO_00010214
+OEO_00010277
+OEO_00010276
+OEO_00010138
+OEO_00010141
+OEO_00000006
+OEO_00140083
+OEO_00010140
+OEO_00240029
+OEO_00000084
+OEO_00240027
+OEO_00010269
+OEO_00000088
+OEO_00000093
+OEO_00000094
+OEO_00240010
+OEO_00000405
+OEO_00140039
+OEO_00040009
+OEO_00010175
+OEO_00010165
+OEO_00010166
+OEO_00010052
+OEO_00010059
+OEO_00010062
+OEO_00010342
+OEO_00010201
+OEO_00010200
+OEO_00010168
+OEO_00010202
+OEO_00010050
+OEO_00010053
+OEO_00010049
+OEO_00020107
+OEO_00140040
+OEO_00320043
+OEO_00010246
+OEO_00010139
+OEO_00000132
+OEO_00140050
+OEO_00000009
+OEO_00000139
+OEO_00020204
+OEO_00310015
+OEO_00320002
+OEO_00320003
+OEO_00320061
+OEO_00320062
+OEO_00320064
+OEO_00020208
+OEO_00020206
+OEO_00020207
+OEO_00020205
+OEO_00020256
+OEO_00000147
+OEO_00020117
+OEO_00140146
+OEO_00240024
+OEO_00000159
+OEO_00010210
+OEO_00010131
+OEO_00010135
+OEO_00020114
+OEO_00000165
+OEO_00140080
+OEO_00050016
+OEO_00020168
+OEO_00140116
+OEO_00000013
+OEO_00030002
+OEO_00000131
+OEO_00020149
+OEO_00010224
+OEO_00140005
+OEO_00010025
+OEO_00140144
+OEO_00000184
+OEO_00010146
+OEO_00010148
+OEO_00010155
+OEO_00000183
+OEO_00010245
+OEO_00310018
+OEO_00140013
+OEO_00050017
+OEO_00000204
+OEO_00000205
+OEO_00000211
+OEO_00000212
+OEO_00000218
+OEO_00010086
+OEO_00140159
+OEO_00000219
+OEO_00000220
+OEO_00320059
+OEO_00000227
+OEO_00000240
+OEO_00020167
+OEO_00010069
+OEO_00010067
+OEO_00010065
+OEO_00010066
+OEO_00010068
+OEO_00000251
+OEO_00000252
+OEO_00000258
+OEO_00010145
+OEO_00010156
+OEO_00000025
+OEO_00010484
+OEO_00010317
+OEO_00010316
+OEO_00010318
+OEO_00020427
+OEO_00230003
+OEO_00000292
+OEO_00000027
+OEO_00010211
+OEO_00240035
+OEO_00240031
+OEO_00010417
+OEO_00000303
+OEO_00000308
+OEO_00000311
+OEO_00240028
+OEO_00010282
+OEO_00010263
+OEO_00000322
+OEO_00000323
+OEO_00240038
+OEO_00000324
+OEO_00010030
+OEO_00230013
+OEO_00350000
+OEO_00330007
+OEO_00010216
+OEO_00330008
+OEO_00140078
+OEO_00050018
+OEO_00240003
+OEO_00010019
+OEO_00010089
+OEO_00020115
+OEO_00340062
+OEO_00320018
+OEO_00320025
+OEO_00310005
+OEO_00020423
+OEO_00030004
+OEO_00010380
+OEO_00020085
+OEO_00010094
+OEO_00320022
+OEO_00000361
+OEO_00000387
+OEO_00020307
+OEO_00000389
+OEO_00110001
+OEO_00240034
+OEO_00010017
+OEO_00000207
+OEO_00010082
+OEO_00010280
+OEO_00000422
+OEO_00010278
+OEO_00010023
+OEO_00010275
+OEO_00010274
+OEO_00010292
+OEO_00320040
+OEO_00000439
+OEO_00010219
+OEO_00000447
+OEO_00000001
+OEO_00000042
+OEO_00000061
+OEO_00000097
+OEO_00000182
+OEO_00000210
+OEO_00000256
+OEO_00000331
+OEO_00000332
+OEO_00000390
+OEO_00000529
+OEO_00000530
+OEO_00000532
+OEO_00000533
+OEO_00010218
+OEO_00010248
+OEO_00010315
+OEO_00020039
+OEO_00020074
+OEO_00140033
+OEO_00140076
+OEO_00140101
+OEO_00240025
+OEO_00240030
+OEO_00240032
+OEO_00310008
+OEO_00360001
+OEO_00010489
+OEO_00010490
+```
+
 ### Changed
 
+- Established changelog maintenance rules for ontology development: every new LESO term and every new direct OEO import should be recorded here before release.
+
 ### Removed
+
+- None.
+
 
 ## [0.0.0] Initial Release - Hello World - 2025-10-10
 
 ### Added
 
-- GitHub repository
-- .gitignore
-- LICENSES (CC0-1.0 License OR MIT)
+- GitHub repository.
+- `.gitignore`.
+- LICENSES (`CC0-1.0` OR `MIT`).
