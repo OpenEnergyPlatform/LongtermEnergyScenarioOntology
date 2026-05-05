@@ -22298,6 +22298,62 @@ pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1652</OEO_0002
     
 
 
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00320002 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00320002">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00320001" />
+        <obo:IAO_0000115>Passenger-kilometre is a transport performance unit for the accumulated transport distance of people where one passenger-kilometre equals the transport distance of 1 km for one person.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">Personenkilometer</obo:IAO_0000118>
+        <oboInOwl:hasExactSynonym>pkm</oboInOwl:hasExactSynonym>
+        <rdfs:isDefinedBy rdf:resource="https://openenergyplatform.org/ontology/oeo/oeo.owl" />
+        <rdfs:label xml:lang="en">passenger-kilometre</rdfs:label>
+        <OEO_00020426>issue: https://github.com/OpenEnergyPlatform/ontology/issues/1272
+pull-request: https://github.com/OpenEnergyPlatform/ontology/pull/1289
+
+Add pkm as synonym:
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/1375
+pull-request: https://github.com/OpenEnergyPlatform/ontology/pull/1388</OEO_00020426>
+    </owl:Class>
+    
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00320003 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00320003">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00320001" />
+        <obo:IAO_0000115>Ton-kilometre is a transport performance unit for the accumulated transport distance of goods where one ton-kilometre equals the transport distance of 1 km for one ton of goods.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">Tonnenkilometer</obo:IAO_0000118>
+        <oboInOwl:hasExactSynonym>tkm</oboInOwl:hasExactSynonym>
+        <rdfs:isDefinedBy rdf:resource="https://openenergyplatform.org/ontology/oeo/oeo.owl" />
+        <rdfs:label xml:lang="en">ton-kilometre</rdfs:label>
+        <OEO_00020426>issue: https://github.com/OpenEnergyPlatform/ontology/issues/1272
+pull-request: https://github.com/OpenEnergyPlatform/ontology/pull/1289
+
+Add tkm as synonym:
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/1375
+pull-request: https://github.com/OpenEnergyPlatform/ontology/pull/1388</OEO_00020426>
+    </owl:Class>
+    
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00320061 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00320061">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00320001" />
+        <obo:IAO_0000115>Vehicle-kilometre is a transport performance unit for the accumulated transport distance of the used vehicles themselves where one vehicle-kilometre equals the transport distance of 1 km for one vehicle.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">Fahrzeugkilometer</obo:IAO_0000118>
+        <oboInOwl:hasExactSynonym>vkm</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Can be obtained from passenger-kilometre/ton-kilometre by dividing through the average number of passengers/tons per vehicle respectively.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://openenergyplatform.org/ontology/oeo/oeo.owl" />
+        <rdfs:label xml:lang="en">vehicle-kilometre</rdfs:label>
+        <OEO_00020426>issue: https://github.com/OpenEnergyPlatform/ontology/issues/1375
+pull-request: https://github.com/OpenEnergyPlatform/ontology/pull/1388
+
+restructure modules:
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/1592
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1652</OEO_00020426>
+    </owl:Class>
+    
+
+
     <!-- https://openenergyplatform.org/ontology/oeo/OEO_00320016 -->
 
     <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00320016">

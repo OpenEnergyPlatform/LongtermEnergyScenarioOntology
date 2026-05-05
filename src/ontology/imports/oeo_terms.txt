@@ -53,6 +53,9 @@ https://openenergyplatform.org/ontology/oeo/OEO_00000009
 https://openenergyplatform.org/ontology/oeo/OEO_00000139
 https://openenergyplatform.org/ontology/oeo/OEO_00020204
 https://openenergyplatform.org/ontology/oeo/OEO_00310015
+https://openenergyplatform.org/ontology/oeo/OEO_00320002
+https://openenergyplatform.org/ontology/oeo/OEO_00320003
+https://openenergyplatform.org/ontology/oeo/OEO_00320061
 https://openenergyplatform.org/ontology/oeo/OEO_00320062
 https://openenergyplatform.org/ontology/oeo/OEO_00320064
 https://openenergyplatform.org/ontology/oeo/OEO_00020208
