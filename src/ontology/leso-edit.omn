@@ -266,6 +266,28 @@ Class: leso:LESO_00000081
         obo:RO_0000052 some oeo:OEO_00000020
     
     
+Class: leso:LESO_00000082
+
+    Annotations: 
+        obo:IAO_0000115 "A nameplate capacity addition value is a quantity value that quantifies the increase in nameplate capacity over a reporting period."@en,
+        rdfs:comment "This class is used for scenario variables reported in units such as GW/yr. It is modeled as a subclass of quantity value rather than of maximum value, because it quantifies a change in capacity rather than a maximum capacity itself."@en,
+        rdfs:label "nameplate capacity addition value"@en
+    
+    SubClassOf: 
+        oeo:OEO_00000350
+    
+    
+Class: leso:LESO_00000083
+
+    Annotations: 
+        obo:IAO_0000115 "An energy storage capacity addition value is a quantity value that quantifies the increase in energy storage capacity over a reporting period."@en,
+        rdfs:comment "This class is used for scenario variables reported in units such as GWh/yr when they denote additions to storage capacity. It is modeled as a subclass of quantity value rather than of maximum value, because it quantifies a change in storage capacity rather than a maximum storage capacity itself."@en,
+        rdfs:label "energy storage capacity addition value"@en
+    
+    SubClassOf: 
+        oeo:OEO_00000350
+    
+    
 Class: obo:BFO_0000015
 
     
@@ -291,6 +313,9 @@ Class: oeo:OEO_00000139
 
     
 Class: oeo:OEO_00000210
+
+    
+Class: oeo:OEO_00000350
 
     
 Class: oeo:OEO_00000331
