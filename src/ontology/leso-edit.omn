@@ -53,6 +53,9 @@ Datatype: rdf:PlainLiteral
 ObjectProperty: obo:BFO_0000051
 
     
+ObjectProperty: obo:IAO_0000136
+
+    
 ObjectProperty: obo:RO_0000052
 
     
@@ -360,6 +363,20 @@ Class: leso:LESO_00000092
 
     SubClassOf:
         oeo:OEO_00000350
+
+
+Class: leso:LESO_00000093
+
+    Annotations:
+        obo:IAO_0000115 "A carbon sequestration quantity value is a quantity value that quantifies the amount of carbon dioxide sequestered, typically by storage."@en,
+        obo:IAO_0000118 "carbon storage quantity value"@en,
+        rdfs:comment "This class should be used in LESO for scenario variables representing sequestered carbon dioxide, for example geological storage quantities reported in mass units."@en,
+        rdfs:label "carbon sequestration quantity value"@en
+
+    SubClassOf:
+        oeo:OEO_00000350,
+        oeo:OEO_00040010 some obo:UO_0000002,
+        obo:IAO_0000136 some oeo:OEO_00000006
     
     
 Class: obo:BFO_0000015
@@ -369,6 +386,9 @@ Class: obo:BFO_0000023
 
     
 Class: oeo:OEO_00000001
+
+    
+Class: oeo:OEO_00000006
 
     
 Class: oeo:OEO_00000020
@@ -471,6 +491,9 @@ Class: oeo:OEO_00310008
 
     
 Class: oeo:OEO_00360001
+
+    
+Class: obo:UO_0000002
 
     
 Individual: oeo:OEO_00000182
