@@ -335,6 +335,31 @@ Class: leso:LESO_00000090
 
     SubClassOf:
         oeo:OEO_00000350
+
+
+Class: leso:LESO_00000091
+
+    Annotations:
+        obo:IAO_0000115 "A stock quantity value is a quantity value that quantifies the stock of entities existing in use, in operation, or otherwise present at a given time."@en,
+        obo:IAO_0000118 "Stock"@en,
+        rdfs:comment "This class should be used in LESO for scenario variables representing stock, for example the stock of vehicles, heat pumps, or similar entities."@en,
+        rdfs:label "stock quantity value"@en
+
+    SubClassOf:
+        oeo:OEO_00000350
+
+
+Class: leso:LESO_00000092
+
+    Annotations:
+        obo:IAO_0000115 "A gross stock addition quantity value is a quantity value that quantifies the gross addition of entities to a stock over a reporting period without subtracting retirements or removals."@en,
+        obo:IAO_0000118 "Sales"@en,
+        obo:IAO_0000118 "new additions"@en,
+        rdfs:comment "This class should be used in LESO for scenario variables representing gross additions to stock, for example sales or new additions such as new vehicle registrations."@en,
+        rdfs:label "gross stock addition quantity value"@en
+
+    SubClassOf:
+        oeo:OEO_00000350
     
     
 Class: obo:BFO_0000015
