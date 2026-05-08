@@ -323,6 +323,18 @@ Class: leso:LESO_00000089
 
     SubClassOf:
         oeo:OEO_00000350
+
+
+Class: leso:LESO_00000090
+
+    Annotations:
+        obo:IAO_0000115 "A material production quantity value is a quantity value that quantifies the amount of material produced over a reporting period."@en,
+        obo:IAO_0000118 "Production"@en,
+        rdfs:comment "This class is used in LESO for scenario variables representing material production quantities. It is intended for annual material output values reported in units such as kt/yr or barrel/yr and is kept broad enough to cover both mass-based and volume-based production reporting."@en,
+        rdfs:label "material production quantity value"@en
+
+    SubClassOf:
+        oeo:OEO_00000350
     
     
 Class: obo:BFO_0000015
