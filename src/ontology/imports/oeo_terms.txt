@@ -107,6 +107,8 @@ https://openenergyplatform.org/ontology/oeo/OEO_00320059
 https://openenergyplatform.org/ontology/oeo/OEO_00000227
 https://openenergyplatform.org/ontology/oeo/OEO_00000240
 https://openenergyplatform.org/ontology/oeo/OEO_00020167
+https://openenergyplatform.org/ontology/oeo/OEO_00020145
+https://openenergyplatform.org/ontology/oeo/OEO_00020146
 https://openenergyplatform.org/ontology/oeo/OEO_00010069
 https://openenergyplatform.org/ontology/oeo/OEO_00010067
 https://openenergyplatform.org/ontology/oeo/OEO_00010065
@@ -144,6 +146,7 @@ https://openenergyplatform.org/ontology/oeo/OEO_00010030
 https://openenergyplatform.org/ontology/oeo/OEO_00230013
 https://openenergyplatform.org/ontology/oeo/OEO_00350000
 https://openenergyplatform.org/ontology/oeo/OEO_00330007
+https://openenergyplatform.org/ontology/oeo/OEO_00330002
 https://openenergyplatform.org/ontology/oeo/OEO_00010216
 https://openenergyplatform.org/ontology/oeo/OEO_00330008
 https://openenergyplatform.org/ontology/oeo/OEO_00140078
@@ -204,6 +207,7 @@ https://openenergyplatform.org/ontology/oeo/OEO_00020074
 https://openenergyplatform.org/ontology/oeo/OEO_00140033
 https://openenergyplatform.org/ontology/oeo/OEO_00140076
 https://openenergyplatform.org/ontology/oeo/OEO_00140101
+https://openenergyplatform.org/ontology/oeo/OEO_00160005
 https://openenergyplatform.org/ontology/oeo/OEO_00240025
 https://openenergyplatform.org/ontology/oeo/OEO_00240030
 https://openenergyplatform.org/ontology/oeo/OEO_00240032
