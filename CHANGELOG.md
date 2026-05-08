@@ -36,7 +36,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 ### Added
 
 - Initial LESO ontology release with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
-- 90 LESO classes added across the core ontology, the transport module, and the industry module.
+- 91 LESO classes added across the core ontology, the transport module, and the industry module.
 - 217 direct OEO seed imports added for reuse and alignment with OEO terminology.
 - Direct OEO cost imports expanded to include the variable cost branch: `variable cost`, `variable production cost`, `fuel cost`, and `electricity cost`.
 
@@ -66,6 +66,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000090` `material production quantity value`: Quantity value for annual material output values, intended for units such as kt/yr or barrel/yr and broad enough to cover both mass-based and volume-based production reporting.
 - `LESO_00000091` `stock quantity value`: Quantity value for stock variables such as the stock of vehicles, heat pumps, or similar entities.
 - `LESO_00000092` `gross stock addition quantity value`: Quantity value for gross additions to stock, intended for variables such as sales, new additions, or new vehicle registrations.
+- `LESO_00000093` `carbon sequestration quantity value`: Quantity value for sequestered carbon dioxide, intended for variables such as geological storage quantities reported in mass units.
 
 #### LESO Transport Module Terms
 
