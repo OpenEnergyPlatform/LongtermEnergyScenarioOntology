@@ -377,6 +377,66 @@ Class: leso:LESO_00000093
         oeo:OEO_00000350,
         oeo:OEO_00040010 some obo:UO_0000002,
         obo:IAO_0000136 some oeo:OEO_00000006
+
+
+Class: leso:LESO_00000094
+
+    Annotations:
+        obo:IAO_0000115 "An energy accounting descriptor is a data descriptor that contains additional information about the accounting boundary of an energy consumption variable."@en,
+        rdfs:comment "This class is intended for LESO metadata about whether energy consumption variables include or exclude reporting components such as non-energy use or international bunkers."@en,
+        rdfs:label "energy accounting descriptor"@en
+
+    SubClassOf:
+        oeo:OEO_00000119,
+        obo:IAO_0000136 some oeo:OEO_00240019
+
+
+Class: leso:LESO_00000095
+
+    Annotations:
+        obo:IAO_0000115 "An energy accounting descriptor including non-energy use is an energy accounting descriptor that indicates that non-energy use is included in the reported energy consumption variable."@en,
+        obo:IAO_0000118 "including non-energy use"@en,
+        rdfs:comment "This descriptor should be used for energy variables whose accounting boundary explicitly includes non-energy use."@en,
+        rdfs:label "energy accounting descriptor including non-energy use"@en
+
+    SubClassOf:
+        leso:LESO_00000094
+
+
+Class: leso:LESO_00000096
+
+    Annotations:
+        obo:IAO_0000115 "An energy accounting descriptor including international bunkers is an energy accounting descriptor that indicates that international bunkers are included in the reported energy consumption variable."@en,
+        obo:IAO_0000118 "including international bunkers"@en,
+        rdfs:comment "This descriptor should be used for energy variables whose accounting boundary explicitly includes international bunkers."@en,
+        rdfs:label "energy accounting descriptor including international bunkers"@en
+
+    SubClassOf:
+        leso:LESO_00000094
+
+
+Class: leso:LESO_00000097
+
+    Annotations:
+        obo:IAO_0000115 "An energy accounting descriptor including international aviation bunkers is an energy accounting descriptor that indicates that international aviation bunkers are included in the reported energy consumption variable."@en,
+        obo:IAO_0000118 "including international aviation bunkers"@en,
+        rdfs:comment "This descriptor should be used for energy variables whose accounting boundary explicitly includes international aviation bunkers."@en,
+        rdfs:label "energy accounting descriptor including international aviation bunkers"@en
+
+    SubClassOf:
+        leso:LESO_00000096
+
+
+Class: leso:LESO_00000098
+
+    Annotations:
+        obo:IAO_0000115 "An energy accounting descriptor including international maritime bunkers is an energy accounting descriptor that indicates that international maritime bunkers are included in the reported energy consumption variable."@en,
+        obo:IAO_0000118 "including international maritime bunkers"@en,
+        rdfs:comment "This descriptor should be used for energy variables whose accounting boundary explicitly includes international maritime bunkers."@en,
+        rdfs:label "energy accounting descriptor including international maritime bunkers"@en
+
+    SubClassOf:
+        leso:LESO_00000096
     
     
 Class: obo:BFO_0000015
@@ -389,6 +449,9 @@ Class: oeo:OEO_00000001
 
     
 Class: oeo:OEO_00000006
+
+    
+Class: oeo:OEO_00000119
 
     
 Class: oeo:OEO_00000020
@@ -464,6 +527,9 @@ Class: oeo:OEO_00140159
 
     
 Class: oeo:OEO_00240003
+
+    
+Class: oeo:OEO_00240019
 
     
 Class: oeo:OEO_00240027

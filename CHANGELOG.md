@@ -36,7 +36,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 ### Added
 
 - Initial LESO ontology release with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
-- 91 LESO classes added across the core ontology, the transport module, and the industry module.
+- 96 LESO classes added across the core ontology, the transport module, and the industry module.
 - 217 direct OEO seed imports added for reuse and alignment with OEO terminology.
 - Direct OEO cost imports expanded to include the variable cost branch: `variable cost`, `variable production cost`, `fuel cost`, and `electricity cost`.
 
@@ -67,6 +67,11 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000091` `stock quantity value`: Quantity value for stock variables such as the stock of vehicles, heat pumps, or similar entities.
 - `LESO_00000092` `gross stock addition quantity value`: Quantity value for gross additions to stock, intended for variables such as sales, new additions, or new vehicle registrations.
 - `LESO_00000093` `carbon sequestration quantity value`: Quantity value for sequestered carbon dioxide, intended for variables such as geological storage quantities reported in mass units.
+- `LESO_00000094` `energy accounting descriptor`: Data descriptor for the accounting boundary of an energy consumption variable.
+- `LESO_00000095` `energy accounting descriptor including non-energy use`: Energy accounting descriptor indicating that non-energy use is included.
+- `LESO_00000096` `energy accounting descriptor including international bunkers`: Energy accounting descriptor indicating that international bunkers are included.
+- `LESO_00000097` `energy accounting descriptor including international aviation bunkers`: Energy accounting descriptor indicating that international aviation bunkers are included.
+- `LESO_00000098` `energy accounting descriptor including international maritime bunkers`: Energy accounting descriptor indicating that international maritime bunkers are included.
 
 #### LESO Transport Module Terms
 
