@@ -36,7 +36,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 ### Added
 
 - Initial LESO ontology release with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
-- 87 LESO classes added across the core ontology, the transport module, and the industry module.
+- 88 LESO classes added across the core ontology, the transport module, and the industry module.
 - 217 direct OEO seed imports added for reuse and alignment with OEO terminology.
 - Direct OEO cost imports expanded to include the variable cost branch: `variable cost`, `variable production cost`, `fuel cost`, and `electricity cost`.
 
@@ -63,6 +63,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000084` `heated building area quantity value`: Area value for the heated area of buildings.
 - `LESO_00000088` `annualized investment cost value`: Quantity value for annualized investment cost values, added because energy system scenario investment cost values are usually reported in annualized form.
 - `LESO_00000089` `production-capacity-specific investment cost value`: Quantity value for investment cost normalized by production capacity, intended for cross-sector units such as EUR/kW, EUR/kWh, or per-unit material production capacity.
+- `LESO_00000090` `material production quantity value`: Quantity value for annual material output values, intended for units such as kt/yr or barrel/yr and broad enough to cover both mass-based and volume-based production reporting.
 
 #### LESO Transport Module Terms
 
