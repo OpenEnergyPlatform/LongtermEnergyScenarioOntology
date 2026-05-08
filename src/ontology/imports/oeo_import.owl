@@ -17705,6 +17705,46 @@ pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1652</OEO_0002
 
     <!-- https://openenergyplatform.org/ontology/oeo/OEO_00020167 -->
 
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00020145">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00040009" />
+        <obo:IAO_0000115>A variable cost is a cost that depends on an amount of goods or services.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="en">unit-level cost</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="de">variable Kosten</obo:IAO_0000118>
+        <rdfs:isDefinedBy rdf:resource="https://openenergyplatform.org/ontology/oeo/oeo.owl" />
+        <rdfs:label xml:lang="en">variable cost</rdfs:label>
+        <OEO_00020426>issue: https://github.com/OpenEnergyPlatform/ontology/issues/891
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/953
+
+Reformulate definition to singular:
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/1257
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1260
+
+make subclass of process attribute
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/1914
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1999</OEO_00020426>
+    </owl:Class>
+    
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00020146 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00020146">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00020145" />
+        <obo:IAO_0000112>An example for variable production cost are costs incurred for raw materials (of which more are needed if production is increased).</obo:IAO_0000112>
+        <obo:IAO_0000115>Variable production costs are costs that depend on the amount of goods or services produced and which are paid by the producer.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">variable Produktionskosten</obo:IAO_0000118>
+        <rdfs:isDefinedBy rdf:resource="https://openenergyplatform.org/ontology/oeo/oeo.owl" />
+        <rdfs:label xml:lang="en">variable production cost</rdfs:label>
+        <OEO_00020426>issue: https://github.com/OpenEnergyPlatform/ontology/issues/891
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/953
+
+make subclass of process attribute
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/1914
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1999</OEO_00020426>
+    </owl:Class>
+    
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00020167 -->
+
     <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00020167">
         <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00040009" />
         <obo:IAO_0000115>Investment costs are costs of a long-term commitment of financial resources in tangible or intangible assets.</obo:IAO_0000115>
@@ -21178,6 +21218,24 @@ pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1155</OEO_0002
 
     <!-- https://openenergyplatform.org/ontology/oeo/OEO_00230013 -->
 
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00160005">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00020145" />
+        <obo:IAO_0000115>A fuel cost is a variable cost that depends on the type and amount of fuel.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">Brennstoffkosten</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="de">Kraftstoffkosten</obo:IAO_0000118>
+        <rdfs:isDefinedBy rdf:resource="https://openenergyplatform.org/ontology/oeo/oeo.owl" />
+        <rdfs:label xml:lang="en">fuel cost</rdfs:label>
+        <OEO_00020426>issue: https://github.com/OpenEnergyPlatform/ontology/issues/1257
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1260
+
+make subclass of process attribute
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/1914
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1999</OEO_00020426>
+    </owl:Class>
+    
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00230013 -->
+
     <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00230013">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000027" />
         <obo:IAO_0000115 xml:lang="en">A population is an aggregate of people in a spatial region.</obo:IAO_0000115>
@@ -23107,6 +23165,22 @@ pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1394</OEO_0002
     </owl:Class>
     
 
+
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00330007 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00330002">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00020145" />
+        <obo:IAO_0000115>An electricity cost is a variable cost that depends on electricity price and amount.</obo:IAO_0000115>
+        <rdfs:isDefinedBy rdf:resource="https://openenergyplatform.org/ontology/oeo/oeo.owl" />
+        <rdfs:label xml:lang="en">electricity cost</rdfs:label>
+        <OEO_00020426>issue: https://github.com/OpenEnergyPlatform/ontology/issues/1365
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1482
+
+make subclass of process attribute
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/1914
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1999</OEO_00020426>
+    </owl:Class>
+    
 
     <!-- https://openenergyplatform.org/ontology/oeo/OEO_00330007 -->
 

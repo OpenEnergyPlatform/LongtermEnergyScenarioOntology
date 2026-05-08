@@ -298,6 +298,31 @@ Class: leso:LESO_00000084
 
     SubClassOf:
         oeo:OEO_00020143
+
+
+Class: leso:LESO_00000088
+
+    Annotations:
+        obo:IAO_0000115 "An annualized investment cost value is a quantity value that quantifies investment cost as an annualized value."@en,
+        obo:IAO_0000118 "Investment Cost"@en,
+        rdfs:comment "This class is used in LESO for scenario variables representing annualized investment cost values. In energy system scenarios, investment cost values are mostly annualized, and this is reflected explicitly in the class name."@en,
+        rdfs:label "annualized investment cost value"@en
+
+    SubClassOf:
+        oeo:OEO_00000350
+
+
+Class: leso:LESO_00000089
+
+    Annotations:
+        obo:IAO_0000115 "A production-capacity-specific investment cost value is a quantity value that quantifies investment cost normalized by production capacity."@en,
+        obo:IAO_0000118 "Capital Cost"@en,
+        obo:IAO_0000118 "specific investment cost"@en,
+        rdfs:comment "This class is used in LESO for scenario variables representing capacity-normalized investment cost values across electricity, storage, and industrial production technologies. It can cover units such as EUR/kW, EUR/kWh, or EUR per unit of material production capacity."@en,
+        rdfs:label "production-capacity-specific investment cost value"@en
+
+    SubClassOf:
+        oeo:OEO_00000350
     
     
 Class: obo:BFO_0000015
