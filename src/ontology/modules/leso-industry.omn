@@ -6,6 +6,7 @@ Prefix: oeo: <https://openenergyplatform.org/ontology/oeo/>
 Prefix: owl: <http://www.w3.org/2002/07/owl#>
 Prefix: rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+Prefix: skos: <http://www.w3.org/2004/02/skos/core#>
 Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
 
 
@@ -36,6 +37,9 @@ AnnotationProperty: obo:IAO_0000118
 
 
 AnnotationProperty: obo:IAO_0000119
+
+
+AnnotationProperty: skos:closeMatch
 
 
 AnnotationProperty: rdfs:comment
@@ -531,6 +535,22 @@ Class: leso:LESO_00000079
         oeo:OEO_00000533 some oeo:OEO_00240028
 
 
+Class: leso:LESO_00000099
+
+    Annotations:
+        obo:IAO_0000115 "Fischer-Tropsch production is a production process in which syngas is converted into liquid synthetic fuels or other liquid hydrocarbons."@en,
+        obo:IAO_0000118 "Fischer-Tropsch process"@en,
+        obo:IAO_0000119 "http://purl.obolibrary.org/obo/RXNO_0000271"@en,
+        rdfs:comment "This class is modeled in LESO as a production process rather than as a chemical reaction class, because it is used to represent an industrial production route in scenario studies."@en,
+        rdfs:label "Fischer-Tropsch production"@en,
+        skos:closeMatch <http://purl.obolibrary.org/obo/RXNO_0000271>
+
+    SubClassOf:
+        oeo:OEO_00240003,
+        oeo:OEO_00000532 some oeo:OEO_00140160,
+        oeo:OEO_00000533 some oeo:OEO_00010156
+
+
 Class: obo:BFO_0000015
 
 
@@ -561,10 +581,16 @@ Class: oeo:OEO_00010315
 Class: oeo:OEO_00010484
 
 
+Class: oeo:OEO_00010156
+
+
 Class: oeo:OEO_00020039
 
 
 Class: oeo:OEO_00020074
+
+
+Class: oeo:OEO_00140160
 
 
 Class: oeo:OEO_00140076

@@ -36,7 +36,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 ### Added
 
 - Initial LESO ontology release with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
-- 91 LESO classes added across the core ontology, the transport module, and the industry module.
+- 92 LESO classes added across the core ontology, the transport module, and the industry module.
 - 217 direct OEO seed imports added for reuse and alignment with OEO terminology.
 - Direct OEO cost imports expanded to include the variable cost branch: `variable cost`, `variable production cost`, `fuel cost`, and `electricity cost`.
 
@@ -139,6 +139,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000077` `glass production`: Non-metallic mineral production with glass as physical output.
 - `LESO_00000078` `calcium oxide production`: Non-metallic mineral production with calcium oxide as physical output.
 - `LESO_00000079` `pulp and paper production`: Aggregated production process for pulp, paper, or both in scenario reporting.
+- `LESO_00000099` `Fischer-Tropsch production`: Production process representing the industrial Fischer-Tropsch route, modeled as a production pathway based on RXNO `Fischer-Tropsch process` and linked with `skos:closeMatch`.
 
 #### Direct OEO Seed Imports
 
