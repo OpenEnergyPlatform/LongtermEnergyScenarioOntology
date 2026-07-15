@@ -37,7 +37,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 - Initial LESO ontology release with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
 - 91 LESO classes added across the core ontology, the transport module, and the industry module.
-- 217 direct OEO seed imports added for reuse and alignment with OEO terminology.
+- 218 direct OEO seed imports added for reuse and alignment with OEO terminology.
 - Direct OEO cost imports expanded to include the variable cost branch: `variable cost`, `variable production cost`, `fuel cost`, and `electricity cost`.
 
 #### LESO Core Terms
@@ -303,6 +303,7 @@ OEO_00240003
 OEO_00010019
 OEO_00010089
 OEO_00020115
+OEO_00020116
 OEO_00340062
 OEO_00320018
 OEO_00320025
