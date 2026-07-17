@@ -377,6 +377,18 @@ Class: leso:LESO_00000093
         oeo:OEO_00000350,
         oeo:OEO_00040010 some obo:UO_0000002,
         obo:IAO_0000136 some oeo:OEO_00000006
+
+
+Class: leso:LESO_00000094
+
+    Annotations:
+        obo:IAO_0000115 "An energy demand value is a quantity value that quantifies an amount of energy required or projected to be required by an entity, sector, or process."@en,
+        obo:IAO_0000118 "energy demand quantity value"@en,
+        rdfs:comment "This class should be used in LESO for scenario variables representing energy demand, for example steam demand. It denotes required or projected energy and should be distinguished from an energy consumption value, which quantifies energy that is actually consumed. The demanded energy form or carrier should be represented separately as contextual information."@en,
+        rdfs:label "energy demand value"@en
+
+    SubClassOf:
+        oeo:OEO_00000350
     
     
 Class: obo:BFO_0000015
