@@ -65,6 +65,7 @@ https://openenergyplatform.org/ontology/oeo/OEO_00020205
 https://openenergyplatform.org/ontology/oeo/OEO_00020256
 https://openenergyplatform.org/ontology/oeo/OEO_00000147
 https://openenergyplatform.org/ontology/oeo/OEO_00020117
+https://openenergyplatform.org/ontology/oeo/OEO_00020127
 https://openenergyplatform.org/ontology/oeo/OEO_00140146
 https://openenergyplatform.org/ontology/oeo/OEO_00240024
 https://openenergyplatform.org/ontology/oeo/OEO_00000159
