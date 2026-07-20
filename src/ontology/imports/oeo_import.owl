@@ -17466,6 +17466,25 @@ pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1928</OEO_0002
     
 
 
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00020127 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00020127">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00040009" />
+        <obo:IAO_0000115>Levelised cost of electricity are the net cost of converting energy to electricity / electric energy over the lifetime of an energy transformation unit. They are calculated considering all relevant costs including investment, operation, maintenance and fuel cost, etc.</obo:IAO_0000115>
+        <obo:IAO_0000118>LCOE</obo:IAO_0000118>
+        <rdfs:comment>Since over the lifetime of an energy transformation unit different costs exhibit different relevance or vary over time, the LCOE differ over the course of the lifetime.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://openenergyplatform.org/ontology/oeo/oeo.owl" />
+        <rdfs:label xml:lang="en">levelised cost of electricity</rdfs:label>
+        <OEO_00020426>issue: https://github.com/OpenEnergyPlatform/ontology/issues/906
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/913
+
+make subclass of process attribute
+issue: https://github.com/OpenEnergyPlatform/ontology/issues/1914
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1999</OEO_00020426>
+    </owl:Class>
+
+
+
     <!-- https://openenergyplatform.org/ontology/oeo/OEO_00020136 -->
 
     <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00020136">
