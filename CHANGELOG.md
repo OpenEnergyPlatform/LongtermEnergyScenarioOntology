@@ -23,7 +23,8 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000096` `ground-source heat pump`: Heat pump that extracts thermal energy from the ground as its heat source.
 - `LESO_00000097` `high-temperature heat pump`: Heat pump designed to supply thermal energy at a temperature classified as high for its application.
 - `LESO_00000098` `low-temperature heat pump`: Heat pump designed to supply thermal energy at a temperature classified as low for its application.
-- `LESO_00000099` `hybrid heat-pump system`: Heat-pump system comprising a heat-pump generator, a combustion heat generator, and a coordinating master control, based on the European Commission definition.
+- `LESO_00000099` `hybrid heat-pump system`: Heater with a combustion-based heater part and a heat-pump part, comprising a coordinating master control according to the European Commission definition.
+- `OEO_00310014` `combustion-based heater`: Imported from OEO for defining the components of a hybrid heat-pump system.
 
 ### Changed
 
