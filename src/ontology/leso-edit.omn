@@ -442,7 +442,9 @@ Class: leso:LESO_00000099
         rdfs:label "hybrid heat-pump system"@en
 
     SubClassOf:
-        oeo:OEO_00000212
+        oeo:OEO_00000210,
+        obo:BFO_0000051 some oeo:OEO_00310014,
+        obo:BFO_0000051 some oeo:OEO_00000212
     
     
 Class: obo:BFO_0000015

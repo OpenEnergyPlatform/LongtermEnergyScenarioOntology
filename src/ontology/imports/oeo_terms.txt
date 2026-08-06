@@ -214,6 +214,7 @@ https://openenergyplatform.org/ontology/oeo/OEO_00240025
 https://openenergyplatform.org/ontology/oeo/OEO_00240030
 https://openenergyplatform.org/ontology/oeo/OEO_00240032
 https://openenergyplatform.org/ontology/oeo/OEO_00310008
+https://openenergyplatform.org/ontology/oeo/OEO_00310014
 https://openenergyplatform.org/ontology/oeo/OEO_00360001
 https://openenergyplatform.org/ontology/oeo/OEO_00010489
 https://openenergyplatform.org/ontology/oeo/OEO_00010490
