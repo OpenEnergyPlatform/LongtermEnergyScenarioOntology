@@ -389,6 +389,60 @@ Class: leso:LESO_00000094
 
     SubClassOf:
         oeo:OEO_00000350
+
+
+Class: leso:LESO_00000095
+
+    Annotations:
+        obo:IAO_0000115 "An air-source heat pump is a heat pump that extracts thermal energy from air as its heat source."@en,
+        rdfs:label "air-source heat pump"@en
+
+    SubClassOf:
+        oeo:OEO_00000212
+
+
+Class: leso:LESO_00000096
+
+    Annotations:
+        obo:IAO_0000115 "A ground-source heat pump is a heat pump that extracts thermal energy from the ground as its heat source."@en,
+        rdfs:label "ground-source heat pump"@en
+
+    SubClassOf:
+        oeo:OEO_00000212
+
+
+Class: leso:LESO_00000097
+
+    Annotations:
+        obo:IAO_0000115 "A high-temperature heat pump is a heat pump designed to supply thermal energy at a temperature classified as high for the relevant application."@en,
+        rdfs:comment "The applicable temperature threshold depends on the study, technology classification, and application context."@en,
+        rdfs:label "high-temperature heat pump"@en
+
+    SubClassOf:
+        oeo:OEO_00000212
+
+
+Class: leso:LESO_00000098
+
+    Annotations:
+        obo:IAO_0000115 "A low-temperature heat pump is a heat pump designed to supply thermal energy at a temperature classified as low for the relevant application."@en,
+        rdfs:comment "The applicable temperature threshold depends on the study, technology classification, and application context."@en,
+        rdfs:label "low-temperature heat pump"@en
+
+    SubClassOf:
+        oeo:OEO_00000212
+
+
+Class: leso:LESO_00000099
+
+    Annotations:
+        obo:IAO_0000115 "A hybrid heat-pump system is a heater designed as a unit that comprises a heat-pump heat generator, a combustion heat generator using gaseous or liquid fuel, and a master control that optimizes the operation of both heat generators."@en,
+        obo:IAO_0000119 "The definition is based on the European Commission definition of 'hybrid heat pump heater' in Commission document Ares(2025)10453708: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=intcom%3AAres%282025%2910453708"@en,
+        obo:IAO_0000118 "hybrid heat pump"@en,
+        rdfs:label "hybrid heat-pump system"@en
+
+    SubClassOf:
+        oeo:OEO_00000212
     
     
 Class: obo:BFO_0000015

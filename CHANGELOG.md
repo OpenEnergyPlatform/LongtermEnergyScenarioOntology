@@ -19,8 +19,11 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 ### Added
 
-- Reserve this section for ontology changes after `0.1.0`.
-- Document every new LESO class and every new direct OEO import here before release.
+- `LESO_00000095` `air-source heat pump`: Heat pump that extracts thermal energy from air as its heat source.
+- `LESO_00000096` `ground-source heat pump`: Heat pump that extracts thermal energy from the ground as its heat source.
+- `LESO_00000097` `high-temperature heat pump`: Heat pump designed to supply thermal energy at a temperature classified as high for its application.
+- `LESO_00000098` `low-temperature heat pump`: Heat pump designed to supply thermal energy at a temperature classified as low for its application.
+- `LESO_00000099` `hybrid heat-pump system`: Heat-pump system comprising a heat-pump generator, a combustion heat generator, and a coordinating master control, based on the European Commission definition.
 
 ### Changed
 
