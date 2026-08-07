@@ -652,7 +652,7 @@ Individual: leso:LESO_00000104
         rdfs:label "chemicals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010166>
-
+    
     Types:
         oeo:OEO_00000227
 
@@ -667,7 +667,6 @@ Individual: leso:LESO_00000105
         obo:IAO_0000118 "Non-Ferrous Metals"@en,
         obo:IAO_0000118 "NE-Metalle und Gießereien"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
-        leso:LESO_00000116 "WZ 2008 C24.4, C24.5",
         rdfs:comment "This scenario category approximately corresponds to the AG Energiebilanzen non-ferrous metals and foundries sector, but its precise boundary may differ. The detailed CRF aluminium, magnesium, lead, zinc, and residual other metal industry sectors are narrower mappings of this aggregate."@en,
         rdfs:label "non-ferrous metals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
@@ -905,3 +904,6 @@ Individual: oeo:OEO_00010357
 
 
 Individual: oeo:OEO_00010358
+
+
+Individual: oeo:OEO_00010359

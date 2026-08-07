@@ -57,11 +57,11 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - Added direct SKOS mappings between all nine LESO scenario industry sectors and the closest available OEO CRF sectors. Detailed CRF categories that are not yet represented in OEO are documented in comments.
 - Added WZ 2008 classification annotations to all nine existing LESO scenario industry sectors and modelled glass and building materials as subsectors of non-metallic minerals.
 - Modelled the energy-intensive industry sector as an aggregation of six non-overlapping LESO sectors while keeping CRF sectors as external SKOS mappings rather than hierarchical parents.
+- Corrected the Manchester syntax of SKOS mapping values by representing their targets as explicit IRIs and removed an unrelated mapping from the chemicals sector to CRF CO2 emissions from biomass.
 
 ### Removed
 
 - None.
-
 
 ## [0.1.0] - 2026-05-05
 
@@ -407,7 +407,6 @@ OEO_00010490
 ### Removed
 
 - None.
-
 
 ## [0.0.0] Initial Release - Hello World - 2025-10-10
 
