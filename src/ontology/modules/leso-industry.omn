@@ -6,6 +6,7 @@ Prefix: oeo: <https://openenergyplatform.org/ontology/oeo/>
 Prefix: owl: <http://www.w3.org/2002/07/owl#>
 Prefix: rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+Prefix: skos: <http://www.w3.org/2004/02/skos/core#>
 Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
 
 
@@ -42,6 +43,15 @@ AnnotationProperty: rdfs:comment
 
 
 AnnotationProperty: rdfs:label
+
+
+AnnotationProperty: skos:broadMatch
+
+
+AnnotationProperty: skos:closeMatch
+
+
+AnnotationProperty: skos:narrowMatch
 
 
 Datatype: rdf:PlainLiteral
@@ -531,6 +541,142 @@ Class: leso:LESO_00000079
         oeo:OEO_00000533 some oeo:OEO_00240028
 
 
+Individual: leso:LESO_00000100
+
+    Annotations:
+        obo:IAO_0000115 "The engineering sector is an industry sector used in long-term energy scenarios to group industrial activities reported under Engineering and approximately corresponding to mechanical engineering activities."@en,
+        obo:IAO_0000118 "Engineering"@en,
+        obo:IAO_0000118 "Maschinenbau"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        rdfs:comment "The AG Energiebilanzen mechanical engineering sector covers WZ 2008 division 28 except group 28.23. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is machinery (CRF 1.A.2.h), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:label "engineering sector"@en,
+
+    Types:
+        oeo:OEO_00000227
+
+
+Individual: leso:LESO_00000101
+
+    Annotations:
+        obo:IAO_0000115 "The food and tobacco sector is an industry sector used in long-term energy scenarios to group industrial activities reported under Food and Tobacco."@en,
+        obo:IAO_0000118 "Food and Tobacco"@en,
+        obo:IAO_0000118 "Ernährung und Tabak"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        rdfs:comment "The AG Energiebilanzen food and tobacco sector covers WZ 2008 divisions 10, 11, and 12. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is food processing, beverages and tobacco (CRF 1.A.2.e), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:label "food and tobacco sector"@en,
+
+    Types:
+        oeo:OEO_00000227
+
+
+Individual: leso:LESO_00000102
+
+    Annotations:
+        obo:IAO_0000115 "The other industries sector is a residual industry sector used in long-term energy scenarios for industrial activities not assigned to another explicitly reported industry category."@en,
+        obo:IAO_0000118 "other Industries"@en,
+        obo:IAO_0000118 "Sonstige Wirtschaftszweige"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        rdfs:comment "This scenario category approximately corresponds to the residual AG Energiebilanzen sector other economic branches, but the exclusions determining the two residual categories may differ. Its closest detailed CRF category is non-specified industry (CRF 1.A.2.m), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:label "other industries sector"@en,
+
+    Types:
+        oeo:OEO_00000227
+
+
+Individual: leso:LESO_00000103
+
+    Annotations:
+        obo:IAO_0000115 "The vehicle construction sector is an industry sector used in long-term energy scenarios to group industrial activities reported under Vehicle Construction."@en,
+        obo:IAO_0000118 "Vehicle Construction"@en,
+        obo:IAO_0000118 "Fahrzeugbau"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        rdfs:comment "The AG Energiebilanzen vehicle construction sector covers WZ 2008 divisions 29 and 30. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is transport equipment (CRF 1.A.2.g), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:label "vehicle construction sector"@en,
+
+    Types:
+        oeo:OEO_00000227
+
+
+Individual: leso:LESO_00000104
+
+    Annotations:
+        obo:IAO_0000115 "The chemicals sector is an industry sector aggregation used in long-term energy scenarios to group industrial activities involving the production of chemical substances and products."@en,
+        obo:IAO_0000118 "Chemicals"@en,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        rdfs:comment "This scenario category approximately aggregates the AG Energiebilanzen basic chemicals and other chemical industry sectors. It is connected to the CRF chemical industry by closeMatch because their reporting boundaries and purposes are not asserted to be identical."@en,
+        rdfs:label "chemicals sector"@en,
+        skos:closeMatch oeo:OEO_00010166,
+	skos:closeMatch oeo:OEO_00010228
+    
+Types:
+        oeo:OEO_00000227
+
+
+Individual: leso:LESO_00000105
+
+    Annotations:
+        obo:IAO_0000115 "The non-ferrous metals sector is an industry sector used in long-term energy scenarios to group industrial activities involving the production and processing of metals other than iron and steel."@en,
+        obo:IAO_0000118 "Non-Ferrous Metals"@en,
+        obo:IAO_0000118 "NE-Metalle und Gießereien"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        rdfs:comment "This scenario category approximately corresponds to the AG Energiebilanzen non-ferrous metals and foundries sector, but its precise boundary may differ. The detailed CRF aluminium, magnesium, lead, and zinc production sectors are narrower mappings of this aggregate."@en,
+        rdfs:label "non-ferrous metals sector"@en,
+        skos:broadMatch oeo:OEO_00010167,
+        skos:narrowMatch oeo:OEO_00010355,
+        skos:narrowMatch oeo:OEO_00010356,
+        skos:narrowMatch oeo:OEO_00010357,
+        skos:narrowMatch oeo:OEO_00010358,
+	skos:broadMatch oeo:OEO:00010359
+
+    Types:
+        oeo:OEO_00000227
+
+
+Individual: leso:LESO_00000106
+
+    Annotations:
+        obo:IAO_0000115 "The non-metallic minerals sector is an industry sector aggregation used in long-term energy scenarios to group industrial activities involving glass, ceramics, cement, lime, stone, earth, and other non-metallic mineral products."@en,
+        obo:IAO_0000118 "Non-Metallic Minerals"@en,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        rdfs:comment "This scenario category aggregates several AG Energiebilanzen sectors, including glass and ceramics and the processing of stone and earth. It is connected to the CRF mineral industry by closeMatch because their boundaries and reporting purposes are not asserted to be identical."@en,
+        rdfs:label "non-metallic minerals sector"@en,
+        skos:broadMatch oeo:OEO_00010041,
+        skos:closeMatch oeo:OEO_00010164
+
+    Types:
+        oeo:OEO_00000227
+
+
+Individual: leso:LESO_00000107
+
+    Annotations:
+        obo:IAO_0000115 "The pulp and paper sector is an industry sector used in long-term energy scenarios to group industrial activities involving the production of pulp, paper, and paper products."@en,
+        obo:IAO_0000118 "Pulp and Paper"@en,
+        obo:IAO_0000118 "Papiergewerbe"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        rdfs:comment "This scenario category approximately corresponds to the AG Energiebilanzen paper industry sector, which covers WZ 2008 division 17. Its closest detailed CRF category is pulp, paper and print (CRF 1.A.2.d), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:label "pulp and paper sector"@en,
+        skos:broadMatch oeo:OEO_00010041
+
+    Types:
+        oeo:OEO_00000227
+
+
+Individual: leso:LESO_00000108
+
+    Annotations:
+        obo:IAO_0000115 "The steel sector is an industry sector used in long-term energy scenarios to group industrial activities involving the production and processing of steel."@en,
+        obo:IAO_0000118 "Steel"@en,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        rdfs:comment "This scenario category is narrower than the complete AG Energiebilanzen metal production category. It is connected to the CRF iron and steel production sector by closeMatch because the scenario category may also cover activities outside the process-emission boundary of CRF 2.C.1."@en,
+        rdfs:label "steel sector"@en,
+        skos:broadMatch oeo:OEO_00010041,
+        skos:closeMatch oeo:OEO_00010168
+
+    Types:
+        oeo:OEO_00000227
+
+
 Class: obo:BFO_0000015
 
 
@@ -544,6 +690,9 @@ Class: oeo:OEO_00000139
 
 
 Class: oeo:OEO_00000210
+
+
+Class: oeo:OEO_00000227
 
 
 Class: oeo:OEO_00000331
@@ -598,3 +747,30 @@ Class: oeo:OEO_00310008
 
 
 Individual: oeo:OEO_00000390
+
+
+Individual: oeo:OEO_00010041
+
+
+Individual: oeo:OEO_00010164
+
+
+Individual: oeo:OEO_00010166
+
+
+Individual: oeo:OEO_00010167
+
+
+Individual: oeo:OEO_00010168
+
+
+Individual: oeo:OEO_00010355
+
+
+Individual: oeo:OEO_00010356
+
+
+Individual: oeo:OEO_00010357
+
+
+Individual: oeo:OEO_00010358
