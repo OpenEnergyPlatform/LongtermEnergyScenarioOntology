@@ -42,10 +42,12 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `OEO_00010356` `CRF sector (IPCC 2006): magnesium production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
 - `OEO_00010357` `CRF sector (IPCC 2006): lead production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
 - `OEO_00010358` `CRF sector (IPCC 2006): zinc production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
+- `OEO_00010359` `CRF sector (IPCC 2006): metal industry - other`: Added as a direct OEO seed import for the residual narrower non-ferrous-metals mapping.
 
 ### Changed
 
 - Added direct SKOS mappings between all nine LESO scenario industry sectors and the closest available OEO CRF sectors. Detailed CRF categories that are not yet represented in OEO are documented in comments.
+- Corrected the Manchester syntax of SKOS mapping values by representing their targets as explicit IRIs and removed an unrelated mapping from the chemicals sector to CRF CO2 emissions from biomass.
 
 ### Removed
 

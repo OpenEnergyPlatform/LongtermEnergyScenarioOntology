@@ -550,6 +550,7 @@ Individual: leso:LESO_00000100
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
         rdfs:comment "The AG Energiebilanzen mechanical engineering sector covers WZ 2008 division 28 except group 28.23. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is machinery (CRF 1.A.2.h), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "engineering sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
     Types:
         oeo:OEO_00000227
@@ -564,6 +565,7 @@ Individual: leso:LESO_00000101
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
         rdfs:comment "The AG Energiebilanzen food and tobacco sector covers WZ 2008 divisions 10, 11, and 12. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is food processing, beverages and tobacco (CRF 1.A.2.e), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "food and tobacco sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
     Types:
         oeo:OEO_00000227
@@ -578,6 +580,7 @@ Individual: leso:LESO_00000102
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
         rdfs:comment "This scenario category approximately corresponds to the residual AG Energiebilanzen sector other economic branches, but the exclusions determining the two residual categories may differ. Its closest detailed CRF category is non-specified industry (CRF 1.A.2.m), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "other industries sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
     Types:
         oeo:OEO_00000227
@@ -592,6 +595,7 @@ Individual: leso:LESO_00000103
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
         rdfs:comment "The AG Energiebilanzen vehicle construction sector covers WZ 2008 divisions 29 and 30. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is transport equipment (CRF 1.A.2.g), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "vehicle construction sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
     Types:
         oeo:OEO_00000227
@@ -605,10 +609,10 @@ Individual: leso:LESO_00000104
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
         rdfs:comment "This scenario category approximately aggregates the AG Energiebilanzen basic chemicals and other chemical industry sectors. It is connected to the CRF chemical industry by closeMatch because their reporting boundaries and purposes are not asserted to be identical."@en,
         rdfs:label "chemicals sector"@en,
-        skos:closeMatch oeo:OEO_00010166,
-	skos:closeMatch oeo:OEO_00010228
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
+        skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010166>
     
-Types:
+    Types:
         oeo:OEO_00000227
 
 
@@ -619,14 +623,15 @@ Individual: leso:LESO_00000105
         obo:IAO_0000118 "Non-Ferrous Metals"@en,
         obo:IAO_0000118 "NE-Metalle und Gießereien"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
-        rdfs:comment "This scenario category approximately corresponds to the AG Energiebilanzen non-ferrous metals and foundries sector, but its precise boundary may differ. The detailed CRF aluminium, magnesium, lead, and zinc production sectors are narrower mappings of this aggregate."@en,
+        rdfs:comment "This scenario category approximately corresponds to the AG Energiebilanzen non-ferrous metals and foundries sector, but its precise boundary may differ. The detailed CRF aluminium, magnesium, lead, zinc, and residual other metal industry sectors are narrower mappings of this aggregate."@en,
         rdfs:label "non-ferrous metals sector"@en,
-        skos:broadMatch oeo:OEO_00010167,
-        skos:narrowMatch oeo:OEO_00010355,
-        skos:narrowMatch oeo:OEO_00010356,
-        skos:narrowMatch oeo:OEO_00010357,
-        skos:narrowMatch oeo:OEO_00010358,
-	skos:broadMatch oeo:OEO:00010359
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010167>,
+        skos:narrowMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010355>,
+        skos:narrowMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010356>,
+        skos:narrowMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010357>,
+        skos:narrowMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010358>,
+        skos:narrowMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010359>
 
     Types:
         oeo:OEO_00000227
@@ -640,8 +645,8 @@ Individual: leso:LESO_00000106
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
         rdfs:comment "This scenario category aggregates several AG Energiebilanzen sectors, including glass and ceramics and the processing of stone and earth. It is connected to the CRF mineral industry by closeMatch because their boundaries and reporting purposes are not asserted to be identical."@en,
         rdfs:label "non-metallic minerals sector"@en,
-        skos:broadMatch oeo:OEO_00010041,
-        skos:closeMatch oeo:OEO_00010164
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
+        skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010164>
 
     Types:
         oeo:OEO_00000227
@@ -656,7 +661,7 @@ Individual: leso:LESO_00000107
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
         rdfs:comment "This scenario category approximately corresponds to the AG Energiebilanzen paper industry sector, which covers WZ 2008 division 17. Its closest detailed CRF category is pulp, paper and print (CRF 1.A.2.d), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "pulp and paper sector"@en,
-        skos:broadMatch oeo:OEO_00010041
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
     Types:
         oeo:OEO_00000227
@@ -670,8 +675,8 @@ Individual: leso:LESO_00000108
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
         rdfs:comment "This scenario category is narrower than the complete AG Energiebilanzen metal production category. It is connected to the CRF iron and steel production sector by closeMatch because the scenario category may also cover activities outside the process-emission boundary of CRF 2.C.1."@en,
         rdfs:label "steel sector"@en,
-        skos:broadMatch oeo:OEO_00010041,
-        skos:closeMatch oeo:OEO_00010168
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
+        skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010168>
 
     Types:
         oeo:OEO_00000227
@@ -774,3 +779,6 @@ Individual: oeo:OEO_00010357
 
 
 Individual: oeo:OEO_00010358
+
+
+Individual: oeo:OEO_00010359
