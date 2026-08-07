@@ -26,10 +26,26 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000099` `hybrid heat-pump system`: Heater with a combustion-based heater part and a heat-pump part, comprising a coordinating master control according to the European Commission definition.
 - `OEO_00310014` `combustion-based heater`: Imported from OEO for defining the components of a hybrid heat-pump system.
 - `OEO_00020494` `ethene`: Imported from OEO for annotating scenario variables concerning ethene or ethylene.
+- `LESO_00000100` `engineering sector`: Scenario sector approximately aligned with AGEB mechanical engineering and mapped to the broader CRF manufacturing-industries-and-construction sector.
+- `LESO_00000101` `food and tobacco sector`: Scenario sector approximately aligned with AGEB food and tobacco and mapped to the broader CRF manufacturing-industries-and-construction sector.
+- `LESO_00000102` `other industries sector`: Residual scenario industry sector approximately aligned with AGEB other economic branches.
+- `LESO_00000103` `vehicle construction sector`: Scenario sector approximately aligned with AGEB vehicle construction and CRF transport equipment.
+- `LESO_00000104` `chemicals sector`: Scenario aggregation of basic and other chemical industries, with a close mapping to the CRF chemical industry.
+- `LESO_00000105` `non-ferrous metals sector`: Scenario sector with narrower CRF mappings to aluminium, magnesium, lead, and zinc production.
+- `LESO_00000106` `non-metallic minerals sector`: Scenario aggregation covering glass, ceramics, stone, earth, and related mineral industries.
+- `LESO_00000107` `pulp and paper sector`: Scenario sector approximately aligned with the AGEB paper industry sector.
+- `LESO_00000108` `steel sector`: Scenario sector narrower than the complete AGEB metal-production category and closely mapped to CRF iron and steel production.
+- `OEO_00010041` `CRF sector (IPCC 2006): manufacturing industries and construction`: Added as a direct OEO seed import and used as the `skos:broadMatch` target for the four detailed scenario industry sectors.
+- `OEO_00010164` `CRF sector (IPCC 2006): mineral industry`: Added as a direct OEO seed import for mapping the non-metallic minerals sector.
+- `OEO_00010167` `CRF sector (IPCC 2006): metal industry`: Added as a direct OEO seed import for mapping the non-ferrous metals sector.
+- `OEO_00010355` `CRF sector (IPCC 2006): aluminium production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
+- `OEO_00010356` `CRF sector (IPCC 2006): magnesium production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
+- `OEO_00010357` `CRF sector (IPCC 2006): lead production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
+- `OEO_00010358` `CRF sector (IPCC 2006): zinc production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
 
 ### Changed
 
-- None.
+- Added direct SKOS mappings between all nine LESO scenario industry sectors and the closest available OEO CRF sectors. Detailed CRF categories that are not yet represented in OEO are documented in comments.
 
 ### Removed
 
