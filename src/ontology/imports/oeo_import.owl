@@ -18599,6 +18599,28 @@ pull request: https://github.com/OpenEnergyPlatform/ontology/pull/1915</OEO_0002
     
 
 
+    <!-- https://openenergyplatform.org/ontology/oeo/OEO_00020494 -->
+
+    <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00020494">
+        <rdfs:subClassOf rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00140159" />
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000529" />
+                <owl:hasValue rdf:resource="https://openenergyplatform.org/ontology/oeo/OEO_00000182" />
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Ethene, or colloquially ethylene, is a hydrocarbon with the chemical formula H2C=CH2. It is gaseous in its normal state and can be used as a combustion fuel.</obo:IAO_0000115>
+        <obo:IAO_0000118 xml:lang="de">Ethen</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="de">Ethylen</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="en">ethylene</obo:IAO_0000118>
+        <rdfs:isDefinedBy rdf:resource="https://openenergyplatform.org/ontology/oeo/oeo.owl" />
+        <rdfs:label xml:lang="en">ethene</rdfs:label>
+        <OEO_00020426>issue: https://github.com/OpenEnergyPlatform/ontology/issues/2167
+pull request: https://github.com/OpenEnergyPlatform/ontology/pull/2260</OEO_00020426>
+    </owl:Class>
+
+
+
     <!-- https://openenergyplatform.org/ontology/oeo/OEO_00030000 -->
 
     <owl:Class rdf:about="https://openenergyplatform.org/ontology/oeo/OEO_00030000">
