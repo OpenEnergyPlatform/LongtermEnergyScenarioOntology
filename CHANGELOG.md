@@ -43,6 +43,10 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `OEO_00010357` `CRF sector (IPCC 2006): lead production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
 - `OEO_00010358` `CRF sector (IPCC 2006): zinc production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
 - `OEO_00010359` `CRF sector (IPCC 2006): metal industry - other`: Added as a direct OEO seed import for the residual narrower non-ferrous-metals mapping.
+- `OEO_00020463` `combined cycle gas power plant`: Added as a direct OEO seed import for annotating combined-cycle gas power plants.
+- `OEO_00020464` `open cycle gas power plant`: Added as a direct OEO seed import for annotating open-cycle gas power plants.
+- `OEO_00110019` `transmission grid`: Added as a direct OEO seed import for annotating electricity transmission grids.
+- `OEO_00110020` `distribution grid`: Added as a direct OEO seed import for annotating electricity distribution grids.
 
 ### Changed
 
