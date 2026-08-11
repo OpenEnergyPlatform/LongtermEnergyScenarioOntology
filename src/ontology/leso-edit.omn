@@ -183,6 +183,18 @@ Class: leso:LESO_00000028
         obo:RO_0000087 some leso:LESO_00000025
     
     
+Class: leso:LESO_00000109
+
+    Annotations:
+        obo:IAO_0000115 "A building retrofit is a process in which components or technical systems of an existing building are added, replaced, or modified to improve its performance while the building retains its identity."@en,
+        rdfs:comment "In long-term energy scenarios, building retrofits typically concern modifications intended to improve the energy performance of existing buildings."@en,
+        rdfs:label "building retrofit"@en
+
+    SubClassOf:
+        obo:BFO_0000015,
+        obo:RO_0000057 some leso:LESO_00000021
+
+
 Class: leso:LESO_00000034
 
     Annotations: 
