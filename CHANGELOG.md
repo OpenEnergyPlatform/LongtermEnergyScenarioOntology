@@ -35,6 +35,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000106` `non-metallic minerals sector`: Scenario aggregation covering glass, ceramics, stone, earth, and related mineral industries.
 - `LESO_00000107` `pulp and paper sector`: Scenario sector approximately aligned with the AGEB paper industry sector.
 - `LESO_00000108` `steel sector`: Scenario sector narrower than the complete AGEB metal-production category and closely mapped to CRF iron and steel production.
+- `LESO_00000109` `building retrofit`: Process in which an existing building is modified while retaining its identity, typically to improve its energy performance in long-term energy scenarios.
 - `OEO_00010041` `CRF sector (IPCC 2006): manufacturing industries and construction`: Added as a direct OEO seed import and used as the `skos:broadMatch` target for the four detailed scenario industry sectors.
 - `OEO_00010164` `CRF sector (IPCC 2006): mineral industry`: Added as a direct OEO seed import for mapping the non-metallic minerals sector.
 - `OEO_00010167` `CRF sector (IPCC 2006): metal industry`: Added as a direct OEO seed import for mapping the non-ferrous metals sector.
