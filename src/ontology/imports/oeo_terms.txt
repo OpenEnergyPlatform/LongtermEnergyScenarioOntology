@@ -1,5 +1,8 @@
 https://openenergyplatform.org/ontology/oeo/OEO_00010035
 https://openenergyplatform.org/ontology/oeo/OEO_00010041
+https://openenergyplatform.org/ontology/oeo/OEO_00000368
+https://openenergyplatform.org/ontology/oeo/OEO_00000504
+https://openenergyplatform.org/ontology/oeo/OEO_00010467
 https://openenergyplatform.org/ontology/oeo/OEO_00010000
 https://openenergyplatform.org/ontology/oeo/OEO_00000068
 https://openenergyplatform.org/ontology/oeo/OEO_00010024
@@ -42,6 +45,7 @@ https://openenergyplatform.org/ontology/oeo/OEO_00010355
 https://openenergyplatform.org/ontology/oeo/OEO_00010356
 https://openenergyplatform.org/ontology/oeo/OEO_00010357
 https://openenergyplatform.org/ontology/oeo/OEO_00010358
+https://openenergyplatform.org/ontology/oeo/OEO_00010359
 https://openenergyplatform.org/ontology/oeo/OEO_00010201
 https://openenergyplatform.org/ontology/oeo/OEO_00010200
 https://openenergyplatform.org/ontology/oeo/OEO_00010168

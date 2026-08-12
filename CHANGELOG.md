@@ -42,10 +42,21 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `OEO_00010356` `CRF sector (IPCC 2006): magnesium production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
 - `OEO_00010357` `CRF sector (IPCC 2006): lead production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
 - `OEO_00010358` `CRF sector (IPCC 2006): zinc production`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
+- `OEO_00010359` `CRF sector (IPCC 2006): other metal industry`: Added as a direct OEO seed import for a narrower non-ferrous-metals mapping.
+- `LESO_00000116` `WZ 2008 classification code`: Annotation property for recording the Wirtschaftszweige 2008 boundary associated with a LESO scenario sector.
+- `LESO_00000117` `LESO scenario industry sector division`: Sector division that organises LESO industry-sector categories independently of the CRF reporting structure.
+- `LESO_00000118` `energy-intensive industry sector`: Industry-sector aggregation comprising chemicals, steel, non-ferrous metals, pulp and paper, glass, and building materials.
+- `LESO_00000119` `glass sector`: Scenario industry sector aligned with WZ 2008 group C23.1.
+- `LESO_00000120` `building materials sector`: Scenario industry sector covering WZ 2008 division C23 except group C23.1.
+- `OEO_00000368` `sector division`: Imported from OEO to type the LESO scenario industry sector division.
+- `OEO_00000504` `is defined by`: Imported from OEO to connect scenario sectors to their sector division.
+- `OEO_00010467` `has subsector`: Imported from OEO to represent sector aggregations and their constituent sectors.
 
 ### Changed
 
 - Added direct SKOS mappings between all nine LESO scenario industry sectors and the closest available OEO CRF sectors. Detailed CRF categories that are not yet represented in OEO are documented in comments.
+- Added WZ 2008 classification annotations to all nine existing LESO scenario industry sectors and modelled glass and building materials as subsectors of non-metallic minerals.
+- Modelled the energy-intensive industry sector as an aggregation of six non-overlapping LESO sectors while keeping CRF sectors as external SKOS mappings rather than hierarchical parents.
 
 ### Removed
 
