@@ -36,6 +36,13 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000107` `pulp and paper sector`: Scenario sector approximately aligned with the AGEB paper industry sector.
 - `LESO_00000108` `steel sector`: Scenario sector narrower than the complete AGEB metal-production category and closely mapped to CRF iron and steel production.
 - `LESO_00000109` `building retrofit`: Process in which an existing building is modified while retaining its identity, typically to improve its energy performance in long-term energy scenarios.
+- `LESO_00000110` `reporting boundary specification`: Data descriptor for stating whether an entity or category is included in or excluded from the calculation boundary of a reported value.
+- `LESO_00000111` `inclusion specification`: Reporting-boundary specification for categories included in a reported value.
+- `LESO_00000112` `exclusion specification`: Reporting-boundary specification for categories excluded from a reported value.
+- `LESO_00000113` `non-energy use inclusion specification`: Inclusion descriptor for reported values whose boundary includes non-energy use.
+- `LESO_00000114` `non-energy use exclusion specification`: Exclusion descriptor for reported values whose boundary excludes non-energy use.
+- `LESO_00000115` `international bunkers inclusion specification`: Inclusion descriptor for reported values whose boundary includes international aviation and maritime bunkers.
+- `OEO_00000119` `data descriptor`: Added as a direct OEO seed import and used as the parent of reporting boundary specification.
 - `OEO_00010041` `CRF sector (IPCC 2006): manufacturing industries and construction`: Added as a direct OEO seed import and used as the `skos:broadMatch` target for the four detailed scenario industry sectors.
 - `OEO_00010164` `CRF sector (IPCC 2006): mineral industry`: Added as a direct OEO seed import for mapping the non-metallic minerals sector.
 - `OEO_00010167` `CRF sector (IPCC 2006): metal industry`: Added as a direct OEO seed import for mapping the non-ferrous metals sector.
@@ -57,6 +64,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `OEO_00020464` `open cycle gas power plant`: Added as a direct OEO seed import for annotating open-cycle gas power plants.
 - `OEO_00110019` `transmission grid`: Added as a direct OEO seed import for annotating electricity transmission grids.
 - `OEO_00110020` `distribution grid`: Added as a direct OEO seed import for annotating electricity distribution grids.
+- `OEO_00410056` `energy transmission function`: Added as a direct OEO seed import for representing the function realized by transmission grids.
 
 ### Changed
 
