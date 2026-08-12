@@ -195,6 +195,73 @@ Class: leso:LESO_00000109
         obo:RO_0000057 some leso:LESO_00000021
 
 
+Class: leso:LESO_00000110
+
+    Annotations:
+        obo:IAO_0000115 "A reporting boundary specification is a data descriptor that states whether an entity or category is included in or excluded from the scope used to calculate a reported data value."@en,
+        rdfs:label "reporting boundary specification"@en
+
+    SubClassOf:
+        oeo:OEO_00000119
+
+
+Class: leso:LESO_00000111
+
+    Annotations:
+        obo:IAO_0000115 "An inclusion specification is a reporting boundary specification that states that an entity or category is included within a reporting boundary."@en,
+        rdfs:label "inclusion specification"@en
+
+    SubClassOf:
+        leso:LESO_00000110
+
+    DisjointWith:
+        leso:LESO_00000112
+
+
+Class: leso:LESO_00000112
+
+    Annotations:
+        obo:IAO_0000115 "An exclusion specification is a reporting boundary specification that states that an entity or category is excluded from a reporting boundary."@en,
+        rdfs:label "exclusion specification"@en
+
+    SubClassOf:
+        leso:LESO_00000110
+
+
+Class: leso:LESO_00000113
+
+    Annotations:
+        obo:IAO_0000115 "A non-energy use inclusion specification is an inclusion specification that states that non-energy use is included within a reporting boundary."@en,
+        rdfs:label "non-energy use inclusion specification"@en
+
+    SubClassOf:
+        leso:LESO_00000111,
+        obo:IAO_0000136 some oeo:OEO_00010211
+
+
+Class: leso:LESO_00000114
+
+    Annotations:
+        obo:IAO_0000115 "A non-energy use exclusion specification is an exclusion specification that states that non-energy use is excluded from a reporting boundary."@en,
+        rdfs:label "non-energy use exclusion specification"@en
+
+    SubClassOf:
+        leso:LESO_00000112,
+        obo:IAO_0000136 some oeo:OEO_00010211
+
+
+Class: leso:LESO_00000115
+
+    Annotations:
+        obo:IAO_0000115 "An international bunkers inclusion specification is an inclusion specification that states that international bunkers are included within a reporting boundary."@en,
+        rdfs:comment "This descriptor assumes that 'bunkers' denotes international aviation and maritime bunkers."@en,
+        rdfs:label "international bunkers inclusion specification"@en
+
+    SubClassOf:
+        leso:LESO_00000111,
+        obo:IAO_0000136 value oeo:OEO_00010200
+
+
 Class: leso:LESO_00000034
 
     Annotations: 
