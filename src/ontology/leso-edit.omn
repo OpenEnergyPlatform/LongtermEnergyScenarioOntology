@@ -7,6 +7,7 @@ Prefix: oeo: <https://openenergyplatform.org/ontology/oeo/>
 Prefix: owl: <http://www.w3.org/2002/07/owl#>
 Prefix: rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+Prefix: skos: <http://www.w3.org/2004/02/skos/core#>
 Prefix: xml: <http://www.w3.org/XML/1998/namespace>
 Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
 
@@ -46,6 +47,9 @@ AnnotationProperty: rdfs:comment
     
 AnnotationProperty: rdfs:label
 
+
+AnnotationProperty: skos:broadMatch
+
     
 Datatype: rdf:PlainLiteral
 
@@ -78,6 +82,9 @@ ObjectProperty: oeo:OEO_00000532
 
     
 ObjectProperty: oeo:OEO_00000533
+
+
+ObjectProperty: oeo:OEO_00000504
 
     
 ObjectProperty: oeo:OEO_00010234
@@ -260,6 +267,59 @@ Class: leso:LESO_00000115
     SubClassOf:
         leso:LESO_00000111,
         obo:IAO_0000136 value oeo:OEO_00010200
+
+
+Class: leso:LESO_00000124
+
+    Annotations:
+        obo:IAO_0000115 "A technology configuration specification is a data descriptor that states how a technology is configured with respect to a component, process, or technical feature."@en,
+        rdfs:comment "A technology configuration specification describes the represented technical configuration and not the reporting or financial boundary of a data value."@en,
+        rdfs:label "technology configuration specification"@en
+
+    SubClassOf:
+        oeo:OEO_00000119
+
+
+Class: leso:LESO_00000125
+
+    Annotations:
+        obo:IAO_0000115 "A CCS technology configuration specification is a technology configuration specification that states whether the represented technology configuration includes carbon capture and storage."@en,
+        obo:IAO_0000118 "CCS configuration specification"@en,
+        rdfs:comment "Carbon capture and storage denotes a process combining carbon capture with intended permanent carbon sequestration. Carbon capture and utilization or capture without intended permanent storage should not be classified using this specification."@en,
+        rdfs:label "CCS technology configuration specification"@en
+
+    SubClassOf:
+        leso:LESO_00000124,
+        obo:IAO_0000136 some oeo:OEO_00010141
+
+
+Class: leso:LESO_00000126
+
+    Annotations:
+        obo:IAO_0000115 "A CCS-equipped technology specification is a CCS technology configuration specification that states that the represented technology configuration includes carbon capture and storage."@en,
+        obo:IAO_0000118 "with CCS"@en,
+        obo:IAO_0000118 "w/ CCS"@en,
+        rdfs:comment "This specification concerns the physical technology configuration. It does not imply that a reported investment or cost value includes every component of the carbon dioxide transport and storage chain."@en,
+        rdfs:label "CCS-equipped technology specification"@en
+
+    SubClassOf:
+        leso:LESO_00000125
+
+    DisjointWith:
+        leso:LESO_00000127
+
+
+Class: leso:LESO_00000127
+
+    Annotations:
+        obo:IAO_0000115 "A non-CCS technology specification is a CCS technology configuration specification that states that the represented technology configuration does not include carbon capture and storage."@en,
+        obo:IAO_0000118 "without CCS"@en,
+        obo:IAO_0000118 "w/o CCS"@en,
+        rdfs:comment "This specification must be asserted explicitly. Under the open-world assumption, the absence of a CCS-equipped technology specification does not establish that a represented technology configuration excludes CCS."@en,
+        rdfs:label "non-CCS technology specification"@en
+
+    SubClassOf:
+        leso:LESO_00000125
 
 
 Class: leso:LESO_00000034
@@ -524,6 +584,53 @@ Class: leso:LESO_00000099
         oeo:OEO_00000210,
         obo:BFO_0000051 some oeo:OEO_00310014,
         obo:BFO_0000051 some oeo:OEO_00000212
+
+
+Individual: leso:LESO_00000121
+
+    Annotations:
+        obo:IAO_0000115 "The LESO scenario land sector division is a sector division used to organise land-related categories for harmonising long-term energy scenario variables."@en,
+        rdfs:comment "This sector division distinguishes scenario categories for continuing land use and land-use change. It remains separate from the CRF and KSG sector divisions, whose broader LULUCF sectors are connected through SKOS mappings."@en,
+        rdfs:label "LESO scenario land sector division"@en
+
+    Types:
+        oeo:OEO_00000368
+
+
+Individual: leso:LESO_00000122
+
+    Annotations:
+        obo:IAO_0000115 "The land-use sector is an agriculture, forestry and land use sector used in long-term energy scenarios to cover greenhouse gas emissions and removals associated with land remaining in the same land-use category during the reporting period."@en,
+        obo:IAO_0000118 "Land Use"@en,
+        obo:IAO_0000119 <https://unfccc.int/topics/land-use/workstreams/land-use--land-use-change-and-forestry-lulucf/reporting-of-the-lulucf-sector-by-parties-included-in-annex-i-to-the-convention>,
+        rdfs:comment "This sector may be associated with either emissions or removals. The sign and quantity-value type of reported data must therefore be represented independently of this sector classification."@en,
+        rdfs:label "land-use sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010048>,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010071>
+
+    Types:
+        oeo:OEO_00010035
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000121
+
+
+Individual: leso:LESO_00000123
+
+    Annotations:
+        obo:IAO_0000115 "The land-use-change sector is an agriculture, forestry and land use sector used in long-term energy scenarios to cover greenhouse gas emissions and removals associated with land converted from one land-use category to another during the reporting period."@en,
+        obo:IAO_0000118 "Land-Use Change"@en,
+        obo:IAO_0000119 <https://unfccc.int/topics/land-use/workstreams/land-use--land-use-change-and-forestry-lulucf/reporting-of-the-lulucf-sector-by-parties-included-in-annex-i-to-the-convention>,
+        rdfs:comment "This sector may be associated with either emissions or removals. A negative reported emission value can express a net removal under a study's sign convention, but that sign does not change the sector classification."@en,
+        rdfs:label "land-use-change sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010048>,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010071>
+
+    Types:
+        oeo:OEO_00010035
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000121
     
     
 Class: obo:BFO_0000015
