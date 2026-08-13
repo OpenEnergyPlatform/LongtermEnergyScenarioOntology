@@ -269,6 +269,59 @@ Class: leso:LESO_00000115
         obo:IAO_0000136 value oeo:OEO_00010200
 
 
+Class: leso:LESO_00000124
+
+    Annotations:
+        obo:IAO_0000115 "A technology configuration specification is a data descriptor that states how a technology is configured with respect to a component, process, or technical feature."@en,
+        rdfs:comment "A technology configuration specification describes the represented technical configuration and not the reporting or financial boundary of a data value."@en,
+        rdfs:label "technology configuration specification"@en
+
+    SubClassOf:
+        oeo:OEO_00000119
+
+
+Class: leso:LESO_00000125
+
+    Annotations:
+        obo:IAO_0000115 "A CCS technology configuration specification is a technology configuration specification that states whether the represented technology configuration includes carbon capture and storage."@en,
+        obo:IAO_0000118 "CCS configuration specification"@en,
+        rdfs:comment "Carbon capture and storage denotes a process combining carbon capture with intended permanent carbon sequestration. Carbon capture and utilization or capture without intended permanent storage should not be classified using this specification."@en,
+        rdfs:label "CCS technology configuration specification"@en
+
+    SubClassOf:
+        leso:LESO_00000124,
+        obo:IAO_0000136 some oeo:OEO_00010141
+
+
+Class: leso:LESO_00000126
+
+    Annotations:
+        obo:IAO_0000115 "A CCS-equipped technology specification is a CCS technology configuration specification that states that the represented technology configuration includes carbon capture and storage."@en,
+        obo:IAO_0000118 "with CCS"@en,
+        obo:IAO_0000118 "w/ CCS"@en,
+        rdfs:comment "This specification concerns the physical technology configuration. It does not imply that a reported investment or cost value includes every component of the carbon dioxide transport and storage chain."@en,
+        rdfs:label "CCS-equipped technology specification"@en
+
+    SubClassOf:
+        leso:LESO_00000125
+
+    DisjointWith:
+        leso:LESO_00000127
+
+
+Class: leso:LESO_00000127
+
+    Annotations:
+        obo:IAO_0000115 "A non-CCS technology specification is a CCS technology configuration specification that states that the represented technology configuration does not include carbon capture and storage."@en,
+        obo:IAO_0000118 "without CCS"@en,
+        obo:IAO_0000118 "w/o CCS"@en,
+        rdfs:comment "This specification must be asserted explicitly. Under the open-world assumption, the absence of a CCS-equipped technology specification does not establish that a represented technology configuration excludes CCS."@en,
+        rdfs:label "non-CCS technology specification"@en
+
+    SubClassOf:
+        leso:LESO_00000125
+
+
 Class: leso:LESO_00000034
 
     Annotations: 

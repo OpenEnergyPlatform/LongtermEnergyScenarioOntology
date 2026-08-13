@@ -69,6 +69,10 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000123` `land-use-change sector`: Scenario sector for emissions and removals associated with conversion from one land-use category to another.
 - `OEO_00010048` `CRF sector (IPCC 2006): land use, land-use change and forestry`: Added as a direct OEO seed import and used as a broader mapping for the LESO land sectors.
 - `OEO_00010071` `KSG sector land use, land-use change and forestry`: Added as a direct OEO seed import and used as a broader mapping for the LESO land sectors.
+- `LESO_00000124` `technology configuration specification`: Data descriptor for stating how a technology is configured with respect to a component, process, or technical feature.
+- `LESO_00000125` `CCS technology configuration specification`: Technology-configuration descriptor for distinguishing whether carbon capture and storage is included.
+- `LESO_00000126` `CCS-equipped technology specification`: Descriptor for technology configurations that include CCS, with `with CCS` and `w/ CCS` as alternative labels.
+- `LESO_00000127` `non-CCS technology specification`: Descriptor for technology configurations that explicitly exclude CCS, with `without CCS` and `w/o CCS` as alternative labels.
 
 ### Changed
 
@@ -77,6 +81,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - Modelled the energy-intensive industry sector as an aggregation of six non-overlapping LESO sectors while keeping CRF sectors as external SKOS mappings rather than hierarchical parents.
 - Corrected the Manchester syntax of SKOS mapping values by representing their targets as explicit IRIs and removed an unrelated mapping from the chemicals sector to CRF CO2 emissions from biomass.
 - Distinguished land use from land-use change as two LESO scenario sectors while keeping emission/removal quantity types and numerical sign conventions independent from the sector classification.
+- Added explicit, disjoint CCS-equipped and non-CCS technology configuration descriptors without treating absent CCS information as logical evidence for a non-CCS configuration.
 
 ### Removed
 
