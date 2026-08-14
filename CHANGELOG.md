@@ -75,6 +75,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000127` `non-CCS technology specification`: Descriptor for technology configurations that explicitly exclude CCS, with `without CCS` and `w/o CCS` as alternative labels.
 - `LESO_00000128` `energy transition`: Transformative process in which the structure of an energy system changes substantially and persistently, with `Energiewende` as a German alternative label.
 - `OEO_00140149` `transformative measure`: Added as a direct OEO seed import and used as the parent of energy transition.
+- `LESO_00000129` `fugitive emission`: Emission involving intentional or unintentional releases from equipment or systems, potentially comprising multiple gases.
 
 ### Changed
 
@@ -85,6 +86,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - Distinguished land use from land-use change as two LESO scenario sectors while keeping emission/removal quantity types and numerical sign conventions independent from the sector classification.
 - Added explicit, disjoint CCS-equipped and non-CCS technology configuration descriptors without treating absent CCS information as logical evidence for a non-CCS configuration.
 - Distinguished the general energy-transition process from model-specific investment aggregations labelled `Energiewende`.
+- Added fugitive emission as a process-level emission category without introducing a separate fugitive-emission quantity value.
 
 ### Removed
 

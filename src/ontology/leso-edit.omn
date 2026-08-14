@@ -334,6 +334,18 @@ Class: leso:LESO_00000128
         oeo:OEO_00140149
 
 
+Class: leso:LESO_00000129
+
+    Annotations:
+        obo:IAO_0000115 "A fugitive emission is an emission that releases one or more gases through intentional or unintentional leakage, venting, flaring, evaporation, or another release from equipment or systems during extraction, processing, production, storage, transmission, distribution, transport, or use, excluding combustion undertaken to produce useful energy."@en,
+        obo:IAO_0000119 <https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol2.html>,
+        rdfs:comment "A fugitive emission may release multiple gases. Depending on the system, these can include methane, carbon dioxide, nitrous oxide, hydrofluorocarbons, perfluorocarbons, sulphur hexafluoride, or other gaseous substances."@en,
+        rdfs:label "fugitive emission"@en
+
+    SubClassOf:
+        oeo:OEO_00000147
+
+
 Class: leso:LESO_00000034
 
     Annotations: 
