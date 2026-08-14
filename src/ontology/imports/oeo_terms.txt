@@ -1,4 +1,5 @@
 https://openenergyplatform.org/ontology/oeo/OEO_00010035
+https://openenergyplatform.org/ontology/oeo/OEO_00140149
 https://openenergyplatform.org/ontology/oeo/OEO_00010048
 https://openenergyplatform.org/ontology/oeo/OEO_00010071
 https://openenergyplatform.org/ontology/oeo/OEO_00010041
