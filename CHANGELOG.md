@@ -73,6 +73,8 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000125` `CCS technology configuration specification`: Technology-configuration descriptor for distinguishing whether carbon capture and storage is included.
 - `LESO_00000126` `CCS-equipped technology specification`: Descriptor for technology configurations that include CCS, with `with CCS` and `w/ CCS` as alternative labels.
 - `LESO_00000127` `non-CCS technology specification`: Descriptor for technology configurations that explicitly exclude CCS, with `without CCS` and `w/o CCS` as alternative labels.
+- `LESO_00000128` `energy transition`: Transformative process in which the structure of an energy system changes substantially and persistently, with `Energiewende` as a German alternative label.
+- `OEO_00140149` `transformative measure`: Added as a direct OEO seed import and used as the parent of energy transition.
 
 ### Changed
 
@@ -82,6 +84,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - Corrected the Manchester syntax of SKOS mapping values by representing their targets as explicit IRIs and removed an unrelated mapping from the chemicals sector to CRF CO2 emissions from biomass.
 - Distinguished land use from land-use change as two LESO scenario sectors while keeping emission/removal quantity types and numerical sign conventions independent from the sector classification.
 - Added explicit, disjoint CCS-equipped and non-CCS technology configuration descriptors without treating absent CCS information as logical evidence for a non-CCS configuration.
+- Distinguished the general energy-transition process from model-specific investment aggregations labelled `Energiewende`.
 
 ### Removed
 
