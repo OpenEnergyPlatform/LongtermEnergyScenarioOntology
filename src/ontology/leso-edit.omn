@@ -269,6 +269,20 @@ Class: leso:LESO_00000115
         obo:IAO_0000136 value oeo:OEO_00010200
 
 
+Class: leso:LESO_00000130
+
+    Annotations:
+        obo:IAO_0000115 "A non-heating energy-use specification is a reporting boundary specification that specifies that a reported energy-use value covers energy uses other than heating."@en,
+        obo:IAO_0000118 "non-heating"@en,
+        obo:IAO_0000118 "appliance and lighting"@en,
+        obo:IAO_0000118 "appliances and lighting"@en,
+        rdfs:comment "The precise coverage of non-heating energy use depends on the reporting convention of the source scenario. It can encompass appliance and lighting use, process cooling, space cooling and ventilation, and auxiliary energy. These component categories need not all be present, and 'appliances and lighting' should not be interpreted as an exhaustive definition in every dataset. In LESO, this specification is used particularly for energy consumption values concerning the residential and commercial sectors."@en,
+        rdfs:label "non-heating energy-use specification"@en
+
+    SubClassOf:
+        leso:LESO_00000110
+
+
 Class: leso:LESO_00000124
 
     Annotations:
