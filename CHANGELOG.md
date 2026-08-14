@@ -76,6 +76,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000128` `energy transition`: Transformative process in which the structure of an energy system changes substantially and persistently, with `Energiewende` as a German alternative label.
 - `OEO_00140149` `transformative measure`: Added as a direct OEO seed import and used as the parent of energy transition.
 - `LESO_00000129` `fugitive emission`: Emission involving intentional or unintentional releases from equipment or systems, potentially comprising multiple gases.
+- `LESO_00000130` `non-heating energy-use specification`: Reporting-boundary descriptor for non-heating energy uses, including scenario-dependent categories such as appliances and lighting, cooling, ventilation, and auxiliary energy.
 
 ### Changed
 
