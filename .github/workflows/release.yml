@@ -1,10 +1,13 @@
-name: Release CI
+name: LESO release
+
 on:
   push:
-    # only on release commits
-    # https://stackoverflow.com/a/71076957/1169798
     tags:
       - 'v[0-9]+.[0-9]+.[0-9]+'
+
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -12,62 +15,55 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with:
-          distribution: 'adopt'
+          distribution: temurin
           java-version: '21'
-
-      - name: restore dependencies
-        id: cache-dependencies
-        uses: actions/cache/restore@v4
+      - name: Check release version and date
+        run: |
+          test "$GITHUB_REF_NAME" = "v$(cat VERSION)"
+          release_date="$(sed -n 's/^date-released: //p' CITATION.cff)"
+          [[ "$release_date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          grep -Fq "## [$(cat VERSION)] - $release_date" CHANGELOG.md
+      - name: Download ROBOT 1.9.10
+        run: curl -fL --retry 3 https://github.com/ontodev/robot/releases/download/v1.9.10/robot.jar -o robot.jar
+      - name: Build and validate ontology
+        env:
+          ROBOT_JAR: ${{ github.workspace }}/robot.jar
+        run: bash src/ontology/build.sh
+      - name: Prepare documentation site
+        run: |
+          mkdir -p build/site
+          cp docs/index.html build/site/index.html
+          cp build/leso-edit.owl build/leso-industry.owl build/leso-transport.owl build/leso-full.owl build/site/
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
         with:
-          path: '*.jar'
-          key: robot-1-9-7-widoco-1-4-25
-      - name: fetch dependencies
-        if: steps.cache-dependencies.outputs.cache-hit != 'true'
+          name: leso-owl
+          path: |
+            build/*.owl
+            build/robot-report-*.tsv
+      - name: Attach OWL files to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          wget https://github.com/ontodev/robot/releases/download/v1.9.7/robot.jar -O robot.jar
-          wget https://github.com/dgarijo/Widoco/releases/download/v1.4.25/widoco-1.4.25-jar-with-dependencies_JDK-17.jar -O widoco.jar
-      - name: store dependencies
-        uses: actions/cache/save@v4
-        if: steps.cache-dependencies.outputs.cache-hit != 'true'
-        with:
-          path: '*.jar'
-          key: ${{ steps.cache-dependencies.outputs.cache-primary-key }}
-
-      - name: merge ontology
-        run: |
-          java -jar robot.jar \
-            --catalog src/ontology/catalog-v001.xml \
-            merge \
-              --input src/ontology/oto.ttl \
-            unmerge \
-              --input-iri https://raw.githubusercontent.com/BFO-ontology/BFO/v2.0/bfo.owl \
-              --output build/oto.ttl
-      - name: build documentation
-        run: |
-          java -jar widoco.jar \
-            -ontFile build/oto.ttl \
-            -rewriteAll \
-            -uniteSections \
-            -noPlaceHolderText \
-            -outFolder build/
-      - name: rename index file
-        run: mv build/doc/index-en.html build/doc/index.html
-
-      - name: upload artifacts
-        id: deployment
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" build/leso-edit.owl build/leso-industry.owl build/leso-transport.owl build/leso-full.owl --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" build/leso-edit.owl build/leso-industry.owl build/leso-transport.owl build/leso-full.owl --verify-tag --generate-notes --title "LESO $GITHUB_REF_NAME"
+          fi
+      - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: build/doc
+          path: build/site
 
   deploy:
     needs: build
+    runs-on: ubuntu-latest
     permissions:
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
     steps:
       - name: Deploy to GitHub Pages
         id: deployment

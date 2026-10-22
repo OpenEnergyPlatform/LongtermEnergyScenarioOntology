@@ -15,7 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Maintenance rule:
 Every new LESO term and every new direct OEO import should be recorded in this changelog before the next release is cut.
 
-## [Unreleased]
+## [0.1.0] - pending first release
+
+This release candidate contains 111 LESO classes, 16 LESO individuals, one LESO annotation property, and 241 direct OEO seed imports.
+The local OEO import is pinned to version 2.8.0.
 
 ### Added
 
@@ -93,16 +96,16 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 - None.
 
-## [0.1.0] - 2026-05-05
+### Initial ontology content prepared 2026-05-05
 
-### Added
+#### Added
 
-- Initial LESO ontology release with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
+- Initial LESO ontology content with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
 - 92 LESO classes added across the core ontology, the transport module, and the industry module.
 - 219 direct OEO seed imports added for reuse and alignment with OEO terminology.
 - Direct OEO cost imports expanded to include the variable cost branch: `variable cost`, `variable production cost`, `fuel cost`, and `electricity cost`.
 
-#### LESO Core Terms
+##### LESO Core Terms
 
 - `LESO_00000020` `traditional biomass`: Biomass aggregate of wood fuels, agricultural by-products, and dung used for heating and cooking.
 - `LESO_00000021` `building`: Broad building class for scenario variables where OEO currently lacks a general building class.
@@ -131,7 +134,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000093` `carbon sequestration quantity value`: Quantity value for sequestered carbon dioxide, intended for variables such as geological storage quantities reported in mass units.
 - `LESO_00000094` `energy demand value`: Quantity value for required or projected energy, distinguished from realized energy consumption and usable with energy forms such as steam as contextual annotations.
 
-#### LESO Transport Module Terms
+##### LESO Transport Module Terms
 
 - `LESO_00000049` `vehicle category role`: Role used to classify vehicles in harmonised scenario reporting categories.
 - `LESO_00000050` `passenger car segment role`: Vehicle category role for passenger car size segments.
@@ -163,7 +166,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000086` `freight transport performance value`: Transport performance value for accumulated freight transport distance.
 - `LESO_00000087` `vehicle distance value`: Transport performance value for accumulated vehicle travel distance.
 
-#### LESO Industry Module Terms
+##### LESO Industry Module Terms
 
 - `LESO_00000001` `metal production`: Production process with a metal as physical output.
 - `LESO_00000004` `steel production`: Metal production with steel as physical output.
@@ -203,7 +206,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000078` `calcium oxide production`: Non-metallic mineral production with calcium oxide as physical output.
 - `LESO_00000079` `pulp and paper production`: Aggregated production process for pulp, paper, or both in scenario reporting.
 
-#### Direct OEO Seed Imports
+##### Direct OEO Seed Imports
 
 The following direct OEO seed terms are imported and tracked in `src/ontology/imports/oeo_terms.txt`.  
 Supporting dependency terms from BFO, RO, and IAO are resolved separately and are not repeated here.
@@ -430,15 +433,15 @@ OEO_00010489
 OEO_00010490
 ```
 
-### Changed
+#### Changed
 
 - Established changelog maintenance rules for ontology development: every new LESO term and every new direct OEO import should be recorded here before release.
 
-### Removed
+#### Removed
 
 - None.
 
-## [0.0.0] Initial Release - Hello World - 2025-10-10
+## [0.0.0] Repository creation - 2025-10-10
 
 ### Added
 

@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: CC0-1.0
 
 cff-version: 1.2.0
-message: "If you use this software, please cite it using these metadata."
+message: "If you use this ontology, please cite it using these metadata."
 authors:
   - family-names: "Hülk"
     given-names: "Ludwig"
@@ -14,6 +14,4 @@ title: "Long-term Energy Scenario Ontology (LESO)"
 type: software
 license: CC0-1.0
 version: 0.1.0
-doi: null
-date-released: 2025-06-27
 url: "https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/"

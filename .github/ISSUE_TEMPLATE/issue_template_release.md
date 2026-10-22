@@ -1,36 +1,27 @@
 ---
-name: Release Issue
-about: For a new release
-title: Release - Minor Version - 0.1.0
-labels:
-  [
-    "priority: critical :fire:",
-    "status: active :construction:",
-    "type: release :rocket:",
-    "part: github :octocat:",
-  ]
-assignees: "Ludee"
+name: Release issue
+about: Track a LESO ontology release
+title: "Release v0.1.0"
+labels: []
+assignees: ""
 ---
 
-## Description of the release
+## Scope
 
-Describe the release in as much detail as possible.
+Version and planned date:
 
-## Details of the release
+Changes included:
 
-**Name:** Find an appropriate and memorable name for the release that will help it be remembered.
-**Git tag:** v0.1.0 "super-repo Minor Release v0.1.0"
-**Release Manager:** Choose a responsible person.
-**Date:** Arrange a convenient date
+Changes deferred:
 
-## Workflow checklist
+## Checklist
 
-- [ ] I am aware of the workflow in [RELEASE_PROCEDURE.md](https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/blob/production/RELEASE_PROCEDURE.md)
-- [ ] 4. 🐙 Create a `Draft GitHub Release`
-- [ ] 5. 💠 Create a `release` branch
-- [ ] 6. 📝 Update the version files (CHANGELOG.md, CITATION.cff)
-- [ ] 7. 🐙 Create a Release Pull Request
-- [ ] 8. 💠 Set the `Git Tag`
-- [ ] 9. 🐙 Publish `GitHub Release`
-- [ ] 10. 💻 Update the documentation
-- [ ] 11. 🐙 Set up new development
+- [ ] Confirm `VERSION`, `CITATION.cff`, OMN version IRIs, and `CHANGELOG.md` agree.
+- [ ] Confirm direct OEO seed imports and LESO terms are recorded in the changelog.
+- [ ] Run `src/ontology/build.sh` and review the ROBOT reports.
+- [ ] Merge a reviewed release pull request into `production`.
+- [ ] Confirm GitHub Pages uses GitHub Actions as its source.
+- [ ] Tag the merged `production` commit and confirm the release workflow passes.
+- [ ] Check the four OWL assets in GitHub Releases and downloads on GitHub Pages.
+
+See [RELEASE_PROCEDURE.md](https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/blob/production/RELEASE_PROCEDURE.md).
