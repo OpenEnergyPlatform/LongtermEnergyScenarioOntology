@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
     <uri id="LESO local OEO import" name="https://openenergyplatform.org/ontology/oeo/" uri="imports/oeo_import.owl"/>
-    <uri id="LESO local OEO release import" name="https://openenergyplatform.org/ontology/oeo/releases/2.8.0/oeo.owl" uri="imports/oeo_import.owl"/>
-    <uri id="LESO local OEO full import" name="https://openenergyplatform.org/ontology/oeo/releases/2.8.0/oeo-full.owl" uri="imports/oeo_import.owl"/>
+    <uri id="LESO local OEO release import" name="https://openenergyplatform.org/ontology/oeo/releases/2.14.0/oeo.owl" uri="imports/oeo_import.owl"/>
+    <uri id="LESO local OEO full import" name="https://openenergyplatform.org/ontology/oeo/releases/2.14.0/oeo-full.owl" uri="imports/oeo_import.owl"/>
     <uri id="LESO edit ontology" name="https://openenergyplatform.org/ontology/leso/" uri="leso-edit.omn"/>
     <uri id="LESO edit ontology OMN version" name="https://openenergyplatform.org/ontology/leso/releases/0.1.0/leso-edit.omn" uri="leso-edit.omn"/>
     <uri id="LESO transport module" name="https://openenergyplatform.org/ontology/leso/modules/transport/" uri="modules/leso-transport.omn"/>

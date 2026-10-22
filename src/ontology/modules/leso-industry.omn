@@ -94,7 +94,7 @@ ObjectProperty: oeo:OEO_00000504
 ObjectProperty: oeo:OEO_00010467
 
 
-ObjectProperty: oeo:OEO_00010234
+ObjectProperty: oeo:OEO_00020462
 
 
 ObjectProperty: oeo:OEO_00240025
@@ -195,7 +195,7 @@ Class: leso:LESO_00000010
     SubClassOf:
         leso:LESO_00000005,
         oeo:OEO_00000532 some leso:LESO_00000017,
-        oeo:OEO_00010234 some oeo:OEO_00000139
+        oeo:OEO_00020462 some oeo:OEO_00000139
 
 
 Class: leso:LESO_00000011
@@ -208,7 +208,7 @@ Class: leso:LESO_00000011
     SubClassOf:
         leso:LESO_00000006,
         oeo:OEO_00000532 some leso:LESO_00000019,
-        oeo:OEO_00010234 some oeo:OEO_00000139
+        oeo:OEO_00020462 some oeo:OEO_00000139
 
 
 Class: leso:LESO_00000012
@@ -230,7 +230,7 @@ Class: leso:LESO_00000013
 
     SubClassOf:
         leso:LESO_00000012,
-        oeo:OEO_00010234 some oeo:OEO_00000139
+        oeo:OEO_00020462 some oeo:OEO_00000139
 
 
 Class: leso:LESO_00000014

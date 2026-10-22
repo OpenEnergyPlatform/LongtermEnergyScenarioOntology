@@ -17,8 +17,14 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 ## [0.1.0] - pending first release
 
-This release candidate contains 111 LESO classes, 16 LESO individuals, one LESO annotation property, and 241 direct OEO seed imports.
-The local OEO import is pinned to version 2.8.0.
+This release candidate contains 111 LESO classes, 16 LESO individuals, one LESO annotation property, and 248 OEO seed terms.
+The local OEO import is pinned to version 2.14.0.
+
+### Changed
+
+- Updated the local full OEO import from 2.8.0 to 2.14.0. All previously listed 241 OEO seed terms remain present and non-deprecated; `OEO_00010248` changed its preferred label from “heat generation process” to “heat gain process” without changing its IRI.
+- Replaced the newly deprecated `OEO_00010234` (“has energy input”) with `OEO_00020462` (“decreases energy”) in three industry process axioms.
+- Corrected the OEO seed list with seven directly referenced terms: `OEO_00000020` (greenhouse gas), `OEO_00000350` (quantity value), `OEO_00010079` (emission value), `OEO_00020143` (area value), `OEO_00040010` (has unit), `OEO_00320000` (transport performance value), and `OEO_00020462` (decreases energy).
 
 ### Added
 

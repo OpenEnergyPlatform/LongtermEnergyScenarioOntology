@@ -6,14 +6,14 @@ This folder contains the editable source files for the Long-term Energy Scenario
 
 - `leso-edit.omn` is the primary editable LESO ontology source.
 - `modules/leso-industry.omn` and `modules/leso-transport.omn` contain the editable sector modules.
-- `imports/oeo_import.owl` is the local imported OEO module used by LESO.
-- `imports/oeo_terms.txt` is the seed list for the local OEO import.
+- `imports/oeo_import.owl` is the local full OEO release used by LESO.
+- `imports/oeo_terms.txt` inventories OEO seed terms and external ontology terms; the local OWL file is the full OEO release.
 - `catalog-v001.xml` resolves ontology imports to the local files.
 - `build.sh` converts the OMN sources, merges the import closure, runs ROBOT reports, and checks consistency with ELK.
 
 This mirrors the OEO repository style more closely: editable ontology source is tracked as OMN, while merged or converted OWL files are treated as generated artifacts rather than primary source files.
 
-The imported OEO module is derived from OEO 2.8.0. Its 241 direct seed terms are listed in `imports/oeo_terms.txt`. The first LESO release keeps this pin so that its mappings and definitions remain reproducible; a later OEO update needs a separate terminology review. The LESO source defines 111 classes, 16 individuals, and one annotation property.
+The local full OEO release is pinned to OEO 2.14.0. Its 248 OEO seed terms and 11 external ontology terms are listed in `imports/oeo_terms.txt`. All OEO terms directly referenced by LESO are present and non-deprecated in OEO 2.14.0. OEO_00010248 is now labeled “heat gain process” (formerly “heat generation process”); the IRI remains unchanged. The LESO source defines 111 classes, 16 individuals, and one annotation property.
 
 ## Opening in Protege
 
