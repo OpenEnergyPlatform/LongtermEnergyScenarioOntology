@@ -283,6 +283,33 @@ Class: leso:LESO_00000130
         leso:LESO_00000110
 
 
+Class: leso:LESO_00000131
+
+    Annotations:
+        obo:IAO_0000115 "A gross reporting specification is a reporting boundary specification indicating that a quantity is reported before specified deductions, offsets, losses, removals, or internal consumption are subtracted."@en,
+        obo:IAO_0000118 "gross"@en,
+        rdfs:comment "The components not deducted from a gross value depend on the reporting convention and should be documented separately."@en,
+        rdfs:label "gross reporting specification"@en
+
+    SubClassOf:
+        leso:LESO_00000110
+
+    DisjointWith:
+        leso:LESO_00000132
+
+
+Class: leso:LESO_00000132
+
+    Annotations:
+        obo:IAO_0000115 "A net reporting specification is a reporting boundary specification indicating that a quantity is reported after specified deductions, offsets, losses, removals, or internal consumption are subtracted."@en,
+        obo:IAO_0000118 "net"@en,
+        rdfs:comment "The components deducted from a net value depend on the reporting convention and should be documented separately."@en,
+        rdfs:label "net reporting specification"@en
+
+    SubClassOf:
+        leso:LESO_00000110
+
+
 Class: leso:LESO_00000124
 
     Annotations:

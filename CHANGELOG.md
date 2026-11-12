@@ -77,6 +77,8 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `OEO_00140149` `transformative measure`: Added as a direct OEO seed import and used as the parent of energy transition.
 - `LESO_00000129` `fugitive emission`: Emission involving intentional or unintentional releases from equipment or systems, potentially comprising multiple gases.
 - `LESO_00000130` `non-heating energy-use specification`: Reporting-boundary descriptor for non-heating energy uses, including scenario-dependent categories such as appliances and lighting, cooling, ventilation, and auxiliary energy.
+- `LESO_00000131` `gross reporting specification`: Reporting-boundary descriptor for values reported before specified deductions, offsets, losses, removals, or internal consumption.
+- `LESO_00000132` `net reporting specification`: Reporting-boundary descriptor for values reported after specified deductions, offsets, losses, removals, or internal consumption.
 
 ### Changed
 
