@@ -66,6 +66,9 @@ ObjectProperty: obo:RO_0000052
 ObjectProperty: obo:RO_0000057
 
     
+ObjectProperty: obo:RO_0000081
+
+
 ObjectProperty: obo:RO_0000087
 
     
@@ -120,11 +123,12 @@ Class: leso:LESO_00000022
 
     Annotations: 
         obo:IAO_0000115 "A building energy efficiency role is a role borne by a building in a scenario classification according to its energy efficiency relative to other buildings in the same study context."@en,
-        rdfs:comment "The exact threshold for high, medium, or low efficiency should be specified in the scenario study rather than encoded as a universal OWL axiom."@en,
+        rdfs:comment "This role represents a study-dependent classification of a building, not its physical energy efficiency itself. The classification can differ between study contexts without requiring a physical change to the building. The exact threshold for high, medium, or low efficiency should be specified in the scenario study rather than encoded as a universal OWL axiom."@en,
         rdfs:label "building energy efficiency role"@en
     
     SubClassOf: 
-        obo:BFO_0000023
+        obo:BFO_0000023,
+        obo:RO_0000081 some leso:LESO_00000021
     
     
 Class: leso:LESO_00000023
@@ -443,7 +447,7 @@ Class: leso:LESO_00000081
     
     SubClassOf: 
         obo:BFO_0000023,
-        obo:RO_0000052 some oeo:OEO_00000020
+        obo:RO_0000081 some oeo:OEO_00000020
     
     
 Class: leso:LESO_00000082
