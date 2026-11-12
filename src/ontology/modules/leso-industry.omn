@@ -548,12 +548,24 @@ Class: leso:LESO_00000079
 
     Annotations:
         obo:IAO_0000115 "Pulp and paper production is a production process representing the industrial production of pulp, paper, or both as an aggregated reporting category used in scenario studies."@en,
-        rdfs:comment "This class is modeled as an aggregate LESO production category for harmonising scenario variables. It uses paper as output anchor because OEO currently provides a paper class but no corresponding pulp class in LESO."@en,
+        rdfs:comment "This class is modeled as an aggregate LESO production category for harmonising scenario variables. Its output restriction allows pulp, paper, or both, so it covers pulp-only production, paper-only production, and integrated pulp and paper production without requiring both outputs."@en,
         rdfs:label "pulp and paper production"@en
 
     SubClassOf:
         oeo:OEO_00240003,
-        oeo:OEO_00000533 some oeo:OEO_00240028
+        oeo:OEO_00000533 some (leso:LESO_00000133 or oeo:OEO_00240028)
+
+
+Class: leso:LESO_00000133
+
+    Annotations:
+        obo:IAO_0000115 "Pulp is a portion of matter composed of cellulose-rich fibres separated from wood, other plant material, recovered paper, or textiles for industrial use."@en,
+        obo:IAO_0000119 <https://en.wikipedia.org/wiki/Pulp_(paper)>,
+        rdfs:comment "This class denotes papermaking pulp, including virgin and recycled pulp, rather than fruit pulp."@en,
+        rdfs:label "pulp"@en
+
+    SubClassOf:
+        oeo:OEO_00000331
 
 
 Individual: leso:LESO_00000117

@@ -17,11 +17,12 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 ## [0.1.0] - pending first release
 
-This release candidate contains 111 LESO classes, 16 LESO individuals, one LESO annotation property, and 248 OEO seed terms.
+This release candidate contains 112 LESO classes, 16 LESO individuals, one LESO annotation property, and 248 OEO seed terms.
 The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Corrected the output restriction of pulp and paper production (`LESO_00000079`) to allow pulp or paper, including production of both, instead of requiring paper output in every case.
 - Added electric arc furnace steel production (`LESO_00000009`) as an additional parent of DRI-EAF steel production (`LESO_00000010`) and scrap-EAF steel production (`LESO_00000011`), preserving their primary/secondary production classifications and existing input axioms.
 - Updated the local full OEO import from 2.8.0 to 2.14.0. All previously listed 241 OEO seed terms remain present and non-deprecated; `OEO_00010248` changed its preferred label from “heat generation process” to “heat gain process” without changing its IRI.
 - Replaced the newly deprecated `OEO_00010234` (“has energy input”) with `OEO_00020462` (“decreases energy”) in three industry process axioms.
@@ -29,6 +30,7 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Added
 
+- `LESO_00000133` `pulp`: Portion of matter composed of cellulose-rich fibres separated from virgin or recovered sources for industrial use, with Wikipedia's "Pulp (paper)" article as the definition source.
 - `LESO_00000095` `air-source heat pump`: Heat pump that extracts thermal energy from air as its heat source.
 - `LESO_00000096` `ground-source heat pump`: Heat pump that extracts thermal energy from the ground as its heat source.
 - `LESO_00000097` `high-temperature heat pump`: Heat pump designed to supply thermal energy at a temperature classified as high for its application.
