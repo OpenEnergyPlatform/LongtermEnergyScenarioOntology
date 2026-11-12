@@ -252,6 +252,7 @@ https://openenergyplatform.org/ontology/oeo/OEO_00010477
 https://openenergyplatform.org/ontology/oeo/OEO_00370002
 https://openenergyplatform.org/ontology/oeo/OEO_00040004
 http://purl.obolibrary.org/obo/BFO_0000001
+http://purl.obolibrary.org/obo/BFO_0000008
 http://purl.obolibrary.org/obo/BFO_0000038
 http://purl.obolibrary.org/obo/BFO_0000148
 http://purl.obolibrary.org/obo/BFO_0000015

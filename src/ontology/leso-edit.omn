@@ -485,13 +485,14 @@ Class: leso:LESO_00000083
 Class: leso:LESO_00000084
 
     Annotations:
-        obo:IAO_0000115 "A heated building area quantity value is an area value that indicates the area of buildings that is heated."@en,
+        obo:IAO_0000115 "A heated building area quantity value is an area value that quantifies the floor area associated with heated spaces in buildings within a specified reporting context."@en,
         obo:IAO_0000118 "heated floor area quantity value"@en,
-        rdfs:comment "This class is used in LESO for scenario variables representing heated building area in the residential and commercial sectors. It is modeled under area value until a broader energy service demand quantity value class is available in OEO."@en,
+        rdfs:comment "This class is used for heated floor-area indicators in the residential and commercial sectors, rather than building footprints, facade areas, or areas refurbished during a period. It inherits the area-unit and size axioms of OEO area value; it does not use area-per-time units. The reporting boundary, area measurement or calculation basis, and reference time or period must be documented in the data. Gross floor area, net floor area, living area, and model-derived Gebaeudenutzflaeche must not be treated as equivalent merely because they are expressed in square metres. This area is an energy-service indicator, not an amount of energy consumed. Scenario projections and zero values do not require an actual heating-process instance. It remains under area value until a broader energy service demand quantity value class is available in OEO."@en,
         rdfs:label "heated building area quantity value"@en
 
     SubClassOf:
-        oeo:OEO_00020143
+        oeo:OEO_00020143,
+        oeo:OEO_00370002 some obo:BFO_0000008
 
 
 Class: leso:LESO_00000088
@@ -598,27 +599,40 @@ Class: leso:LESO_00000092
 Class: leso:LESO_00000093
 
     Annotations:
-        obo:IAO_0000115 "A carbon sequestration quantity value is a quantity value that quantifies the amount of carbon dioxide sequestered, typically by storage."@en,
+        obo:IAO_0000115 "A carbon sequestration quantity value is a quantity value that quantifies carbon sequestered in a carbon pool during a specified reporting period, expressed on a carbon-dioxide mass basis as a period total or an average sequestration rate."@en,
         obo:IAO_0000118 "carbon storage quantity value"@en,
-        rdfs:comment "This class should be used in LESO for scenario variables representing sequestered carbon dioxide, for example geological storage quantities reported in mass units."@en,
+        obo:IAO_0000119 <https://www.ipcc.ch/sr15/chapter/glossary/>,
+        obo:IAO_0000119 <https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-12/>,
+        rdfs:comment "The definition is based on IPCC (2018), Global Warming of 1.5 C, Annex I: Glossary, entries on carbon sequestration, CCS, and carbon dioxide removal, and IPCC (2022), Climate Change 2022: Mitigation of Climate Change, Working Group III, Chapter 12, section 12.3. This class measures sequestration during a reporting interval, not the cumulative or remaining stock of stored carbon. It can cover biological and geological sequestration; storage medium and duration belong in the reporting context. Period totals use CO2-mass units such as Mt CO2; average rates use composite mass-per-time units such as Mt CO2/yr. Carbon may be stored in forms other than molecular CO2, but values reported as mass of elemental carbon must be converted to the stated CO2-mass basis. This basis is not a multi-gas CO2-equivalent aggregation. Sequestration does not by itself establish atmospheric CO2 removal or net negative emissions: capture and storage of fossil CO2 is not atmospheric removal. The reporting period, source and storage scope, sign convention, and gross/net accounting, including treatment of losses, must be documented in the data. Zero and projected values do not require an actual storage-process instance."@en,
         rdfs:label "carbon sequestration quantity value"@en
 
     SubClassOf:
         oeo:OEO_00000350,
-        oeo:OEO_00040010 some obo:UO_0000002,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000002 or
+                (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some obo:UO_0000002)
+                 and (oeo:OEO_00010477 some obo:UO_0000003))),
         obo:IAO_0000136 some oeo:OEO_00000006
 
 
 Class: leso:LESO_00000094
 
     Annotations:
-        obo:IAO_0000115 "An energy demand value is a quantity value that quantifies an amount of energy required or projected to be required by an entity, sector, or process."@en,
+        obo:IAO_0000115 "An energy demand value is a quantity value that quantifies the energy required by an entity, sector, or process during a specified reporting period, as a period total or an average rate of energy demand."@en,
         obo:IAO_0000118 "energy demand quantity value"@en,
-        rdfs:comment "This class should be used in LESO for scenario variables representing energy demand, for example steam demand. It denotes required or projected energy and should be distinguished from an energy consumption value, which quantifies energy that is actually consumed. The demanded energy form or carrier should be represented separately as contextual information."@en,
+        rdfs:comment "This class describes required energy, whereas an energy consumption value describes energy used; either can be measured, estimated, or projected. Demand and consumption are not declared disjoint and may coincide in a model. Period totals use energy units such as TWh; average demand rates use energy-per-time units such as TWh/yr or equivalent power units. Peak power requirements must not be equated with an average demand rate merely because both use power units. The reporting interval, total-versus-rate interpretation, energy carrier or form, sector, and demand level must be documented in the data. For example, steam-related useful heat demand must be distinguished from the upstream fuel input required to supply it. This class does not cover non-energy service indicators such as floor area or passenger-kilometres. It remains directly under quantity value, rather than the energy-unit-only OEO energy value class, so that rate representations are not forced to have an additional energy-only unit. No actual consumption-process instance is required for zero or projected demand values."@en,
         rdfs:label "energy demand value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000111 or obo:UO_0000113
+             or (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some obo:UO_0000111)
+                 and (oeo:OEO_00010477 some obo:UO_0000003)))
 
 
 Class: leso:LESO_00000095

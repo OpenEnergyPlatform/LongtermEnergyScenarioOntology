@@ -22,6 +22,9 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Clarified heated building area quantity value (`LESO_00000084`) as a heated floor-area indicator, retained inherited area-unit and size axioms, and added temporal context. Documented that floor-area measurement bases are not interchangeable and that actual heating-process instances are not required for scenario projections or zero values.
+- Defined carbon sequestration quantity value (`LESO_00000093`) as a reporting-period total or average rate on a CO2-mass basis, not a stored-stock value. Replaced the mass-only unit restriction with mass-or-mass/time alternatives, added a reporting interval, and retained the CO2-topic axiom. Added references to IPCC SR1.5 (2018), Annex I: Glossary, and IPCC AR6 WGIII (2022), Chapter 12, section 12.3; clarified biological/geological scope and the distinction between fossil CCS, atmospheric CO2 removal, and net negative emissions.
+- Added reporting-interval and energy-or-average-rate unit axioms to energy demand value (`LESO_00000094`), retained its quantity value parent, and clarified required energy versus energy used, including observed and projected values, demand levels, and peak-versus-average power interpretation.
 - Added reporting-interval and mass/volume/count total-or-rate unit axioms to material production quantity value (`LESO_00000090`); clarified that it measures produced physical output rather than material input, rated capacity, or stock.
 - Added reference-time and count/mass/volume unit axioms to stock quantity value (`LESO_00000091`), and clarified its physical-stock scope and beginning-/end-period reference conventions, rather than per-time flows or monetary asset values.
 - Added reporting-interval and count/mass/volume total-or-rate unit axioms to gross stock addition quantity value (`LESO_00000092`). Retained its labels while qualifying sales and registrations as stock additions only when they represent entries into the defined stock boundary, before subtracting removals. All three classes remain under quantity value without physical-object or process existence restrictions, preserving valid zero values.
@@ -36,6 +39,7 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Added
 
+- `BFO_0000008` `temporal region`: Recorded as a direct seed dependency through the existing OEO import for the reporting-time context of heated building area; no separate BFO import was added.
 - `BFO_0000148` `zero-dimensional temporal region`: Recorded as a direct seed dependency through the existing OEO import for the reference time of stock quantity values; no separate BFO import was added.
 - `OEO_00040004` `currency`: Recorded as a direct OEO seed dependency for the numerator of investment-cost rate and capacity-normalized units.
 - `UO_0000002` `mass unit`, `UO_0000095` `volume unit`, and `UO_0000189` `count unit`: Recorded as direct seed dependencies supplied through the existing OEO import for material production-capacity denominators; no separate UO import was added.
