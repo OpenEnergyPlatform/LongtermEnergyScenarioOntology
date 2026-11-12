@@ -542,38 +542,57 @@ Class: leso:LESO_00000089
 Class: leso:LESO_00000090
 
     Annotations:
-        obo:IAO_0000115 "A material production quantity value is a quantity value that quantifies the amount of material produced over a reporting period."@en,
+        obo:IAO_0000115 "A material production quantity value is a quantity value that quantifies the physical amount of material produced during a specified reporting period, as a period total or an average production rate."@en,
         obo:IAO_0000118 "Production"@en,
-        rdfs:comment "This class is used in LESO for scenario variables representing material production quantities. It is intended for annual material output values reported in units such as kt/yr or barrel/yr and is kept broad enough to cover both mass-based and volume-based production reporting."@en,
+        rdfs:comment "This class measures physical output, not material input, rated production capacity, or material held in stock. It covers mass, volume, or counts of physical products. Period totals use units such as kt, barrel, or item; average production rates use corresponding composite units such as kt/yr, barrel/yr, or item/yr. The reporting period and total-versus-rate interpretation must be specified in the data. The produced material and the production-process category are contextual annotations, rather than separate quantity-value classes for every product. Scenario values may describe projected rather than observed output. Zero output is valid, so this class does not require the existence of a physical output or a particular production-process instance. Process-specific input/output assertions belong to production processes, not to this quantity value."@en,
         rdfs:label "material production quantity value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000002 or obo:UO_0000095 or obo:UO_0000189
+             or (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some
+                    (obo:UO_0000002 or obo:UO_0000095 or obo:UO_0000189))
+                 and (oeo:OEO_00010477 some obo:UO_0000003)))
 
 
 Class: leso:LESO_00000091
 
     Annotations:
-        obo:IAO_0000115 "A stock quantity value is a quantity value that quantifies the stock of entities existing in use, in operation, or otherwise present at a given time."@en,
+        obo:IAO_0000115 "A stock quantity value is a quantity value that quantifies the physical stock of entities within a specified reporting boundary at a reference time."@en,
         obo:IAO_0000118 "Stock"@en,
-        rdfs:comment "This class should be used in LESO for scenario variables representing stock, for example the stock of vehicles, heat pumps, or similar entities."@en,
+        obo:IAO_0000119 <https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_nfa_esms.htm#ref_period>,
+        rdfs:comment "This class represents physical stocks, for example the number of vehicles or heat pumps, the mass of a material inventory, or the volume of a stored material. Values use count, mass, or volume units, not units divided by time. It does not represent production or additions during a period, a monetary asset value, or an installed-capacity value. The entity category, reporting boundary, and reference-time convention, such as beginning-year or end-year, must be documented in the data; a year label alone does not establish that convention. An annual average stock must be distinguished from a stock measured at a reference time. Zero stock is valid, so this class does not require the existence of a nonempty physical aggregate or any stocked object."@en,
         rdfs:label "stock quantity value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000148,
+        oeo:OEO_00040010 some
+            (obo:UO_0000189 or obo:UO_0000002 or obo:UO_0000095)
 
 
 Class: leso:LESO_00000092
 
     Annotations:
-        obo:IAO_0000115 "A gross stock addition quantity value is a quantity value that quantifies the gross addition of entities to a stock over a reporting period without subtracting retirements or removals."@en,
+        obo:IAO_0000115 "A gross stock addition quantity value is a quantity value that quantifies the physical amount of entities entering a defined stock during a specified reporting period, without subtracting retirements or other removals, as a period total or an average rate of addition."@en,
         obo:IAO_0000118 "Sales"@en,
         obo:IAO_0000118 "new additions"@en,
-        rdfs:comment "This class should be used in LESO for scenario variables representing gross additions to stock, for example sales or new additions such as new vehicle registrations."@en,
+        obo:IAO_0000119 <https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_nfa_esms.htm#ref_period>,
+        rdfs:comment "This class represents gross entries into a specified physical stock, not the stock present at a reference time or the net stock change after removals. Replacement items count as additions when they enter that stock, even if other items are retired in the same period. Period totals use count, mass, or volume units; average addition rates use corresponding composite units divided by time. The reporting period, stock boundary, entity category, and total-versus-rate interpretation must be specified in the data. Sales and new registrations are applicable examples only when they represent entries into the defined stock. A used item changing ownership within the same stock boundary is not a stock addition merely because it is sold. Zero additions are valid, so this class does not require the existence of an added object or an addition-process instance. This flow value remains a sibling of stock quantity value, not its subclass."@en,
         rdfs:label "gross stock addition quantity value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000189 or obo:UO_0000002 or obo:UO_0000095
+             or (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some
+                    (obo:UO_0000189 or obo:UO_0000002 or obo:UO_0000095))
+                 and (oeo:OEO_00010477 some obo:UO_0000003)))
 
 
 Class: leso:LESO_00000093

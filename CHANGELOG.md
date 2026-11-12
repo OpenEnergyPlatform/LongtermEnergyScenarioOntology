@@ -22,6 +22,9 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Added reporting-interval and mass/volume/count total-or-rate unit axioms to material production quantity value (`LESO_00000090`); clarified that it measures produced physical output rather than material input, rated capacity, or stock.
+- Added reference-time and count/mass/volume unit axioms to stock quantity value (`LESO_00000091`), and clarified its physical-stock scope and beginning-/end-period reference conventions, rather than per-time flows or monetary asset values.
+- Added reporting-interval and count/mass/volume total-or-rate unit axioms to gross stock addition quantity value (`LESO_00000092`). Retained its labels while qualifying sales and registrations as stock additions only when they represent entries into the defined stock boundary, before subtracting removals. All three classes remain under quantity value without physical-object or process existence restrictions, preserving valid zero values.
 - Linked annualized investment cost value (`LESO_00000088`) to OEO investment cost, a reporting period, and composite currency-per-time units. Clarified annualization as equivalent annual payments under stated economic-lifetime and annualization assumptions, rather than annual expenditure alone, and added a PyPSA definition source.
 - Classified production-capacity-specific investment cost value (`LESO_00000089`) under relational quantity value, linked it to OEO investment cost, and added currency-per-capacity unit restrictions for power, storage energy, and material production capacity, including mass/volume/count throughput units. Clarified that the denominator must represent rated capacity rather than actual output, and that capacity normalization does not itself imply annualization. Added PyPSA sources for the power and storage capacity cases.
 - Clarified nameplate capacity addition value (`LESO_00000082`) and energy storage capacity addition value (`LESO_00000083`) as gross additions before subtracting retirements or removals. Added links to the relevant objects and a reporting period, and unit restrictions allowing either period totals (power or energy) or average addition rates (power/time or energy/time), without reclassifying either value as a maximum value.
@@ -33,6 +36,7 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Added
 
+- `BFO_0000148` `zero-dimensional temporal region`: Recorded as a direct seed dependency through the existing OEO import for the reference time of stock quantity values; no separate BFO import was added.
 - `OEO_00040004` `currency`: Recorded as a direct OEO seed dependency for the numerator of investment-cost rate and capacity-normalized units.
 - `UO_0000002` `mass unit`, `UO_0000095` `volume unit`, and `UO_0000189` `count unit`: Recorded as direct seed dependencies supplied through the existing OEO import for material production-capacity denominators; no separate UO import was added.
 - `OEO_00020056` `quantity value of`: Recorded as a direct OEO seed dependency for linking capacity-addition values to the artificial objects or storage objects they quantify.
