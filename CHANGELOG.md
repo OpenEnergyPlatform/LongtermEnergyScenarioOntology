@@ -17,11 +17,12 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 ## [0.1.0] - pending first release
 
-This release candidate contains 112 LESO classes, 16 LESO individuals, one LESO annotation property, and 248 OEO seed terms.
+This release candidate contains 112 LESO classes, 16 LESO individuals, one LESO annotation property, and 252 OEO seed terms.
 The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Clarified nameplate capacity addition value (`LESO_00000082`) and energy storage capacity addition value (`LESO_00000083`) as gross additions before subtracting retirements or removals. Added links to the relevant objects and a reporting period, and unit restrictions allowing either period totals (power or energy) or average addition rates (power/time or energy/time), without reclassifying either value as a maximum value.
 - Corrected the output restriction of pulp and paper production (`LESO_00000079`) to allow pulp or paper, including production of both, instead of requiring paper output in every case.
 - Added electric arc furnace steel production (`LESO_00000009`) as an additional parent of DRI-EAF steel production (`LESO_00000010`) and scrap-EAF steel production (`LESO_00000011`), preserving their primary/secondary production classifications and existing input axioms.
 - Updated the local full OEO import from 2.8.0 to 2.14.0. All previously listed 241 OEO seed terms remain present and non-deprecated; `OEO_00010248` changed its preferred label from “heat generation process” to “heat gain process” without changing its IRI.
@@ -30,6 +31,10 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Added
 
+- `OEO_00020056` `quantity value of`: Recorded as a direct OEO seed dependency for linking capacity-addition values to the artificial objects or storage objects they quantify.
+- `OEO_00010473` `has linear unit numerator` and `OEO_00010477` `has linear unit denominator`: Recorded as direct OEO seed dependencies for composite capacity-addition rate units.
+- `OEO_00370002` `refers to temporal region`: Recorded as a direct OEO seed dependency for the reporting period of capacity-addition values.
+- `BFO_0000038` `one-dimensional temporal region`, `UO_0000003` `time unit`, `UO_0000111` `energy unit`, and `UO_0000113` `power unit`: Recorded as direct seed dependencies supplied through the existing OEO import; no separate BFO or UO imports were added.
 - `LESO_00000133` `pulp`: Portion of matter composed of cellulose-rich fibres separated from virgin or recovered sources for industrial use, with Wikipedia's "Pulp (paper)" article as the definition source.
 - `LESO_00000095` `air-source heat pump`: Heat pump that extracts thermal energy from air as its heat source.
 - `LESO_00000096` `ground-source heat pump`: Heat pump that extracts thermal energy from the ground as its heat source.
