@@ -497,26 +497,46 @@ Class: leso:LESO_00000084
 Class: leso:LESO_00000088
 
     Annotations:
-        obo:IAO_0000115 "An annualized investment cost value is a quantity value that quantifies investment cost as an annualized value."@en,
+        obo:IAO_0000115 "An annualized investment cost value is a quantity value that quantifies investment cost as an equivalent annual payment over a specified economic lifetime under stated annualization assumptions."@en,
         obo:IAO_0000118 "Investment Cost"@en,
-        rdfs:comment "This class is used in LESO for scenario variables representing annualized investment cost values. In energy system scenarios, investment cost values are mostly annualized, and this is reflected explicitly in the class name."@en,
+        obo:IAO_0000119 <https://docs.pypsa.org/latest/api/other/costs/>,
+        rdfs:comment "This class is used in LESO for scenario variables representing annualized investment cost values. In energy system scenarios, investment cost values are mostly annualized, and this is reflected explicitly in the class name. Annualization converts investment expenditure to equivalent annual payments using an economic lifetime and stated assumptions such as a discount rate; it is not merely the expenditure incurred in a calendar year. Values use composite currency-per-time units such as EUR/yr or billion EUR/yr, rather than a currency unit alone. The economic lifetime, annualization method, discount rate where applicable, currency price year, and real or nominal price basis should be recorded in the data or calculation metadata. The reporting period records the temporal context of the datum, not the economic lifetime used for annualization."@en,
         rdfs:label "annualized investment cost value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00020056 some oeo:OEO_00020167,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (oeo:OEO_00010489
+             and (oeo:OEO_00010473 some oeo:OEO_00040004)
+             and (oeo:OEO_00010477 some obo:UO_0000003))
 
 
 Class: leso:LESO_00000089
 
     Annotations:
-        obo:IAO_0000115 "A production-capacity-specific investment cost value is a quantity value that quantifies investment cost normalized by production capacity."@en,
+        obo:IAO_0000115 "A production-capacity-specific investment cost value is a relational quantity value that quantifies investment cost divided by the rated production or storage capacity to which that investment applies."@en,
         obo:IAO_0000118 "Capital Cost"@en,
         obo:IAO_0000118 "specific investment cost"@en,
-        rdfs:comment "This class is used in LESO for scenario variables representing capacity-normalized investment cost values across electricity, storage, and industrial production technologies. It can cover units such as EUR/kW, EUR/kWh, or EUR per unit of material production capacity."@en,
+        obo:IAO_0000119 <https://docs.pypsa.org/latest/user-guide/components/generators/>,
+        obo:IAO_0000119 <https://docs.pypsa.org/latest/user-guide/components/stores/>,
+        rdfs:comment "This class covers capacity-normalized investment cost values across electricity, energy storage, and industrial production technologies. Examples are EUR/kW of rated power capacity, EUR/kWh of storage capacity, and EUR/(kt/yr), EUR/(barrel/yr), or EUR/(item/yr) of rated material production capacity. PyPSA documents the power-capacity and storage-capacity cases; LESO also covers material production capacity. A denominator expressed only as mass, volume, or count is applicable only when the source explicitly defines it as production capacity for a specified reference period; it must not be inferred to denote capacity from the unit alone. The capacity basis and reference period should be documented in the data. These values are distinct from costs per unit of actual output, such as specific production costs or levelised costs. Capacity normalization does not itself imply annualization; whether the investment cost is upfront or annualized must be recorded separately."@en,
         rdfs:label "production-capacity-specific investment cost value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00020423,
+        oeo:OEO_00020056 some oeo:OEO_00020167,
+        oeo:OEO_00040010 some
+            (oeo:OEO_00010489
+             and (oeo:OEO_00010473 some oeo:OEO_00040004)
+             and (oeo:OEO_00010477 some
+                (obo:UO_0000113 or obo:UO_0000111
+                 or obo:UO_0000002 or obo:UO_0000095 or obo:UO_0000189
+                 or (oeo:OEO_00010489
+                     and (oeo:OEO_00010473 some
+                        (obo:UO_0000002 or obo:UO_0000095 or obo:UO_0000189))
+                     and (oeo:OEO_00010477 some obo:UO_0000003)))))
 
 
 Class: leso:LESO_00000090

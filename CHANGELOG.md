@@ -17,11 +17,13 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 ## [0.1.0] - pending first release
 
-This release candidate contains 112 LESO classes, 16 LESO individuals, one LESO annotation property, and 252 OEO seed terms.
+This release candidate contains 112 LESO classes, 16 LESO individuals, one LESO annotation property, and 253 OEO seed terms.
 The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Linked annualized investment cost value (`LESO_00000088`) to OEO investment cost, a reporting period, and composite currency-per-time units. Clarified annualization as equivalent annual payments under stated economic-lifetime and annualization assumptions, rather than annual expenditure alone, and added a PyPSA definition source.
+- Classified production-capacity-specific investment cost value (`LESO_00000089`) under relational quantity value, linked it to OEO investment cost, and added currency-per-capacity unit restrictions for power, storage energy, and material production capacity, including mass/volume/count throughput units. Clarified that the denominator must represent rated capacity rather than actual output, and that capacity normalization does not itself imply annualization. Added PyPSA sources for the power and storage capacity cases.
 - Clarified nameplate capacity addition value (`LESO_00000082`) and energy storage capacity addition value (`LESO_00000083`) as gross additions before subtracting retirements or removals. Added links to the relevant objects and a reporting period, and unit restrictions allowing either period totals (power or energy) or average addition rates (power/time or energy/time), without reclassifying either value as a maximum value.
 - Corrected the output restriction of pulp and paper production (`LESO_00000079`) to allow pulp or paper, including production of both, instead of requiring paper output in every case.
 - Added electric arc furnace steel production (`LESO_00000009`) as an additional parent of DRI-EAF steel production (`LESO_00000010`) and scrap-EAF steel production (`LESO_00000011`), preserving their primary/secondary production classifications and existing input axioms.
@@ -31,6 +33,8 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Added
 
+- `OEO_00040004` `currency`: Recorded as a direct OEO seed dependency for the numerator of investment-cost rate and capacity-normalized units.
+- `UO_0000002` `mass unit`, `UO_0000095` `volume unit`, and `UO_0000189` `count unit`: Recorded as direct seed dependencies supplied through the existing OEO import for material production-capacity denominators; no separate UO import was added.
 - `OEO_00020056` `quantity value of`: Recorded as a direct OEO seed dependency for linking capacity-addition values to the artificial objects or storage objects they quantify.
 - `OEO_00010473` `has linear unit numerator` and `OEO_00010477` `has linear unit denominator`: Recorded as direct OEO seed dependencies for composite capacity-addition rate units.
 - `OEO_00370002` `refers to temporal region`: Recorded as a direct OEO seed dependency for the reporting period of capacity-addition values.
