@@ -194,6 +194,7 @@ Class: leso:LESO_00000010
 
     SubClassOf:
         leso:LESO_00000005,
+        leso:LESO_00000009,
         oeo:OEO_00000532 some leso:LESO_00000017,
         oeo:OEO_00020462 some oeo:OEO_00000139
 
@@ -207,6 +208,7 @@ Class: leso:LESO_00000011
 
     SubClassOf:
         leso:LESO_00000006,
+        leso:LESO_00000009,
         oeo:OEO_00000532 some leso:LESO_00000019,
         oeo:OEO_00020462 some oeo:OEO_00000139
 

@@ -22,6 +22,7 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Added electric arc furnace steel production (`LESO_00000009`) as an additional parent of DRI-EAF steel production (`LESO_00000010`) and scrap-EAF steel production (`LESO_00000011`), preserving their primary/secondary production classifications and existing input axioms.
 - Updated the local full OEO import from 2.8.0 to 2.14.0. All previously listed 241 OEO seed terms remain present and non-deprecated; `OEO_00010248` changed its preferred label from “heat generation process” to “heat gain process” without changing its IRI.
 - Replaced the newly deprecated `OEO_00010234` (“has energy input”) with `OEO_00020462` (“decreases energy”) in three industry process axioms.
 - Corrected the OEO seed list with seven directly referenced terms: `OEO_00000020` (greenhouse gas), `OEO_00000350` (quantity value), `OEO_00010079` (emission value), `OEO_00020143` (area value), `OEO_00040010` (has unit), `OEO_00320000` (transport performance value), and `OEO_00020462` (decreases energy).
