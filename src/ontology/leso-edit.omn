@@ -343,13 +343,13 @@ Class: leso:LESO_00000127
 Class: leso:LESO_00000128
 
     Annotations:
-        obo:IAO_0000115 "An energy transition is a transformative measure in which the structure of an energy system changes substantially and persistently with respect to its energy carriers, technologies, infrastructure, or patterns of energy production and consumption."@en,
+        obo:IAO_0000115 "An energy transition is a process in which the structure of an energy system changes substantially and persistently with respect to its energy carriers, technologies, infrastructure, or patterns of energy production and consumption."@en,
         obo:IAO_0000118 "Energiewende"@de,
-        rdfs:comment "This class represents the transformation process itself. A model-specific investment category labelled 'Energiewende' may be annotated as being about an energy transition but should not be treated as an industry subsector or as an individual energy transition."@en,
+        rdfs:comment "This class represents the transformation process itself. Policies and measures can contribute to an energy transition, but are distinct from the system-level transformation they support. A model-specific investment category labelled 'Energiewende' may be annotated as being about an energy transition but should not be treated as an industry subsector or as an individual energy transition."@en,
         rdfs:label "energy transition"@en
 
     SubClassOf:
-        oeo:OEO_00140149
+        obo:BFO_0000015
 
 
 Class: leso:LESO_00000129
