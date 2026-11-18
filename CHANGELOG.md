@@ -22,6 +22,7 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Documented WZ 2008 groups and classes C24.4, C24.53, and C24.54 for non-ferrous metals (`LESO_00000105`) and aligned the energy-intensive industry's aggregate code list (`LESO_00000118`) with its six LESO subsectors. Defined other industries (`LESO_00000102`) as the residual within the LESO industry division, keeping AG Energiebilanzen exclusions as reference only. Sector relationships and CRF mappings are unchanged.
 - Renamed chlorine (`LESO_00000047`) to molecular chlorine to distinguish Cl2 from the chemical element. Retained `chlorine` and `Cl2` as alternative labels and kept its ID, parent, and normal-state axiom unchanged. Replaced the definition source with ChEBI's dichlorine entry.
 - Distinguished traditional biomass (`LESO_00000020`) by its household cooking or heating use rather than fuel composition alone. Retained its biomass and solid-biofuel parents, linked it to the traditional bioenergy use role, and added definition sources from IEA and IPCC.
 - Reclassified energy transition (`LESO_00000128`) directly under process (`BFO_0000015`), supplied through the existing OEO import, instead of transformative measure. Updated its definition and distinguished the system-level transformation from policies and measures that support it, while preserving its ID, labels, and guidance for model-specific investment categories. No new dependencies were added.

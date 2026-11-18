@@ -621,12 +621,11 @@ Individual: leso:LESO_00000101
 Individual: leso:LESO_00000102
 
     Annotations:
-        obo:IAO_0000115 "The other industries sector is a residual industry sector used in long-term energy scenarios for industrial activities not assigned to another explicitly reported industry category."@en,
+        obo:IAO_0000115 "The other industries sector is the residual sector of the LESO scenario industry sector division, covering in-scope industrial activities not assigned to a non-residual sector in that division."@en,
         obo:IAO_0000118 "other Industries"@en,
         obo:IAO_0000118 "Sonstige Wirtschaftszweige"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
-        leso:LESO_00000116 "WZ 2008 residual: all remaining codes except B05.1, B05.2, B06, B09, C19.1, and C19.2",
-        rdfs:comment "This scenario category approximately corresponds to the residual AG Energiebilanzen sector other economic branches, but the exclusions determining the two residual categories may differ. Its closest detailed CRF category is non-specified industry (CRF 1.A.2.m), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:comment "The AG Energiebilanzen sector other economic branches is a reference only. Its WZ 2008 exclusions (B05.1, B05.2, B06, B09, C19.1, and C19.2) do not define the LESO residual. Its closest detailed CRF category is non-specified industry (CRF 1.A.2.m), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "other industries sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
@@ -682,7 +681,9 @@ Individual: leso:LESO_00000105
         obo:IAO_0000118 "Non-Ferrous Metals"@en,
         obo:IAO_0000118 "NE-Metalle und Gießereien"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
-        rdfs:comment "This scenario category approximately corresponds to the AG Energiebilanzen non-ferrous metals and foundries sector, but its precise boundary may differ. The detailed CRF aluminium, magnesium, lead, zinc, and residual other metal industry sectors are narrower mappings of this aggregate."@en,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/klassifikation-wz-2008.html>,
+        leso:LESO_00000116 "WZ 2008 C24.4, C24.53, C24.54",
+        rdfs:comment "The LESO boundary covers non-ferrous metal production and first processing (C24.4) and light and other non-ferrous metal casting (C24.53, C24.54). The AG Energiebilanzen non-ferrous metals and foundries sector is broader because it includes all of C24.5, including iron and steel casting. The detailed CRF aluminium, magnesium, lead, zinc, and residual other metal industry sectors are narrower mappings of this aggregate."@en,
         rdfs:label "non-ferrous metals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010167>,
@@ -805,8 +806,8 @@ Individual: leso:LESO_00000118
         obo:IAO_0000118 "Energy Intensive Industry"@en,
         obo:IAO_0000118 "energieintensive Industrie"@de,
         obo:IAO_0000119 <https://www.energieintensive.de/>,
-        leso:LESO_00000116 "WZ 2008 aggregate: C17, C20, C23, C24.1, C24.4, C24.5",
-        rdfs:comment "This aggregation follows the six-branch grouping used by the Energy-Intensive Industries in Germany platform. It is intended for harmonising scenario variables and is not asserted to be equivalent to a CRF sector."@en,
+        leso:LESO_00000116 "WZ 2008 aggregate: C17, C20, C23, C24.1, C24.4, C24.53, C24.54",
+        rdfs:comment "The Energy-Intensive Industries in Germany platform provides the six-branch grouping. The WZ 2008 annotation combines the boundaries of the six LESO subsectors, not an official WZ category or a code list from the platform. The aggregation is intended for harmonising scenario variables and is not asserted to be equivalent to a CRF sector."@en,
         rdfs:label "energy-intensive industry sector"@en
 
     Types:
