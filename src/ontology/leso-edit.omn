@@ -99,15 +99,33 @@ ObjectProperty: oeo:OEO_00240025
 Class: leso:LESO_00000020
 
     Annotations: 
-        obo:IAO_0000115 "Traditional biomass is biomass that aggregates wood fuels, agricultural by-products, and dung that are used as a fuel for heating and cooking."@en,
+        obo:IAO_0000115 "Traditional biomass is solid biofuel used or designated for use in household cooking or heating with open fires or inefficient stoves."@en,
         obo:IAO_0000118 "traditional"@en,
+        obo:IAO_0000119 <https://iea.blob.core.windows.net/assets/9ad8a5a5-34d0-4d40-b533-a8911cbe05af/Technology_Roadmap_Delivering_Sustainable_Bioenergy.pdf>,
+        obo:IAO_0000119 <https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_SummaryVolume.pdf>,
+        rdfs:comment "Examples include fuelwood, charcoal, crop residues, and animal dung. Fuel composition alone does not determine whether its use is traditional: the same kind of fuel can be used in modern systems. Scenario annotations should follow the documented scope of the reported category; LESO does not set a universal efficiency threshold or restrict the category to particular countries."@en,
         rdfs:label "traditional biomass"@en
     
     SubClassOf: 
         oeo:OEO_00000332,
-        oeo:OEO_00010214
+        oeo:OEO_00010214,
+        obo:RO_0000087 some leso:LESO_00000134
     
     
+Class: leso:LESO_00000134
+
+    Annotations:
+        obo:IAO_0000115 "A traditional bioenergy use role is a role borne by a solid biofuel when it is used or designated for household cooking or heating with an open fire or an inefficient stove."@en,
+        obo:IAO_0000119 <https://iea.blob.core.windows.net/assets/9ad8a5a5-34d0-4d40-b533-a8911cbe05af/Technology_Roadmap_Delivering_Sustainable_Bioenergy.pdf>,
+        obo:IAO_0000119 <https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_SummaryVolume.pdf>,
+        rdfs:comment "This role describes the use context of the fuel, not an intrinsic material property. Fuel designated for this use can bear the role before it is burned."@en,
+        rdfs:label "traditional bioenergy use role"@en
+
+    SubClassOf:
+        obo:BFO_0000023,
+        obo:RO_0000081 some oeo:OEO_00000332
+
+
 Class: leso:LESO_00000021
 
     Annotations: 

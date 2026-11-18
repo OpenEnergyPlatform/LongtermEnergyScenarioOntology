@@ -17,11 +17,12 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 ## [0.1.0] - pending first release
 
-This release candidate contains 112 LESO classes, 16 LESO individuals, one LESO annotation property, and 253 OEO seed terms.
+This release candidate contains 113 LESO classes, 16 LESO individuals, one LESO annotation property, and 253 OEO seed terms.
 The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Distinguished traditional biomass (`LESO_00000020`) by its household cooking or heating use rather than fuel composition alone. Retained its biomass and solid-biofuel parents, linked it to the traditional bioenergy use role, and added definition sources from IEA and IPCC.
 - Reclassified energy transition (`LESO_00000128`) directly under process (`BFO_0000015`), supplied through the existing OEO import, instead of transformative measure. Updated its definition and distinguished the system-level transformation from policies and measures that support it, while preserving its ID, labels, and guidance for model-specific investment categories. No new dependencies were added.
 - Added `role of some building` to building energy efficiency role (`LESO_00000022`), inherited by its high/medium/low subclasses, and clarified its study-dependent classification meaning rather than physical energy efficiency itself. Replaced the generic `characteristic of` bearer restriction of Kyoto Protocol greenhouse gas role (`LESO_00000081`) with `role of some greenhouse gas`. Reused the existing OEO-supplied `RO_0000081` dependency; existing IDs, labels, building classifications, and vehicle roles are unchanged.
 - Clarified heated building area quantity value (`LESO_00000084`) as a heated floor-area indicator, retained inherited area-unit and size axioms, and added temporal context. Documented that floor-area measurement bases are not interchangeable and that actual heating-process instances are not required for scenario projections or zero values.
@@ -41,6 +42,7 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Added
 
+- `LESO_00000134` `traditional bioenergy use role`: Role borne by solid biofuel used or designated for household cooking or heating with an open fire or an inefficient stove. No new import dependencies.
 - `BFO_0000008` `temporal region`: Recorded as a direct seed dependency through the existing OEO import for the reporting-time context of heated building area; no separate BFO import was added.
 - `BFO_0000148` `zero-dimensional temporal region`: Recorded as a direct seed dependency through the existing OEO import for the reference time of stock quantity values; no separate BFO import was added.
 - `OEO_00040004` `currency`: Recorded as a direct OEO seed dependency for the numerator of investment-cost rate and capacity-normalized units.
