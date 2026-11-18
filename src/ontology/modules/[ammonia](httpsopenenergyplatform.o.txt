@@ -1,0 +1,131 @@
+[ammonia](https://openenergyplatform.org/ontology/oeo/OEO_00010000)
+[biogas](https://openenergyplatform.org/ontology/oeo/OEO_00000074)
+[biogenic waste fuel](https://openenergyplatform.org/ontology/oeo/OEO_00010223)
+[biomass](https://openenergyplatform.org/ontology/oeo/OEO_00010214)
+[bus](https://openenergyplatform.org/ontology/oeo/OEO_00010277)
+[car](https://openenergyplatform.org/ontology/oeo/OEO_00010276)
+[carbon capture and storage](https://openenergyplatform.org/ontology/oeo/OEO_00010141)
+[carbon capture](https://openenergyplatform.org/ontology/oeo/OEO_00010138)
+[charcoal](https://openenergyplatform.org/ontology/oeo/OEO_00000084)
+[CO2 price](https://openenergyplatform.org/ontology/oeo/OEO_00010269)
+[coal](https://openenergyplatform.org/ontology/oeo/OEO_00000088)
+[coke oven gas](https://openenergyplatform.org/ontology/oeo/OEO_00000093)
+[coking coal](https://openenergyplatform.org/ontology/oeo/OEO_00000094)
+[combined heat and power generating unit](https://openenergyplatform.org/ontology/oeo/OEO_00240010)
+[CRF sector (IPCC 2006): chemical industry](https://openenergyplatform.org/ontology/oeo/OEO_00010166)
+[CRF sector (IPCC 2006): commercial and institutional](https://openenergyplatform.org/ontology/oeo/OEO_00010052)
+[CRF sector (IPCC 2006): maritime navigation](https://openenergyplatform.org/ontology/oeo/OEO_00010202)
+[CRF sector (IPCC 2006): residential](https://openenergyplatform.org/ontology/oeo/OEO_00010053)
+[CRF sector (IPCC 2006): waste](https://openenergyplatform.org/ontology/oeo/OEO_00010049)
+[curtailment](https://openenergyplatform.org/ontology/oeo/OEO_00020107)
+[diesel car](https://openenergyplatform.org/ontology/oeo/OEO_00320043)
+[direct air capture](https://openenergyplatform.org/ontology/oeo/OEO_00010139)
+[electric heat pump](https://openenergyplatform.org/ontology/oeo/OEO_00000009)
+[electrical energy amount value](https://openenergyplatform.org/ontology/oeo/OEO_00020204)
+[electrical energy](https://openenergyplatform.org/ontology/oeo/OEO_00000139)
+[electricity demand](https://openenergyplatform.org/ontology/oeo/OEO_00320062)
+[electricity export value](https://openenergyplatform.org/ontology/oeo/OEO_00020206)
+[electricity import value](https://openenergyplatform.org/ontology/oeo/OEO_00020205)
+[energy storage object](https://openenergyplatform.org/ontology/oeo/OEO_00000159)
+[energy use](https://openenergyplatform.org/ontology/oeo/OEO_00010210)
+[EU emission sector: ETS](https://openenergyplatform.org/ontology/oeo/OEO_00010131)
+[EU emission sector: LULUCF](https://openenergyplatform.org/ontology/oeo/OEO_00010135)
+[exchange rate](https://openenergyplatform.org/ontology/oeo/OEO_00020114)
+[field photovoltaic power plant](https://openenergyplatform.org/ontology/oeo/OEO_00000165)
+[fossil energy](https://openenergyplatform.org/ontology/oeo/OEO_00020149)
+[fossil waste fuel](https://openenergyplatform.org/ontology/oeo/OEO_00010224)
+[gas power plant](https://openenergyplatform.org/ontology/oeo/OEO_00000184)
+[gaseous fossil fuel](https://openenergyplatform.org/ontology/oeo/OEO_00010148)
+[geothermal heat plant](https://openenergyplatform.org/ontology/oeo/OEO_00310018)
+[gross domestic product](https://openenergyplatform.org/ontology/oeo/OEO_00140013)
+[hard coal](https://openenergyplatform.org/ontology/oeo/OEO_00000204)
+[heating oil](https://openenergyplatform.org/ontology/oeo/OEO_00000211)
+[hydro energy](https://openenergyplatform.org/ontology/oeo/OEO_00000218)
+[hydrocarbon](https://openenergyplatform.org/ontology/oeo/OEO_00140159) has_origin fossil
+[hydrogen station](https://openenergyplatform.org/ontology/oeo/OEO_00320059)
+[hydrogen](https://openenergyplatform.org/ontology/oeo/OEO_00000220)
+[KSG sector agriculture](https://openenergyplatform.org/ontology/oeo/OEO_00010069)
+[KSG sector buildings](https://openenergyplatform.org/ontology/oeo/OEO_00010067)
+[KSG sector energy industry](https://openenergyplatform.org/ontology/oeo/OEO_00010065)
+[KSG sector industry](https://openenergyplatform.org/ontology/oeo/OEO_00010066)
+[KSG sector transport](https://openenergyplatform.org/ontology/oeo/OEO_00010068)
+[liquid biofuel](https://openenergyplatform.org/ontology/oeo/OEO_00000258)
+[methanol](https://openenergyplatform.org/ontology/oeo/OEO_00010484)
+[mineral oil product](https://openenergyplatform.org/ontology/oeo/OEO_00010316)
+[mineral oil refinery](https://openenergyplatform.org/ontology/oeo/OEO_00010318)
+[mineral oil](https://openenergyplatform.org/ontology/oeo/OEO_00010317)
+[nameplate capacity](https://openenergyplatform.org/ontology/oeo/OEO_00230003)
+[nuclear electrical energy](https://openenergyplatform.org/ontology/oeo/OEO_00010417)
+[offshore wind farm](https://openenergyplatform.org/ontology/oeo/OEO_00000308)
+[onshore wind farm](https://openenergyplatform.org/ontology/oeo/OEO_00000311)
+[paper](https://openenergyplatform.org/ontology/oeo/OEO_00240028)
+[passenger train](https://openenergyplatform.org/ontology/oeo/OEO_00010282)
+[person](https://openenergyplatform.org/ontology/oeo/OEO_00000323)
+[personal living space](https://openenergyplatform.org/ontology/oeo/OEO_00240038)
+[photovoltaic power plant](https://openenergyplatform.org/ontology/oeo/OEO_00000324)
+[population count](https://openenergyplatform.org/ontology/oeo/OEO_00350000)
+[power-to-fuel process](https://openenergyplatform.org/ontology/oeo/OEO_00330007)
+[power-to-gas process](https://openenergyplatform.org/ontology/oeo/OEO_00010216)
+[power-to-liquid process](https://openenergyplatform.org/ontology/oeo/OEO_00330008)
+[PtL fuel](https://openenergyplatform.org/ontology/oeo/OEO_00010019)
+[pumped hydro storage power plant](https://openenergyplatform.org/ontology/oeo/OEO_00010089)
+[quantity](https://openenergyplatform.org/ontology/oeo/OEO_00340062)
+[rail network](https://openenergyplatform.org/ontology/oeo/OEO_00320018)
+[recovered heat](https://openenergyplatform.org/ontology/oeo/OEO_00310005)
+[renewable electrolytic hydrogen](https://openenergyplatform.org/ontology/oeo/OEO_00010380)
+[renewable energy](https://openenergyplatform.org/ontology/oeo/OEO_00020085)
+[rooftop photovoltaic power plant](https://openenergyplatform.org/ontology/oeo/OEO_00000361)
+[solar thermal heat technology](https://openenergyplatform.org/ontology/oeo/OEO_00020307)
+[steam](https://openenergyplatform.org/ontology/oeo/OEO_00110001)
+[train](https://openenergyplatform.org/ontology/oeo/OEO_00010280)
+[truck](https://openenergyplatform.org/ontology/oeo/OEO_00010278)
+[vehicle charging station](https://openenergyplatform.org/ontology/oeo/OEO_00320040)
+[waste fuel](https://openenergyplatform.org/ontology/oeo/OEO_00000439)
+[water electrolysis process](https://openenergyplatform.org/ontology/oeo/OEO_00010219)
+[CRF sector (IPCC 2006): cement production](https://openenergyplatform.org/ontology/oeo/OEO_00010165)
+[CRF sector (IPCC 2006): glass production](https://openenergyplatform.org/ontology/oeo/OEO_00010342)
+[CRF sector (IPCC 2006): iron and steel production](https://openenergyplatform.org/ontology/oeo/OEO_00010168)
+[energy demand](https://openenergyplatform.org/ontology/oeo/OEO_00140146)
+[battery electric vehicle](https://openenergyplatform.org/ontology/oeo/OEO_00010024)
+[diesel vehicle](https://openenergyplatform.org/ontology/oeo/OEO_00010246)
+[electricity export](https://openenergyplatform.org/ontology/oeo/OEO_00020208)
+[electricity import](https://openenergyplatform.org/ontology/oeo/OEO_00020207)
+[fuel cell electric vehicle](https://openenergyplatform.org/ontology/oeo/OEO_00010025)
+[gasoline vehicle](https://openenergyplatform.org/ontology/oeo/OEO_00010245)
+[plug-in hybrid electric vehicle](https://openenergyplatform.org/ontology/oeo/OEO_00010030)
+[relational quantity value](https://openenergyplatform.org/ontology/oeo/OEO_00020423)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -15,10 +15,46 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Maintenance rule:
 Every new LESO term and every new direct OEO import should be recorded in this changelog before the next release is cut.
 
-## [Unreleased]
+## [0.1.0] - pending first release
+
+This release candidate contains 113 LESO classes, 16 LESO individuals, one LESO annotation property, and 253 OEO seed terms.
+The local OEO import is pinned to version 2.14.0.
+
+### Changed
+
+- Revised gross fossil CO2 emission value (`LESO_00000080`) to represent a fossil CO2 emission rate before subtracting separately accounted removals, following Ariadne v1.0. Fossil-source CCS treatment is documented separately. Moved the class under quantity value and added mass-per-time, reporting-period, and CO2-topic axioms. Kept the ID and labels; no new imports or descriptor classes.
+- Documented WZ 2008 groups and classes C24.4, C24.53, and C24.54 for non-ferrous metals (`LESO_00000105`) and aligned the energy-intensive industry's aggregate code list (`LESO_00000118`) with its six LESO subsectors. Defined other industries (`LESO_00000102`) as the residual within the LESO industry division, keeping AG Energiebilanzen exclusions as reference only. Sector relationships and CRF mappings are unchanged.
+- Renamed chlorine (`LESO_00000047`) to molecular chlorine to distinguish Cl2 from the chemical element. Retained `chlorine` and `Cl2` as alternative labels and kept its ID, parent, and normal-state axiom unchanged. Replaced the definition source with ChEBI's dichlorine entry.
+- Distinguished traditional biomass (`LESO_00000020`) by its household cooking or heating use rather than fuel composition alone. Retained its biomass and solid-biofuel parents, linked it to the traditional bioenergy use role, and added definition sources from IEA and IPCC.
+- Reclassified energy transition (`LESO_00000128`) directly under process (`BFO_0000015`), supplied through the existing OEO import, instead of transformative measure. Updated its definition and distinguished the system-level transformation from policies and measures that support it, while preserving its ID, labels, and guidance for model-specific investment categories. No new dependencies were added.
+- Added `role of some building` to building energy efficiency role (`LESO_00000022`), inherited by its high/medium/low subclasses, and clarified its study-dependent classification meaning rather than physical energy efficiency itself. Replaced the generic `characteristic of` bearer restriction of Kyoto Protocol greenhouse gas role (`LESO_00000081`) with `role of some greenhouse gas`. Reused the existing OEO-supplied `RO_0000081` dependency; existing IDs, labels, building classifications, and vehicle roles are unchanged.
+- Clarified heated building area quantity value (`LESO_00000084`) as a heated floor-area indicator, retained inherited area-unit and size axioms, and added temporal context. Documented that floor-area measurement bases are not interchangeable and that actual heating-process instances are not required for scenario projections or zero values.
+- Defined carbon sequestration quantity value (`LESO_00000093`) as a reporting-period total or average rate on a CO2-mass basis, not a stored-stock value. Replaced the mass-only unit restriction with mass-or-mass/time alternatives, added a reporting interval, and retained the CO2-topic axiom. Added references to IPCC SR1.5 (2018), Annex I: Glossary, and IPCC AR6 WGIII (2022), Chapter 12, section 12.3; clarified biological/geological scope and the distinction between fossil CCS, atmospheric CO2 removal, and net negative emissions.
+- Added reporting-interval and energy-or-average-rate unit axioms to energy demand value (`LESO_00000094`), retained its quantity value parent, and clarified required energy versus energy used, including observed and projected values, demand levels, and peak-versus-average power interpretation.
+- Added reporting-interval and mass/volume/count total-or-rate unit axioms to material production quantity value (`LESO_00000090`); clarified that it measures produced physical output rather than material input, rated capacity, or stock.
+- Added reference-time and count/mass/volume unit axioms to stock quantity value (`LESO_00000091`), and clarified its physical-stock scope and beginning-/end-period reference conventions, rather than per-time flows or monetary asset values.
+- Added reporting-interval and count/mass/volume total-or-rate unit axioms to gross stock addition quantity value (`LESO_00000092`). Retained its labels while qualifying sales and registrations as stock additions only when they represent entries into the defined stock boundary, before subtracting removals. All three classes remain under quantity value without physical-object or process existence restrictions, preserving valid zero values.
+- Linked annualized investment cost value (`LESO_00000088`) to OEO investment cost, a reporting period, and composite currency-per-time units. Clarified annualization as equivalent annual payments under stated economic-lifetime and annualization assumptions, rather than annual expenditure alone, and added a PyPSA definition source.
+- Classified production-capacity-specific investment cost value (`LESO_00000089`) under relational quantity value, linked it to OEO investment cost, and added currency-per-capacity unit restrictions for power, storage energy, and material production capacity, including mass/volume/count throughput units. Clarified that the denominator must represent rated capacity rather than actual output, and that capacity normalization does not itself imply annualization. Added PyPSA sources for the power and storage capacity cases.
+- Clarified nameplate capacity addition value (`LESO_00000082`) and energy storage capacity addition value (`LESO_00000083`) as gross additions before subtracting retirements or removals. Added links to the relevant objects and a reporting period, and unit restrictions allowing either period totals (power or energy) or average addition rates (power/time or energy/time), without reclassifying either value as a maximum value.
+- Corrected the output restriction of pulp and paper production (`LESO_00000079`) to allow pulp or paper, including production of both, instead of requiring paper output in every case.
+- Added electric arc furnace steel production (`LESO_00000009`) as an additional parent of DRI-EAF steel production (`LESO_00000010`) and scrap-EAF steel production (`LESO_00000011`), preserving their primary/secondary production classifications and existing input axioms.
+- Updated the local full OEO import from 2.8.0 to 2.14.0. All previously listed 241 OEO seed terms remain present and non-deprecated; `OEO_00010248` changed its preferred label from “heat generation process” to “heat gain process” without changing its IRI.
+- Replaced the newly deprecated `OEO_00010234` (“has energy input”) with `OEO_00020462` (“decreases energy”) in three industry process axioms.
+- Corrected the OEO seed list with seven directly referenced terms: `OEO_00000020` (greenhouse gas), `OEO_00000350` (quantity value), `OEO_00010079` (emission value), `OEO_00020143` (area value), `OEO_00040010` (has unit), `OEO_00320000` (transport performance value), and `OEO_00020462` (decreases energy).
 
 ### Added
 
+- `LESO_00000134` `traditional bioenergy use role`: Role borne by solid biofuel used or designated for household cooking or heating with an open fire or an inefficient stove. No new import dependencies.
+- `BFO_0000008` `temporal region`: Recorded as a direct seed dependency through the existing OEO import for the reporting-time context of heated building area; no separate BFO import was added.
+- `BFO_0000148` `zero-dimensional temporal region`: Recorded as a direct seed dependency through the existing OEO import for the reference time of stock quantity values; no separate BFO import was added.
+- `OEO_00040004` `currency`: Recorded as a direct OEO seed dependency for the numerator of investment-cost rate and capacity-normalized units.
+- `UO_0000002` `mass unit`, `UO_0000095` `volume unit`, and `UO_0000189` `count unit`: Recorded as direct seed dependencies supplied through the existing OEO import for material production-capacity denominators; no separate UO import was added.
+- `OEO_00020056` `quantity value of`: Recorded as a direct OEO seed dependency for linking capacity-addition values to the artificial objects or storage objects they quantify.
+- `OEO_00010473` `has linear unit numerator` and `OEO_00010477` `has linear unit denominator`: Recorded as direct OEO seed dependencies for composite capacity-addition rate units.
+- `OEO_00370002` `refers to temporal region`: Recorded as a direct OEO seed dependency for the reporting period of capacity-addition values.
+- `BFO_0000038` `one-dimensional temporal region`, `UO_0000003` `time unit`, `UO_0000111` `energy unit`, and `UO_0000113` `power unit`: Recorded as direct seed dependencies supplied through the existing OEO import; no separate BFO or UO imports were added.
+- `LESO_00000133` `pulp`: Portion of matter composed of cellulose-rich fibres separated from virgin or recovered sources for industrial use, with Wikipedia's "Pulp (paper)" article as the definition source.
 - `LESO_00000095` `air-source heat pump`: Heat pump that extracts thermal energy from air as its heat source.
 - `LESO_00000096` `ground-source heat pump`: Heat pump that extracts thermal energy from the ground as its heat source.
 - `LESO_00000097` `high-temperature heat pump`: Heat pump designed to supply thermal energy at a temperature classified as high for its application.
@@ -93,16 +129,16 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 - None.
 
-## [0.1.0] - 2026-05-05
+### Initial ontology content prepared 2026-05-05
 
-### Added
+#### Added
 
-- Initial LESO ontology release with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
+- Initial LESO ontology content with a main editable ontology file, transport and industry modules, a local OEO import, and catalog-based Protégé import resolution.
 - 92 LESO classes added across the core ontology, the transport module, and the industry module.
 - 219 direct OEO seed imports added for reuse and alignment with OEO terminology.
 - Direct OEO cost imports expanded to include the variable cost branch: `variable cost`, `variable production cost`, `fuel cost`, and `electricity cost`.
 
-#### LESO Core Terms
+##### LESO Core Terms
 
 - `LESO_00000020` `traditional biomass`: Biomass aggregate of wood fuels, agricultural by-products, and dung used for heating and cooking.
 - `LESO_00000021` `building`: Broad building class for scenario variables where OEO currently lacks a general building class.
@@ -131,7 +167,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000093` `carbon sequestration quantity value`: Quantity value for sequestered carbon dioxide, intended for variables such as geological storage quantities reported in mass units.
 - `LESO_00000094` `energy demand value`: Quantity value for required or projected energy, distinguished from realized energy consumption and usable with energy forms such as steam as contextual annotations.
 
-#### LESO Transport Module Terms
+##### LESO Transport Module Terms
 
 - `LESO_00000049` `vehicle category role`: Role used to classify vehicles in harmonised scenario reporting categories.
 - `LESO_00000050` `passenger car segment role`: Vehicle category role for passenger car size segments.
@@ -163,7 +199,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000086` `freight transport performance value`: Transport performance value for accumulated freight transport distance.
 - `LESO_00000087` `vehicle distance value`: Transport performance value for accumulated vehicle travel distance.
 
-#### LESO Industry Module Terms
+##### LESO Industry Module Terms
 
 - `LESO_00000001` `metal production`: Production process with a metal as physical output.
 - `LESO_00000004` `steel production`: Metal production with steel as physical output.
@@ -203,7 +239,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 - `LESO_00000078` `calcium oxide production`: Non-metallic mineral production with calcium oxide as physical output.
 - `LESO_00000079` `pulp and paper production`: Aggregated production process for pulp, paper, or both in scenario reporting.
 
-#### Direct OEO Seed Imports
+##### Direct OEO Seed Imports
 
 The following direct OEO seed terms are imported and tracked in `src/ontology/imports/oeo_terms.txt`.  
 Supporting dependency terms from BFO, RO, and IAO are resolved separately and are not repeated here.
@@ -430,15 +466,15 @@ OEO_00010489
 OEO_00010490
 ```
 
-### Changed
+#### Changed
 
 - Established changelog maintenance rules for ontology development: every new LESO term and every new direct OEO import should be recorded here before release.
 
-### Removed
+#### Removed
 
 - None.
 
-## [0.0.0] Initial Release - Hello World - 2025-10-10
+## [0.0.0] Repository creation - 2025-10-10
 
 ### Added
 

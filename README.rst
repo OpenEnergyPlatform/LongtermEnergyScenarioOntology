@@ -3,16 +3,11 @@
   SPDX-FileCopyrightText: super-repo v0.5.0 <https://github.com/rl-institut/super-repo>
   SPDX-License-Identifier: MIT
 
-.. figure:: https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/blob/develop/docs/img/CEPO_banner.png
-    :align: left
-    :target: https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/
-    :alt: Repo logo
-
 ==================================
 Long-term Energy Scenario Ontology
 ==================================
 
-**A common ontology for ... ToDo **
+An application ontology for long-term energy scenario data.
 
 .. list-table::
    :widths: auto
@@ -20,11 +15,11 @@ Long-term Energy Scenario Ontology
    * - License
      - |badge_license_CC0| |badge_license_MIT|
    * - Documentation
-     - 
+     - `Ontology source <src/ontology/README.md>`_ | `Release procedure <RELEASE_PROCEDURE.md>`_
    * - Tests
-     - 
+     - `Validation workflow <.github/workflows/ci.yml>`_
    * - Publication
-     - 
+     - `Releases <https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/releases>`_
    * - Development
      - |badge_issue_open| |badge_issue_closes| |badge_pr_open| |badge_pr_closes|
    * - Community
@@ -46,8 +41,8 @@ knowledge synthesis in energy systems research.
 
 Documentation
 =============
-| The documentation is created with Markdown using `MkDocs <https://www.mkdocs.org/>`_ and `mike <https://github.com/jimporter/mike>`_.
-| All files are stored in the ``docs`` folder of the repository.
+| The `ontology source guide <src/ontology/README.md>`_ explains the modules, the pinned OEO import, and local builds.
+| Tagged releases publish OWL downloads and a `documentation page <https://openenergyplatform.github.io/LongtermEnergyScenarioOntology/>`_.
 
 Collaboration
 =============

@@ -94,7 +94,7 @@ ObjectProperty: oeo:OEO_00000504
 ObjectProperty: oeo:OEO_00010467
 
 
-ObjectProperty: oeo:OEO_00010234
+ObjectProperty: oeo:OEO_00020462
 
 
 ObjectProperty: oeo:OEO_00240025
@@ -194,8 +194,9 @@ Class: leso:LESO_00000010
 
     SubClassOf:
         leso:LESO_00000005,
+        leso:LESO_00000009,
         oeo:OEO_00000532 some leso:LESO_00000017,
-        oeo:OEO_00010234 some oeo:OEO_00000139
+        oeo:OEO_00020462 some oeo:OEO_00000139
 
 
 Class: leso:LESO_00000011
@@ -207,8 +208,9 @@ Class: leso:LESO_00000011
 
     SubClassOf:
         leso:LESO_00000006,
+        leso:LESO_00000009,
         oeo:OEO_00000532 some leso:LESO_00000019,
-        oeo:OEO_00010234 some oeo:OEO_00000139
+        oeo:OEO_00020462 some oeo:OEO_00000139
 
 
 Class: leso:LESO_00000012
@@ -230,7 +232,7 @@ Class: leso:LESO_00000013
 
     SubClassOf:
         leso:LESO_00000012,
-        oeo:OEO_00010234 some oeo:OEO_00000139
+        oeo:OEO_00020462 some oeo:OEO_00000139
 
 
 Class: leso:LESO_00000014
@@ -473,10 +475,11 @@ Class: leso:LESO_00000046
 Class: leso:LESO_00000047
 
     Annotations: 
-        obo:IAO_0000115 "Chlorine is a portion of matter with the chemical formula Cl2. It has a gaseous normal state of matter."@en,
+        obo:IAO_0000115 "Molecular chlorine is a portion of matter composed of Cl2 molecules. Its normal state of matter is gaseous."@en,
+        obo:IAO_0000118 "chlorine"@en,
         obo:IAO_0000118 "Cl2"@en,
-        obo:IAO_0000119 <https://en.wikipedia.org/wiki/Chlorine>,
-        rdfs:label "chlorine"@en
+        obo:IAO_0000119 <https://www.ebi.ac.uk/chebi/CHEBI:29310>,
+        rdfs:label "molecular chlorine"@en
     
     SubClassOf: 
         oeo:OEO_00000331,
@@ -546,12 +549,24 @@ Class: leso:LESO_00000079
 
     Annotations:
         obo:IAO_0000115 "Pulp and paper production is a production process representing the industrial production of pulp, paper, or both as an aggregated reporting category used in scenario studies."@en,
-        rdfs:comment "This class is modeled as an aggregate LESO production category for harmonising scenario variables. It uses paper as output anchor because OEO currently provides a paper class but no corresponding pulp class in LESO."@en,
+        rdfs:comment "This class is modeled as an aggregate LESO production category for harmonising scenario variables. Its output restriction allows pulp, paper, or both, so it covers pulp-only production, paper-only production, and integrated pulp and paper production without requiring both outputs."@en,
         rdfs:label "pulp and paper production"@en
 
     SubClassOf:
         oeo:OEO_00240003,
-        oeo:OEO_00000533 some oeo:OEO_00240028
+        oeo:OEO_00000533 some (leso:LESO_00000133 or oeo:OEO_00240028)
+
+
+Class: leso:LESO_00000133
+
+    Annotations:
+        obo:IAO_0000115 "Pulp is a portion of matter composed of cellulose-rich fibres separated from wood, other plant material, recovered paper, or textiles for industrial use."@en,
+        obo:IAO_0000119 <https://en.wikipedia.org/wiki/Pulp_(paper)>,
+        rdfs:comment "This class denotes papermaking pulp, including virgin and recycled pulp, rather than fruit pulp."@en,
+        rdfs:label "pulp"@en
+
+    SubClassOf:
+        oeo:OEO_00000331
 
 
 Individual: leso:LESO_00000117
@@ -606,12 +621,11 @@ Individual: leso:LESO_00000101
 Individual: leso:LESO_00000102
 
     Annotations:
-        obo:IAO_0000115 "The other industries sector is a residual industry sector used in long-term energy scenarios for industrial activities not assigned to another explicitly reported industry category."@en,
+        obo:IAO_0000115 "The other industries sector is the residual sector of the LESO scenario industry sector division, covering in-scope industrial activities not assigned to a non-residual sector in that division."@en,
         obo:IAO_0000118 "other Industries"@en,
         obo:IAO_0000118 "Sonstige Wirtschaftszweige"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
-        leso:LESO_00000116 "WZ 2008 residual: all remaining codes except B05.1, B05.2, B06, B09, C19.1, and C19.2",
-        rdfs:comment "This scenario category approximately corresponds to the residual AG Energiebilanzen sector other economic branches, but the exclusions determining the two residual categories may differ. Its closest detailed CRF category is non-specified industry (CRF 1.A.2.m), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:comment "The AG Energiebilanzen sector other economic branches is a reference only. Its WZ 2008 exclusions (B05.1, B05.2, B06, B09, C19.1, and C19.2) do not define the LESO residual. Its closest detailed CRF category is non-specified industry (CRF 1.A.2.m), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "other industries sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
@@ -667,7 +681,9 @@ Individual: leso:LESO_00000105
         obo:IAO_0000118 "Non-Ferrous Metals"@en,
         obo:IAO_0000118 "NE-Metalle und Gießereien"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
-        rdfs:comment "This scenario category approximately corresponds to the AG Energiebilanzen non-ferrous metals and foundries sector, but its precise boundary may differ. The detailed CRF aluminium, magnesium, lead, zinc, and residual other metal industry sectors are narrower mappings of this aggregate."@en,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/klassifikation-wz-2008.html>,
+        leso:LESO_00000116 "WZ 2008 C24.4, C24.53, C24.54",
+        rdfs:comment "The LESO boundary covers non-ferrous metal production and first processing (C24.4) and light and other non-ferrous metal casting (C24.53, C24.54). The AG Energiebilanzen non-ferrous metals and foundries sector is broader because it includes all of C24.5, including iron and steel casting. The detailed CRF aluminium, magnesium, lead, zinc, and residual other metal industry sectors are narrower mappings of this aggregate."@en,
         rdfs:label "non-ferrous metals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010167>,
@@ -790,8 +806,8 @@ Individual: leso:LESO_00000118
         obo:IAO_0000118 "Energy Intensive Industry"@en,
         obo:IAO_0000118 "energieintensive Industrie"@de,
         obo:IAO_0000119 <https://www.energieintensive.de/>,
-        leso:LESO_00000116 "WZ 2008 aggregate: C17, C20, C23, C24.1, C24.4, C24.5",
-        rdfs:comment "This aggregation follows the six-branch grouping used by the Energy-Intensive Industries in Germany platform. It is intended for harmonising scenario variables and is not asserted to be equivalent to a CRF sector."@en,
+        leso:LESO_00000116 "WZ 2008 aggregate: C17, C20, C23, C24.1, C24.4, C24.53, C24.54",
+        rdfs:comment "The Energy-Intensive Industries in Germany platform provides the six-branch grouping. The WZ 2008 annotation combines the boundaries of the six LESO subsectors, not an official WZ category or a code list from the platform. The aggregation is intended for harmonising scenario variables and is not asserted to be equivalent to a CRF sector."@en,
         rdfs:label "energy-intensive industry sector"@en
 
     Types:

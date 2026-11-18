@@ -66,6 +66,9 @@ ObjectProperty: obo:RO_0000052
 ObjectProperty: obo:RO_0000057
 
     
+ObjectProperty: obo:RO_0000081
+
+
 ObjectProperty: obo:RO_0000087
 
     
@@ -87,7 +90,7 @@ ObjectProperty: oeo:OEO_00000533
 ObjectProperty: oeo:OEO_00000504
 
     
-ObjectProperty: oeo:OEO_00010234
+ObjectProperty: oeo:OEO_00020462
 
     
 ObjectProperty: oeo:OEO_00240025
@@ -96,15 +99,33 @@ ObjectProperty: oeo:OEO_00240025
 Class: leso:LESO_00000020
 
     Annotations: 
-        obo:IAO_0000115 "Traditional biomass is biomass that aggregates wood fuels, agricultural by-products, and dung that are used as a fuel for heating and cooking."@en,
+        obo:IAO_0000115 "Traditional biomass is solid biofuel used or designated for use in household cooking or heating with open fires or inefficient stoves."@en,
         obo:IAO_0000118 "traditional"@en,
+        obo:IAO_0000119 <https://iea.blob.core.windows.net/assets/9ad8a5a5-34d0-4d40-b533-a8911cbe05af/Technology_Roadmap_Delivering_Sustainable_Bioenergy.pdf>,
+        obo:IAO_0000119 <https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_SummaryVolume.pdf>,
+        rdfs:comment "Examples include fuelwood, charcoal, crop residues, and animal dung. Fuel composition alone does not determine whether its use is traditional: the same kind of fuel can be used in modern systems. Scenario annotations should follow the documented scope of the reported category; LESO does not set a universal efficiency threshold or restrict the category to particular countries."@en,
         rdfs:label "traditional biomass"@en
     
     SubClassOf: 
         oeo:OEO_00000332,
-        oeo:OEO_00010214
+        oeo:OEO_00010214,
+        obo:RO_0000087 some leso:LESO_00000134
     
     
+Class: leso:LESO_00000134
+
+    Annotations:
+        obo:IAO_0000115 "A traditional bioenergy use role is a role borne by a solid biofuel when it is used or designated for household cooking or heating with an open fire or an inefficient stove."@en,
+        obo:IAO_0000119 <https://iea.blob.core.windows.net/assets/9ad8a5a5-34d0-4d40-b533-a8911cbe05af/Technology_Roadmap_Delivering_Sustainable_Bioenergy.pdf>,
+        obo:IAO_0000119 <https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_SummaryVolume.pdf>,
+        rdfs:comment "This role describes the use context of the fuel, not an intrinsic material property. Fuel designated for this use can bear the role before it is burned."@en,
+        rdfs:label "traditional bioenergy use role"@en
+
+    SubClassOf:
+        obo:BFO_0000023,
+        obo:RO_0000081 some oeo:OEO_00000332
+
+
 Class: leso:LESO_00000021
 
     Annotations: 
@@ -120,11 +141,12 @@ Class: leso:LESO_00000022
 
     Annotations: 
         obo:IAO_0000115 "A building energy efficiency role is a role borne by a building in a scenario classification according to its energy efficiency relative to other buildings in the same study context."@en,
-        rdfs:comment "The exact threshold for high, medium, or low efficiency should be specified in the scenario study rather than encoded as a universal OWL axiom."@en,
+        rdfs:comment "This role represents a study-dependent classification of a building, not its physical energy efficiency itself. The classification can differ between study contexts without requiring a physical change to the building. The exact threshold for high, medium, or low efficiency should be specified in the scenario study rather than encoded as a universal OWL axiom."@en,
         rdfs:label "building energy efficiency role"@en
     
     SubClassOf: 
-        obo:BFO_0000023
+        obo:BFO_0000023,
+        obo:RO_0000081 some leso:LESO_00000021
     
     
 Class: leso:LESO_00000023
@@ -339,13 +361,13 @@ Class: leso:LESO_00000127
 Class: leso:LESO_00000128
 
     Annotations:
-        obo:IAO_0000115 "An energy transition is a transformative measure in which the structure of an energy system changes substantially and persistently with respect to its energy carriers, technologies, infrastructure, or patterns of energy production and consumption."@en,
+        obo:IAO_0000115 "An energy transition is a process in which the structure of an energy system changes substantially and persistently with respect to its energy carriers, technologies, infrastructure, or patterns of energy production and consumption."@en,
         obo:IAO_0000118 "Energiewende"@de,
-        rdfs:comment "This class represents the transformation process itself. A model-specific investment category labelled 'Energiewende' may be annotated as being about an energy transition but should not be treated as an industry subsector or as an individual energy transition."@en,
+        rdfs:comment "This class represents the transformation process itself. Policies and measures can contribute to an energy transition, but are distinct from the system-level transformation they support. A model-specific investment category labelled 'Energiewende' may be annotated as being about an energy transition but should not be treated as an industry subsector or as an individual energy transition."@en,
         rdfs:label "energy transition"@en
 
     SubClassOf:
-        oeo:OEO_00140149
+        obo:BFO_0000015
 
 
 Class: leso:LESO_00000129
@@ -422,15 +444,22 @@ Class: leso:LESO_00000040
     
 Class: leso:LESO_00000080
 
-    Annotations: 
-        obo:IAO_0000115 "A gross fossil CO2 emission value is an emission value that quantifies fossil-origin carbon dioxide emissions before subtraction of captured or stored carbon dioxide."@en,
+    Annotations:
+        obo:IAO_0000115 "A gross fossil CO2 emission value is a reported rate of fossil-origin CO2 emissions over a specified period, without subtracting separately accounted CO2 removals."@en,
         obo:IAO_0000118 "Gross Fossil CO2"@en,
         obo:IAO_0000118 "gross fossil carbon dioxide emission value"@en,
-        rdfs:comment "This class is used in LESO to harmonise scenario variables labeled 'Gross Fossil CO2'. 'Gross' means before accounting for carbon capture or storage, and 'fossil' excludes biogenic carbon dioxide."@en,
+        obo:IAO_0000119 <https://zenodo.org/records/15174592>,
+        rdfs:comment "In Ariadne v1.0, the Gross Fossil CO2 series exclude deductions for negative emissions such as those attributed to bioenergy with carbon capture and storage (BECCS). Gross here does not specify whether capture and storage at fossil sources has already been accounted for. Document that treatment and the source-sector boundary separately. Use this class for rates such as Mt CO2/yr, not period totals or CO2-equivalent aggregates, and only where the source uses the same accounting convention."@en,
         rdfs:label "gross fossil CO2 emission value"@en
     
-    SubClassOf: 
-        oeo:OEO_00010079
+    SubClassOf:
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (oeo:OEO_00010489
+             and (oeo:OEO_00010473 some obo:UO_0000002)
+             and (oeo:OEO_00010477 some obo:UO_0000003)),
+        obo:IAO_0000136 some oeo:OEO_00000006
     
     
 Class: leso:LESO_00000081
@@ -443,129 +472,196 @@ Class: leso:LESO_00000081
     
     SubClassOf: 
         obo:BFO_0000023,
-        obo:RO_0000052 some oeo:OEO_00000020
+        obo:RO_0000081 some oeo:OEO_00000020
     
     
 Class: leso:LESO_00000082
 
     Annotations: 
-        obo:IAO_0000115 "A nameplate capacity addition value is a quantity value that quantifies the increase in nameplate capacity over a reporting period."@en,
-        rdfs:comment "This class is used for scenario variables reported in units such as GW/yr. It is modeled as a subclass of quantity value rather than of maximum value, because it quantifies a change in capacity rather than a maximum capacity itself."@en,
+        obo:IAO_0000115 "A nameplate capacity addition value is a quantity value that quantifies the gross nameplate capacity brought into operation during a specified reporting period, without subtracting capacity retired or removed, as a period total or an average rate of addition."@en,
+        rdfs:comment "This class represents gross additions, not net capacity change or total installed capacity. Period totals use power units such as GW; average addition rates use composite power-per-time units such as GW/yr. The reporting period and whether a total or rate is reported must be specified in the data; a year label alone does not determine the representation. The quantity value of relation links the value to the artificial objects whose capacities are being added. Values may aggregate additions across multiple objects. This class remains under quantity value rather than maximum value because it quantifies additions, not an operating maximum."@en,
         rdfs:label "nameplate capacity addition value"@en
     
     SubClassOf: 
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00020056 some oeo:OEO_00000061,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000113 or
+                (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some obo:UO_0000113)
+                 and (oeo:OEO_00010477 some obo:UO_0000003)))
     
     
 Class: leso:LESO_00000083
 
     Annotations: 
-        obo:IAO_0000115 "An energy storage capacity addition value is a quantity value that quantifies the increase in energy storage capacity over a reporting period."@en,
-        rdfs:comment "This class is used for scenario variables reported in units such as GWh/yr when they denote additions to storage capacity. It is modeled as a subclass of quantity value rather than of maximum value, because it quantifies a change in storage capacity rather than a maximum storage capacity itself."@en,
+        obo:IAO_0000115 "An energy storage capacity addition value is a quantity value that quantifies the gross energy storage capacity brought into operation during a specified reporting period, without subtracting capacity retired or removed, as a period total or an average rate of addition."@en,
+        rdfs:comment "This class represents gross additions to storage capacity, not net capacity change, stored energy content, or energy charged or discharged. Period totals use energy units such as GWh; average addition rates use composite energy-per-time units such as GWh/yr. The reporting period and whether a total or rate is reported must be specified in the data; a year label alone does not determine the representation. The quantity value of relation links the value to the energy storage objects whose capacities are being added. Values may aggregate additions across multiple objects. This class remains under quantity value rather than maximum value because it quantifies additions, not a storage maximum."@en,
         rdfs:label "energy storage capacity addition value"@en
     
     SubClassOf: 
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00020056 some oeo:OEO_00000159,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000111 or
+                (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some obo:UO_0000111)
+                 and (oeo:OEO_00010477 some obo:UO_0000003)))
 
 
 Class: leso:LESO_00000084
 
     Annotations:
-        obo:IAO_0000115 "A heated building area quantity value is an area value that indicates the area of buildings that is heated."@en,
+        obo:IAO_0000115 "A heated building area quantity value is an area value that quantifies the floor area associated with heated spaces in buildings within a specified reporting context."@en,
         obo:IAO_0000118 "heated floor area quantity value"@en,
-        rdfs:comment "This class is used in LESO for scenario variables representing heated building area in the residential and commercial sectors. It is modeled under area value until a broader energy service demand quantity value class is available in OEO."@en,
+        rdfs:comment "This class is used for heated floor-area indicators in the residential and commercial sectors, rather than building footprints, facade areas, or areas refurbished during a period. It inherits the area-unit and size axioms of OEO area value; it does not use area-per-time units. The reporting boundary, area measurement or calculation basis, and reference time or period must be documented in the data. Gross floor area, net floor area, living area, and model-derived Gebaeudenutzflaeche must not be treated as equivalent merely because they are expressed in square metres. This area is an energy-service indicator, not an amount of energy consumed. Scenario projections and zero values do not require an actual heating-process instance. It remains under area value until a broader energy service demand quantity value class is available in OEO."@en,
         rdfs:label "heated building area quantity value"@en
 
     SubClassOf:
-        oeo:OEO_00020143
+        oeo:OEO_00020143,
+        oeo:OEO_00370002 some obo:BFO_0000008
 
 
 Class: leso:LESO_00000088
 
     Annotations:
-        obo:IAO_0000115 "An annualized investment cost value is a quantity value that quantifies investment cost as an annualized value."@en,
+        obo:IAO_0000115 "An annualized investment cost value is a quantity value that quantifies investment cost as an equivalent annual payment over a specified economic lifetime under stated annualization assumptions."@en,
         obo:IAO_0000118 "Investment Cost"@en,
-        rdfs:comment "This class is used in LESO for scenario variables representing annualized investment cost values. In energy system scenarios, investment cost values are mostly annualized, and this is reflected explicitly in the class name."@en,
+        obo:IAO_0000119 <https://docs.pypsa.org/latest/api/other/costs/>,
+        rdfs:comment "This class is used in LESO for scenario variables representing annualized investment cost values. In energy system scenarios, investment cost values are mostly annualized, and this is reflected explicitly in the class name. Annualization converts investment expenditure to equivalent annual payments using an economic lifetime and stated assumptions such as a discount rate; it is not merely the expenditure incurred in a calendar year. Values use composite currency-per-time units such as EUR/yr or billion EUR/yr, rather than a currency unit alone. The economic lifetime, annualization method, discount rate where applicable, currency price year, and real or nominal price basis should be recorded in the data or calculation metadata. The reporting period records the temporal context of the datum, not the economic lifetime used for annualization."@en,
         rdfs:label "annualized investment cost value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00020056 some oeo:OEO_00020167,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (oeo:OEO_00010489
+             and (oeo:OEO_00010473 some oeo:OEO_00040004)
+             and (oeo:OEO_00010477 some obo:UO_0000003))
 
 
 Class: leso:LESO_00000089
 
     Annotations:
-        obo:IAO_0000115 "A production-capacity-specific investment cost value is a quantity value that quantifies investment cost normalized by production capacity."@en,
+        obo:IAO_0000115 "A production-capacity-specific investment cost value is a relational quantity value that quantifies investment cost divided by the rated production or storage capacity to which that investment applies."@en,
         obo:IAO_0000118 "Capital Cost"@en,
         obo:IAO_0000118 "specific investment cost"@en,
-        rdfs:comment "This class is used in LESO for scenario variables representing capacity-normalized investment cost values across electricity, storage, and industrial production technologies. It can cover units such as EUR/kW, EUR/kWh, or EUR per unit of material production capacity."@en,
+        obo:IAO_0000119 <https://docs.pypsa.org/latest/user-guide/components/generators/>,
+        obo:IAO_0000119 <https://docs.pypsa.org/latest/user-guide/components/stores/>,
+        rdfs:comment "This class covers capacity-normalized investment cost values across electricity, energy storage, and industrial production technologies. Examples are EUR/kW of rated power capacity, EUR/kWh of storage capacity, and EUR/(kt/yr), EUR/(barrel/yr), or EUR/(item/yr) of rated material production capacity. PyPSA documents the power-capacity and storage-capacity cases; LESO also covers material production capacity. A denominator expressed only as mass, volume, or count is applicable only when the source explicitly defines it as production capacity for a specified reference period; it must not be inferred to denote capacity from the unit alone. The capacity basis and reference period should be documented in the data. These values are distinct from costs per unit of actual output, such as specific production costs or levelised costs. Capacity normalization does not itself imply annualization; whether the investment cost is upfront or annualized must be recorded separately."@en,
         rdfs:label "production-capacity-specific investment cost value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00020423,
+        oeo:OEO_00020056 some oeo:OEO_00020167,
+        oeo:OEO_00040010 some
+            (oeo:OEO_00010489
+             and (oeo:OEO_00010473 some oeo:OEO_00040004)
+             and (oeo:OEO_00010477 some
+                (obo:UO_0000113 or obo:UO_0000111
+                 or obo:UO_0000002 or obo:UO_0000095 or obo:UO_0000189
+                 or (oeo:OEO_00010489
+                     and (oeo:OEO_00010473 some
+                        (obo:UO_0000002 or obo:UO_0000095 or obo:UO_0000189))
+                     and (oeo:OEO_00010477 some obo:UO_0000003)))))
 
 
 Class: leso:LESO_00000090
 
     Annotations:
-        obo:IAO_0000115 "A material production quantity value is a quantity value that quantifies the amount of material produced over a reporting period."@en,
+        obo:IAO_0000115 "A material production quantity value is a quantity value that quantifies the physical amount of material produced during a specified reporting period, as a period total or an average production rate."@en,
         obo:IAO_0000118 "Production"@en,
-        rdfs:comment "This class is used in LESO for scenario variables representing material production quantities. It is intended for annual material output values reported in units such as kt/yr or barrel/yr and is kept broad enough to cover both mass-based and volume-based production reporting."@en,
+        rdfs:comment "This class measures physical output, not material input, rated production capacity, or material held in stock. It covers mass, volume, or counts of physical products. Period totals use units such as kt, barrel, or item; average production rates use corresponding composite units such as kt/yr, barrel/yr, or item/yr. The reporting period and total-versus-rate interpretation must be specified in the data. The produced material and the production-process category are contextual annotations, rather than separate quantity-value classes for every product. Scenario values may describe projected rather than observed output. Zero output is valid, so this class does not require the existence of a physical output or a particular production-process instance. Process-specific input/output assertions belong to production processes, not to this quantity value."@en,
         rdfs:label "material production quantity value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000002 or obo:UO_0000095 or obo:UO_0000189
+             or (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some
+                    (obo:UO_0000002 or obo:UO_0000095 or obo:UO_0000189))
+                 and (oeo:OEO_00010477 some obo:UO_0000003)))
 
 
 Class: leso:LESO_00000091
 
     Annotations:
-        obo:IAO_0000115 "A stock quantity value is a quantity value that quantifies the stock of entities existing in use, in operation, or otherwise present at a given time."@en,
+        obo:IAO_0000115 "A stock quantity value is a quantity value that quantifies the physical stock of entities within a specified reporting boundary at a reference time."@en,
         obo:IAO_0000118 "Stock"@en,
-        rdfs:comment "This class should be used in LESO for scenario variables representing stock, for example the stock of vehicles, heat pumps, or similar entities."@en,
+        obo:IAO_0000119 <https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_nfa_esms.htm#ref_period>,
+        rdfs:comment "This class represents physical stocks, for example the number of vehicles or heat pumps, the mass of a material inventory, or the volume of a stored material. Values use count, mass, or volume units, not units divided by time. It does not represent production or additions during a period, a monetary asset value, or an installed-capacity value. The entity category, reporting boundary, and reference-time convention, such as beginning-year or end-year, must be documented in the data; a year label alone does not establish that convention. An annual average stock must be distinguished from a stock measured at a reference time. Zero stock is valid, so this class does not require the existence of a nonempty physical aggregate or any stocked object."@en,
         rdfs:label "stock quantity value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000148,
+        oeo:OEO_00040010 some
+            (obo:UO_0000189 or obo:UO_0000002 or obo:UO_0000095)
 
 
 Class: leso:LESO_00000092
 
     Annotations:
-        obo:IAO_0000115 "A gross stock addition quantity value is a quantity value that quantifies the gross addition of entities to a stock over a reporting period without subtracting retirements or removals."@en,
+        obo:IAO_0000115 "A gross stock addition quantity value is a quantity value that quantifies the physical amount of entities entering a defined stock during a specified reporting period, without subtracting retirements or other removals, as a period total or an average rate of addition."@en,
         obo:IAO_0000118 "Sales"@en,
         obo:IAO_0000118 "new additions"@en,
-        rdfs:comment "This class should be used in LESO for scenario variables representing gross additions to stock, for example sales or new additions such as new vehicle registrations."@en,
+        obo:IAO_0000119 <https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_nfa_esms.htm#ref_period>,
+        rdfs:comment "This class represents gross entries into a specified physical stock, not the stock present at a reference time or the net stock change after removals. Replacement items count as additions when they enter that stock, even if other items are retired in the same period. Period totals use count, mass, or volume units; average addition rates use corresponding composite units divided by time. The reporting period, stock boundary, entity category, and total-versus-rate interpretation must be specified in the data. Sales and new registrations are applicable examples only when they represent entries into the defined stock. A used item changing ownership within the same stock boundary is not a stock addition merely because it is sold. Zero additions are valid, so this class does not require the existence of an added object or an addition-process instance. This flow value remains a sibling of stock quantity value, not its subclass."@en,
         rdfs:label "gross stock addition quantity value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000189 or obo:UO_0000002 or obo:UO_0000095
+             or (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some
+                    (obo:UO_0000189 or obo:UO_0000002 or obo:UO_0000095))
+                 and (oeo:OEO_00010477 some obo:UO_0000003)))
 
 
 Class: leso:LESO_00000093
 
     Annotations:
-        obo:IAO_0000115 "A carbon sequestration quantity value is a quantity value that quantifies the amount of carbon dioxide sequestered, typically by storage."@en,
+        obo:IAO_0000115 "A carbon sequestration quantity value is a quantity value that quantifies carbon sequestered in a carbon pool during a specified reporting period, expressed on a carbon-dioxide mass basis as a period total or an average sequestration rate."@en,
         obo:IAO_0000118 "carbon storage quantity value"@en,
-        rdfs:comment "This class should be used in LESO for scenario variables representing sequestered carbon dioxide, for example geological storage quantities reported in mass units."@en,
+        obo:IAO_0000119 <https://www.ipcc.ch/sr15/chapter/glossary/>,
+        obo:IAO_0000119 <https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-12/>,
+        rdfs:comment "The definition is based on IPCC (2018), Global Warming of 1.5 C, Annex I: Glossary, entries on carbon sequestration, CCS, and carbon dioxide removal, and IPCC (2022), Climate Change 2022: Mitigation of Climate Change, Working Group III, Chapter 12, section 12.3. This class measures sequestration during a reporting interval, not the cumulative or remaining stock of stored carbon. It can cover biological and geological sequestration; storage medium and duration belong in the reporting context. Period totals use CO2-mass units such as Mt CO2; average rates use composite mass-per-time units such as Mt CO2/yr. Carbon may be stored in forms other than molecular CO2, but values reported as mass of elemental carbon must be converted to the stated CO2-mass basis. This basis is not a multi-gas CO2-equivalent aggregation. Sequestration does not by itself establish atmospheric CO2 removal or net negative emissions: capture and storage of fossil CO2 is not atmospheric removal. The reporting period, source and storage scope, sign convention, and gross/net accounting, including treatment of losses, must be documented in the data. Zero and projected values do not require an actual storage-process instance."@en,
         rdfs:label "carbon sequestration quantity value"@en
 
     SubClassOf:
         oeo:OEO_00000350,
-        oeo:OEO_00040010 some obo:UO_0000002,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000002 or
+                (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some obo:UO_0000002)
+                 and (oeo:OEO_00010477 some obo:UO_0000003))),
         obo:IAO_0000136 some oeo:OEO_00000006
 
 
 Class: leso:LESO_00000094
 
     Annotations:
-        obo:IAO_0000115 "An energy demand value is a quantity value that quantifies an amount of energy required or projected to be required by an entity, sector, or process."@en,
+        obo:IAO_0000115 "An energy demand value is a quantity value that quantifies the energy required by an entity, sector, or process during a specified reporting period, as a period total or an average rate of energy demand."@en,
         obo:IAO_0000118 "energy demand quantity value"@en,
-        rdfs:comment "This class should be used in LESO for scenario variables representing energy demand, for example steam demand. It denotes required or projected energy and should be distinguished from an energy consumption value, which quantifies energy that is actually consumed. The demanded energy form or carrier should be represented separately as contextual information."@en,
+        rdfs:comment "This class describes required energy, whereas an energy consumption value describes energy used; either can be measured, estimated, or projected. Demand and consumption are not declared disjoint and may coincide in a model. Period totals use energy units such as TWh; average demand rates use energy-per-time units such as TWh/yr or equivalent power units. Peak power requirements must not be equated with an average demand rate merely because both use power units. The reporting interval, total-versus-rate interpretation, energy carrier or form, sector, and demand level must be documented in the data. For example, steam-related useful heat demand must be distinguished from the upstream fuel input required to supply it. This class does not cover non-energy service indicators such as floor area or passenger-kilometres. It remains directly under quantity value, rather than the energy-unit-only OEO energy value class, so that rate representations are not forced to have an additional energy-only unit. No actual consumption-process instance is required for zero or projected demand values."@en,
         rdfs:label "energy demand value"@en
 
     SubClassOf:
-        oeo:OEO_00000350
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (obo:UO_0000111 or obo:UO_0000113
+             or (oeo:OEO_00010489
+                 and (oeo:OEO_00010473 some obo:UO_0000111)
+                 and (oeo:OEO_00010477 some obo:UO_0000003)))
 
 
 Class: leso:LESO_00000095

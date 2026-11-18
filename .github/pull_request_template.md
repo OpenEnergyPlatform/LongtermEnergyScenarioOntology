@@ -6,15 +6,15 @@ Describe the findings of the discussion in the issue or meeting.
 
 ### Added
 
-- Add a new class [(#)](https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/pull/)
+- Add a new LESO term or OEO import.
 
 ### Changed
 
-- Update a definition [(#)](https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/pull/)
+- Update a definition or mapping.
 
 ### Removed
 
-- Remove a broken link [(#)](https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/pull/)
+- Remove an obsolete term or mapping.
 
 ## Workflow checklist
 
@@ -24,12 +24,12 @@ Part of # / Closes #
 
 ### PR-Assignee
 
-- [ ] 🐙 Follow the workflow in [CONTRIBUTING.md](https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/blob/production/CONTRIBUTING.md)
-- [ ] 📝 Update the [CHANGELOG.md](https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/blob/develop/CHANGELOG.md)
+- [ ] Follow [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/blob/production/CONTRIBUTING.md)
+- [ ] Update [CHANGELOG.md](https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/blob/production/CHANGELOG.md) for new terms and imports
 - [ ] 📙 Update the documentation
 - [ ] 🐙 Assign a reviewer to the PR
 
 ### Reviewer
 
-- [ ] 🐙 Follow the [Reviewer Guidelines](https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/blob/production/CONTRIBUTING.md#40-let-someone-else-review-your-pr)
+- [ ] Review term definitions, import changes, and ontology validation output
 - [ ] 🐙 Provided feedback and show sufficient appreciation for the work done

@@ -1,7 +1,7 @@
 ---
 name: User Kudos Issue
 about: User Community - Give kudos to the project
-title: Add new user to USERS.cff
+title: Share how you use LESO
 labels:
   [
     "other: good first issue :seedling:",
@@ -12,11 +12,4 @@ labels:
 assignees: ""
 ---
 
-I thank the developers of the project. <br>
-Please add my information to the file [USERS.cff](https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/blob/production/USERS.cff).
-
-family-names:
-given-names:
-alias:
-affiliation:
-orcid:
+Please describe how you use LESO and which terms or modules are useful.

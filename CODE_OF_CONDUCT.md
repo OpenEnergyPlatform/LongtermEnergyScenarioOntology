@@ -64,8 +64,9 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-{{ cookiecutter.github_handle }}.
+reported to the community leaders responsible for enforcement through the
+[Open Energy Platform contact form](https://openenergyplatform.org/contact/).
+Please mention LESO in the topic.
 All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the

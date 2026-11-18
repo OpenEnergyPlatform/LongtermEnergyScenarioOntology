@@ -30,4 +30,4 @@ Describe possible ideas for solution and evaluate advantages and disadvantages.
 
 ## Workflow checklist
 
-- [ ] I am aware of the workflow in [CONTRIBUTING.md](https://github.com/{{ cookiecutter.github_group }}/{{ cookiecutter.project_slug }}/blob/production/CONTRIBUTING.md)
+- [ ] I have read [CONTRIBUTING.md](https://github.com/OpenEnergyPlatform/LongtermEnergyScenarioOntology/blob/production/CONTRIBUTING.md)
