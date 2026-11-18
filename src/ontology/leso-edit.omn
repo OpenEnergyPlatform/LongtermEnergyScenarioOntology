@@ -444,15 +444,22 @@ Class: leso:LESO_00000040
     
 Class: leso:LESO_00000080
 
-    Annotations: 
-        obo:IAO_0000115 "A gross fossil CO2 emission value is an emission value that quantifies fossil-origin carbon dioxide emissions before subtraction of captured or stored carbon dioxide."@en,
+    Annotations:
+        obo:IAO_0000115 "A gross fossil CO2 emission value is a reported rate of fossil-origin CO2 emissions over a specified period, without subtracting separately accounted CO2 removals."@en,
         obo:IAO_0000118 "Gross Fossil CO2"@en,
         obo:IAO_0000118 "gross fossil carbon dioxide emission value"@en,
-        rdfs:comment "This class is used in LESO to harmonise scenario variables labeled 'Gross Fossil CO2'. 'Gross' means before accounting for carbon capture or storage, and 'fossil' excludes biogenic carbon dioxide."@en,
+        obo:IAO_0000119 <https://zenodo.org/records/15174592>,
+        rdfs:comment "In Ariadne v1.0, the Gross Fossil CO2 series exclude deductions for negative emissions such as those attributed to bioenergy with carbon capture and storage (BECCS). Gross here does not specify whether capture and storage at fossil sources has already been accounted for. Document that treatment and the source-sector boundary separately. Use this class for rates such as Mt CO2/yr, not period totals or CO2-equivalent aggregates, and only where the source uses the same accounting convention."@en,
         rdfs:label "gross fossil CO2 emission value"@en
     
-    SubClassOf: 
-        oeo:OEO_00010079
+    SubClassOf:
+        oeo:OEO_00000350,
+        oeo:OEO_00370002 some obo:BFO_0000038,
+        oeo:OEO_00040010 some
+            (oeo:OEO_00010489
+             and (oeo:OEO_00010473 some obo:UO_0000002)
+             and (oeo:OEO_00010477 some obo:UO_0000003)),
+        obo:IAO_0000136 some oeo:OEO_00000006
     
     
 Class: leso:LESO_00000081
