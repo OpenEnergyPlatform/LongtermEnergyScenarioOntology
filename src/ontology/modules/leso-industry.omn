@@ -475,10 +475,11 @@ Class: leso:LESO_00000046
 Class: leso:LESO_00000047
 
     Annotations: 
-        obo:IAO_0000115 "Chlorine is a portion of matter with the chemical formula Cl2. It has a gaseous normal state of matter."@en,
+        obo:IAO_0000115 "Molecular chlorine is a portion of matter composed of Cl2 molecules. Its normal state of matter is gaseous."@en,
+        obo:IAO_0000118 "chlorine"@en,
         obo:IAO_0000118 "Cl2"@en,
-        obo:IAO_0000119 <https://en.wikipedia.org/wiki/Chlorine>,
-        rdfs:label "chlorine"@en
+        obo:IAO_0000119 <https://www.ebi.ac.uk/chebi/CHEBI:29310>,
+        rdfs:label "molecular chlorine"@en
     
     SubClassOf: 
         oeo:OEO_00000331,

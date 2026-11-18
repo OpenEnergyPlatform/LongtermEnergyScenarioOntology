@@ -22,6 +22,7 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Renamed chlorine (`LESO_00000047`) to molecular chlorine to distinguish Cl2 from the chemical element. Retained `chlorine` and `Cl2` as alternative labels and kept its ID, parent, and normal-state axiom unchanged. Replaced the definition source with ChEBI's dichlorine entry.
 - Distinguished traditional biomass (`LESO_00000020`) by its household cooking or heating use rather than fuel composition alone. Retained its biomass and solid-biofuel parents, linked it to the traditional bioenergy use role, and added definition sources from IEA and IPCC.
 - Reclassified energy transition (`LESO_00000128`) directly under process (`BFO_0000015`), supplied through the existing OEO import, instead of transformative measure. Updated its definition and distinguished the system-level transformation from policies and measures that support it, while preserving its ID, labels, and guidance for model-specific investment categories. No new dependencies were added.
 - Added `role of some building` to building energy efficiency role (`LESO_00000022`), inherited by its high/medium/low subclasses, and clarified its study-dependent classification meaning rather than physical energy efficiency itself. Replaced the generic `characteristic of` bearer restriction of Kyoto Protocol greenhouse gas role (`LESO_00000081`) with `role of some greenhouse gas`. Reused the existing OEO-supplied `RO_0000081` dependency; existing IDs, labels, building classifications, and vehicle roles are unchanged.
