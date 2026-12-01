@@ -586,9 +586,9 @@ Individual: leso:LESO_00000100
         obo:IAO_0000115 "The engineering sector is an industry sector used in long-term energy scenarios to group industrial activities reported under Engineering and approximately corresponding to mechanical engineering activities."@en,
         obo:IAO_0000118 "Engineering"@en,
         obo:IAO_0000118 "Maschinenbau"@de,
-        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C28 excluding C28.23",
-        rdfs:comment "The AG Energiebilanzen mechanical engineering sector covers WZ 2008 division 28 except group 28.23. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is machinery (CRF 1.A.2.h), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:comment "AGEB line 57 (Maschinenbau) covers WZ 2008 division 28 except class 28.23. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is machinery (CRF 1.A.2.h), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "engineering sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
@@ -605,9 +605,9 @@ Individual: leso:LESO_00000101
         obo:IAO_0000115 "The food and tobacco sector is an industry sector used in long-term energy scenarios to group industrial activities reported under Food and Tobacco."@en,
         obo:IAO_0000118 "Food and Tobacco"@en,
         obo:IAO_0000118 "Ernährung und Tabak"@de,
-        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C10, C11, C12",
-        rdfs:comment "The AG Energiebilanzen food and tobacco sector covers WZ 2008 divisions 10, 11, and 12. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is food processing, beverages and tobacco (CRF 1.A.2.e), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:comment "AGEB line 47 (Ernährung und Tabak) covers food, beverages and tobacco in WZ 2008 divisions C10, C11 and C12. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is food processing, beverages and tobacco (CRF 1.A.2.e), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "food and tobacco sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
@@ -624,8 +624,8 @@ Individual: leso:LESO_00000102
         obo:IAO_0000115 "The other industries sector is the residual sector of the LESO scenario industry sector division, covering in-scope industrial activities not assigned to a non-residual sector in that division."@en,
         obo:IAO_0000118 "other Industries"@en,
         obo:IAO_0000118 "Sonstige Wirtschaftszweige"@de,
-        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
-        rdfs:comment "The AG Energiebilanzen sector other economic branches is a reference only. Its WZ 2008 exclusions (B05.1, B05.2, B06, B09, C19.1, and C19.2) do not define the LESO residual. Its closest detailed CRF category is non-specified industry (CRF 1.A.2.m), which is not currently represented by a dedicated OEO individual."@en,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        rdfs:comment "AGEB line 59 (Sonstige Wirtschaftszweige) is a reference only. Its WZ 2008 exclusions (B05.1, B05.2, B06, B09, C19.1, and C19.2) do not define the LESO residual. Its closest detailed CRF category is non-specified industry (CRF 1.A.2.m), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "other industries sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
@@ -642,9 +642,9 @@ Individual: leso:LESO_00000103
         obo:IAO_0000115 "The vehicle construction sector is an industry sector used in long-term energy scenarios to group industrial activities reported under Vehicle Construction."@en,
         obo:IAO_0000118 "Vehicle Construction"@en,
         obo:IAO_0000118 "Fahrzeugbau"@de,
-        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C29, C30",
-        rdfs:comment "The AG Energiebilanzen vehicle construction sector covers WZ 2008 divisions 29 and 30. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is transport equipment (CRF 1.A.2.g), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:comment "AGEB line 58 (Fahrzeugbau) covers WZ 2008 divisions C29 and C30. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is transport equipment (CRF 1.A.2.g), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "vehicle construction sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
@@ -660,9 +660,9 @@ Individual: leso:LESO_00000104
     Annotations:
         obo:IAO_0000115 "The chemicals sector is an industry sector aggregation used in long-term energy scenarios to group industrial activities involving the production of chemical substances and products."@en,
         obo:IAO_0000118 "Chemicals"@en,
-        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C20",
-        rdfs:comment "This scenario category is aligned to WZ 2008 division 20, manufacture of chemicals and chemical products. It is connected to the CRF chemical industry by closeMatch because their reporting boundaries and purposes are not asserted to be identical."@en,
+        rdfs:comment "This scenario category is aligned to WZ 2008 C20. AGEB line 49 (Grundstoffchemie) covers C20.1. AGEB line 50 (Sonstige chemische Industrie) covers the rest of C20 plus C21 pharmaceuticals. The C20 grouping therefore corresponds to line 49 plus the C20 portion of line 50, not either line or the unadjusted sum. The CRF chemical industry closeMatch is approximate."@en,
         rdfs:label "chemicals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010166>
@@ -680,10 +680,10 @@ Individual: leso:LESO_00000105
         obo:IAO_0000115 "The non-ferrous metals sector is an industry sector used in long-term energy scenarios to group industrial activities involving the production and processing of metals other than iron and steel."@en,
         obo:IAO_0000118 "Non-Ferrous Metals"@en,
         obo:IAO_0000118 "NE-Metalle und Gießereien"@de,
-        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/klassifikation-wz-2008.html>,
         leso:LESO_00000116 "WZ 2008 C24.4, C24.53, C24.54",
-        rdfs:comment "The LESO boundary covers non-ferrous metal production and first processing (C24.4) and light and other non-ferrous metal casting (C24.53, C24.54). The AG Energiebilanzen non-ferrous metals and foundries sector is broader because it includes all of C24.5, including iron and steel casting. The detailed CRF aluminium, magnesium, lead, zinc, and residual other metal industry sectors are narrower mappings of this aggregate."@en,
+        rdfs:comment "AGEB line 55 (NE-Metalle und Eisen-, Leicht-, Buntmetallgießereien) covers C24.4 and all of C24.5. It is broader than the LESO boundary, which covers C24.4 and non-ferrous casting (C24.53, C24.54) but excludes iron and steel casting (C24.51, C24.52). The detailed CRF aluminium, magnesium, lead, zinc, and residual other metal industry sectors are narrower mappings of the LESO aggregate."@en,
         rdfs:label "non-ferrous metals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010167>,
@@ -705,9 +705,9 @@ Individual: leso:LESO_00000106
     Annotations:
         obo:IAO_0000115 "The non-metallic minerals sector is an industry sector aggregation used in long-term energy scenarios to group industrial activities involving glass, ceramics, cement, lime, stone, earth, and other non-metallic mineral products."@en,
         obo:IAO_0000118 "Non-Metallic Minerals"@en,
-        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C23",
-        rdfs:comment "This scenario category aggregates several AG Energiebilanzen sectors, including glass and ceramics and the processing of stone and earth. It is connected to the CRF mineral industry by closeMatch because their boundaries and reporting purposes are not asserted to be identical."@en,
+        rdfs:comment "The WZ 2008 C23 scope is covered by AGEB line 52 (Glas und Keramik) and line 53 (Verarbeitung von Steinen und Erden) together. Neither line alone represents the aggregate. The CRF mineral industry closeMatch does not assert the same reporting boundary or purpose."@en,
         rdfs:label "non-metallic minerals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010164>
@@ -727,9 +727,9 @@ Individual: leso:LESO_00000107
         obo:IAO_0000115 "The pulp and paper sector is an industry sector used in long-term energy scenarios to group industrial activities involving the production of pulp, paper, and paper products."@en,
         obo:IAO_0000118 "Pulp and Paper"@en,
         obo:IAO_0000118 "Papiergewerbe"@de,
-        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C17",
-        rdfs:comment "This scenario category approximately corresponds to the AG Energiebilanzen paper industry sector, which covers WZ 2008 division 17. Its closest detailed CRF category is pulp, paper and print (CRF 1.A.2.d), which is not currently represented by a dedicated OEO individual."@en,
+        rdfs:comment "This scenario category approximately corresponds to AGEB line 48 (Papiergewerbe), WZ 2008 C17. Its closest detailed CRF category is pulp, paper and print (CRF 1.A.2.d), which is not currently represented by a dedicated OEO individual."@en,
         rdfs:label "pulp and paper sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
@@ -745,9 +745,10 @@ Individual: leso:LESO_00000108
     Annotations:
         obo:IAO_0000115 "The steel sector is an industry sector used in long-term energy scenarios to group industrial activities involving the production and processing of steel."@en,
         obo:IAO_0000118 "Steel"@en,
-        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf>,
+        obo:IAO_0000118 "Metallerzeugung"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C24.1",
-        rdfs:comment "This scenario category is aligned to WZ 2008 group 24.1 and is narrower than the complete AG Energiebilanzen metal production category. It is connected to the CRF iron and steel production sector by closeMatch because the scenario category may also cover activities outside the process-emission boundary of CRF 2.C.1."@en,
+        rdfs:comment "Both this scenario category and AGEB line 54 (Metallerzeugung) reference WZ 2008 C24.1, which includes pig iron, steel and ferroalloys. This does not establish identical scenario coverage. The CRF iron and steel production closeMatch is approximate because CRF 2.C.1 uses a process-emission boundary."@en,
         rdfs:label "steel sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010168>
@@ -765,9 +766,10 @@ Individual: leso:LESO_00000119
         obo:IAO_0000115 "The glass sector is an industry sector used in long-term energy scenarios to group economic activities involving the manufacture and processing of glass and glass products."@en,
         obo:IAO_0000118 "Glass"@en,
         obo:IAO_0000118 "Glas"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
         leso:LESO_00000116 "WZ 2008 C23.1",
-        rdfs:comment "This scenario sector uses WZ 2008 group 23.1 as its economic-activity boundary. Its mapping to the CRF mineral industry is approximate because CRF uses a process-emission reporting boundary."@en,
+        rdfs:comment "The WZ 2008 C23.1 glass sector is only part of AGEB line 52 (Glas und Keramik), which also includes specified ceramics and refractories. The full line is not a glass-only value. The CRF mineral industry mapping is approximate because CRF uses a process-emission boundary."@en,
         rdfs:label "glass sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010164>
@@ -785,9 +787,10 @@ Individual: leso:LESO_00000120
         obo:IAO_0000115 "The building materials sector is an industry sector used in long-term energy scenarios to group economic activities involving the manufacture of non-metallic mineral products used as construction materials, excluding glass and glass products."@en,
         obo:IAO_0000118 "Building Materials"@en,
         obo:IAO_0000118 "Baustoffe"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
         leso:LESO_00000116 "WZ 2008 C23 excluding C23.1",
-        rdfs:comment "This scenario boundary separates glass from the remaining WZ 2008 division 23 activities. It is broader than a single official WZ group and its mapping to the CRF mineral industry is therefore approximate."@en,
+        rdfs:comment "The documented WZ grouping spans AGEB line 53 (Verarbeitung von Steinen und Erden) and the non-glass part of line 52 (Glas und Keramik). Neither line alone matches: the C23.1 glass portion of line 52 must be excluded. The CRF mineral industry mapping remains approximate."@en,
         rdfs:label "building materials sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010164>
@@ -805,9 +808,10 @@ Individual: leso:LESO_00000118
         obo:IAO_0000115 "The energy-intensive industry sector is an industry sector aggregation that comprises the chemicals, steel, non-ferrous metals, pulp and paper, glass, and building materials sectors."@en,
         obo:IAO_0000118 "Energy Intensive Industry"@en,
         obo:IAO_0000118 "energieintensive Industrie"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         obo:IAO_0000119 <https://www.energieintensive.de/>,
         leso:LESO_00000116 "WZ 2008 aggregate: C17, C20, C23, C24.1, C24.4, C24.53, C24.54",
-        rdfs:comment "The Energy-Intensive Industries in Germany platform provides the six-branch grouping. The WZ 2008 annotation combines the boundaries of the six LESO subsectors, not an official WZ category or a code list from the platform. The aggregation is intended for harmonising scenario variables and is not asserted to be equivalent to a CRF sector."@en,
+        rdfs:comment "The Energy-Intensive Industries in Germany platform provides the six-branch grouping, not the WZ codes. No single line in the AGEB detailed balance represents this LESO aggregate. A crosswalk by WZ group uses AGEB lines 48, 49, 50, 52, 53, 54 and 55, but must exclude C21 pharmaceuticals from line 50 and C24.51 and C24.52 ferrous foundries from line 55. The aggregate is not an official WZ category or equivalent to a CRF sector."@en,
         rdfs:label "energy-intensive industry sector"@en
 
     Types:
@@ -821,6 +825,198 @@ Individual: leso:LESO_00000118
         oeo:OEO_00010467 leso:LESO_00000108,
         oeo:OEO_00010467 leso:LESO_00000119,
         oeo:OEO_00010467 leso:LESO_00000120
+
+
+Individual: leso:LESO_00000137
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB industry sector division is a sector division that groups economic activities for reporting industrial final energy consumption in the German energy balance."@en,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        rdfs:comment "AGEB assigns WZ 2008 activities to energy-balance lines 46 to 59. This division is distinct from the LESO scenario industry sector division and the IPCC CRF emissions division. LESO adds the AGEB-specific groupings not already covered by WZ-aligned scenario tags; reusing a tag in a crosswalk does not assert identity between sectors in different divisions."@en,
+        rdfs:label "AGEB industry sector division"@en
+
+    Types:
+        oeo:OEO_00000368
+
+
+Individual: leso:LESO_00000138
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB other mining and quarrying sector is an industry sector that covers extraction of stone, sand, clay and other minerals classified in WZ 2008 division B08."@en,
+        obo:IAO_0000118 "Gewinnung von Steinen und Erden, sonst. Bergbau"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
+        leso:LESO_00000116 "WZ 2008 B08",
+        rdfs:comment "AGEB line 46 excludes coal, crude petroleum, natural gas and metal ore extraction. The closest detailed combustion category is CRF 1.A.2.i, mining excluding fuels and quarrying; that reporting group is not identical to WZ 2008 B08."@en,
+        rdfs:label "AGEB other mining and quarrying sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137
+
+
+Individual: leso:LESO_00000139
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB basic chemicals sector is an industry sector that covers manufacture of basic chemicals, fertilisers and nitrogen compounds, plastics in primary forms, and synthetic rubber in primary forms."@en,
+        obo:IAO_0000118 "Grundstoffchemie"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
+        leso:LESO_00000116 "WZ 2008 C20.1",
+        rdfs:comment "AGEB line 49 is narrower than the LESO chemicals sector (C20). CRF 1.A.2.c is the corresponding broad combustion heading. The CRF 2.B chemical industry match concerns related process emissions, not an identical WZ scope."@en,
+        rdfs:label "AGEB basic chemicals sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/leso/LESO_00000104>,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
+        skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010166>
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137
+
+
+Individual: leso:LESO_00000140
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB other chemical industry sector is an industry sector that covers manufacture of pharmaceutical products and manufacture of chemical products other than those assigned to the AGEB basic chemicals sector."@en,
+        obo:IAO_0000118 "Sonstige chemische Industrie"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
+        leso:LESO_00000116 "WZ 2008 (C20 excluding C20.1) plus C21",
+        rdfs:comment "AGEB line 50 includes C21 pharmaceuticals, which the LESO chemicals sector does not cover. It overlaps that scenario sector rather than being its equivalent or a strict subset. CRF 1.A.2.c is a related combustion heading, but its reporting scope differs."@en,
+        rdfs:label "AGEB other chemical industry sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137
+
+
+Individual: leso:LESO_00000141
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB rubber and plastics products sector is an industry sector that covers manufacture of rubber and plastics products classified in WZ 2008 division C22."@en,
+        obo:IAO_0000118 "Gummi- und Kunststoffwaren"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
+        leso:LESO_00000116 "WZ 2008 C22",
+        rdfs:comment "AGEB line 51 excludes plastics and synthetic rubber in primary forms, which belong to C20.1. The CRF mapping is to the broader industrial combustion category, not an exact product-sector match."@en,
+        rdfs:label "AGEB rubber and plastics products sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137
+
+
+Individual: leso:LESO_00000142
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB glass and ceramics sector is an industry sector that covers manufacture and processing of glass, manufacture of refractory products, manufacture of ceramic wall and floor tiles, and manufacture of other porcelain and ceramic products."@en,
+        obo:IAO_0000118 "Glas und Keramik"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
+        leso:LESO_00000116 "WZ 2008 C23.1, C23.2, C23.31, C23.4",
+        rdfs:comment "AGEB line 52 includes more than the LESO glass sector (C23.1). Bricks and other structural clay products (C23.32) are booked to line 53. CRF 1.A.2.f is the broader combustion context; CRF 2.A is a related process-emission category, not the same sector boundary."@en,
+        rdfs:label "AGEB glass and ceramics sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/leso/LESO_00000106>,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
+        skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010164>,
+        skos:narrowMatch <https://openenergyplatform.org/ontology/leso/LESO_00000119>
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137
+
+
+Individual: leso:LESO_00000143
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB stone and earth processing sector is an industry sector that covers activities in manufacture of other non-metallic mineral products not assigned to the AGEB glass and ceramics sector."@en,
+        obo:IAO_0000118 "Verarbeitung von Steinen und Erden"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
+        leso:LESO_00000116 "WZ 2008 C23 excluding C23.1, C23.2, C23.31, C23.4",
+        rdfs:comment "AGEB line 53 includes bricks and other structural clay products, cement, lime, plaster and stone processing. It is not quarrying (B08) or the full LESO building materials boundary. Together with line 52 it covers C23. CRF 2.A is an approximate process-emissions match."@en,
+        rdfs:label "AGEB stone and earth processing sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/leso/LESO_00000106>,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
+        skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010164>
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137
+
+
+Individual: leso:LESO_00000144
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB non-ferrous metals and foundries sector is an industry sector that covers manufacture and first processing of basic precious and other non-ferrous metals, and foundries for iron, steel and non-ferrous metals."@en,
+        obo:IAO_0000118 "NE-Metalle und Eisen-, Leicht-, Buntmetallgießereien"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
+        leso:LESO_00000116 "WZ 2008 C24.4, C24.5",
+        rdfs:comment "AGEB line 55 includes iron and steel casting (C24.51 and C24.52). The LESO non-ferrous metals sector is a narrower match. The scope overlaps both CRF iron and steel and non-ferrous metals combustion headings; CRF 2.C is a related process-emissions category."@en,
+        rdfs:label "AGEB non-ferrous metals and foundries sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
+        skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010167>,
+        skos:narrowMatch <https://openenergyplatform.org/ontology/leso/LESO_00000105>
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137
+
+
+Individual: leso:LESO_00000145
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB metalworking sector is an industry sector that covers manufacture of steel tubes and related products, other first processing of iron and steel, and manufacture of fabricated metal products other than machinery and equipment."@en,
+        obo:IAO_0000118 "Metallbearbeitung"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
+        leso:LESO_00000116 "WZ 2008 C24.2, C24.3, C25",
+        rdfs:comment "AGEB line 56 is distinct from primary metal production (line 54) and foundries (line 55). It spans several activities and does not have a one-to-one detailed CRF counterpart."@en,
+        rdfs:label "AGEB metalworking sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137
+
+
+Individual: leso:LESO_00000146
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB other economic branches sector is the residual industry sector that covers activities included in the AGEB industrial final energy balance and not assigned to one of its other named industrial lines."@en,
+        obo:IAO_0000118 "Sonstige Wirtschaftszweige (AGEB)"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
+        leso:LESO_00000116 "WZ 2008 remaining in-scope codes excluding B05.1, B05.2, B06, B09, C19.1, C19.2",
+        rdfs:comment "AGEB line 59 is relative to the AGEB division and its exclusions, not to the named sectors in the LESO scenario division. CRF 1.A.2.m is a related residual combustion category, but it does not define the same remainder."@en,
+        rdfs:label "AGEB other economic branches sector"@en,
+        skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137
 
 
 Class: obo:BFO_0000015

@@ -17,11 +17,12 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 ## [0.1.0] - pending first release
 
-This release candidate contains 115 LESO classes, 16 LESO individuals, one LESO annotation property, and 255 OEO seed terms.
+This release candidate contains 115 LESO classes, 26 LESO individuals, one LESO annotation property, and 255 OEO seed terms.
 The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Documented the AGEB balance line numbers and German row labels for the existing WZ-aligned industry individuals. Recorded split, partial, residual and aggregate correspondences without treating them as synonyms. Added `Metallerzeugung` as a German alternative label for the steel sector's C24.1 correspondence; no changes to sector facts or CRF mappings.
 - Revised gross fossil CO2 emission value (`LESO_00000080`) to represent a fossil CO2 emission rate before subtracting separately accounted removals, following Ariadne v1.0. Fossil-source CCS treatment is documented separately. Moved the class under quantity value and added mass-per-time, reporting-period, and CO2-topic axioms. Kept the ID and labels; no new imports or descriptor classes.
 - Documented WZ 2008 groups and classes C24.4, C24.53, and C24.54 for non-ferrous metals (`LESO_00000105`) and aligned the energy-intensive industry's aggregate code list (`LESO_00000118`) with its six LESO subsectors. Defined other industries (`LESO_00000102`) as the residual within the LESO industry division, keeping AG Energiebilanzen exclusions as reference only. Sector relationships and CRF mappings are unchanged.
 - Renamed chlorine (`LESO_00000047`) to molecular chlorine to distinguish Cl2 from the chemical element. Retained `chlorine` and `Cl2` as alternative labels and kept its ID, parent, and normal-state axiom unchanged. Replaced the definition source with ChEBI's dichlorine entry.
@@ -45,6 +46,17 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Added
 
+- `LESO_00000137` `AGEB industry sector division`: Separate WZ 2008-based reporting division for the German energy balance, distinct from the LESO scenario and CRF divisions.
+- `LESO_00000138` `AGEB other mining and quarrying sector`: Non-fuel mining and quarrying in WZ 2008 B08 (AGEB line 46).
+- `LESO_00000139` `AGEB basic chemicals sector`: Basic chemical manufacturing in C20.1 (line 49).
+- `LESO_00000140` `AGEB other chemical industry sector`: Remaining chemical manufacturing plus pharmaceuticals (line 50).
+- `LESO_00000141` `AGEB rubber and plastics products sector`: C22 product manufacturing, separate from basic polymers and rubber in primary forms (line 51).
+- `LESO_00000142` `AGEB glass and ceramics sector`: Glass and specified ceramics and refractories (line 52).
+- `LESO_00000143` `AGEB stone and earth processing sector`: Remaining non-metallic mineral manufacture in C23, including cement and lime (line 53).
+- `LESO_00000144` `AGEB non-ferrous metals and foundries sector`: Non-ferrous metal production and all C24.5 foundries, including iron and steel casting (line 55).
+- `LESO_00000145` `AGEB metalworking sector`: Steel tubes, other first processing of iron and steel, and fabricated metal products (line 56).
+- `LESO_00000146` `AGEB other economic branches sector`: Residual defined within the AGEB industrial balance and its WZ 2008 exclusions (line 59).
+- Kept the five existing WZ-aligned scenario tags for crosswalks to AGEB lines 47, 48, 54, 57, and 58. The new AGEB sectors use existing OEO CRF mapping targets; no new OEO imports or equivalence axioms.
 - `LESO_00000135` `energy transformation input value` and `LESO_00000136` `energy transformation output value`: Energy values for amounts reported on the input and output sides of energy transformation. Both use `dct:subject` to reference the transformation type without requiring a process occurrence. Carriers and accounting conventions remain row-level annotations.
 - `OEO_00050019` `energy value` and `OEO_00020003` `energy transformation`: Recorded as direct seed dependencies for the parent class and topic of the two transformation values. Both are already supplied by the pinned OEO import.
 - `LESO_00000134` `traditional bioenergy use role`: Role borne by solid biofuel used or designated for household cooking or heating with an open fire or an inefficient stove. No new import dependencies.
@@ -72,7 +84,7 @@ The local OEO import is pinned to version 2.14.0.
 - `LESO_00000105` `non-ferrous metals sector`: Scenario sector with narrower CRF mappings to aluminium, magnesium, lead, and zinc production.
 - `LESO_00000106` `non-metallic minerals sector`: Scenario aggregation covering glass, ceramics, stone, earth, and related mineral industries.
 - `LESO_00000107` `pulp and paper sector`: Scenario sector approximately aligned with the AGEB paper industry sector.
-- `LESO_00000108` `steel sector`: Scenario sector narrower than the complete AGEB metal-production category and closely mapped to CRF iron and steel production.
+- `LESO_00000108` `steel sector`: Scenario sector aligned to WZ 2008 C24.1, the code referenced by AGEB line 54, and closely mapped to CRF iron and steel production.
 - `LESO_00000109` `building retrofit`: Process in which an existing building is modified while retaining its identity, typically to improve its energy performance in long-term energy scenarios.
 - `LESO_00000110` `reporting boundary specification`: Data descriptor for stating whether an entity or category is included in or excluded from the calculation boundary of a reported value.
 - `LESO_00000111` `inclusion specification`: Reporting-boundary specification for categories included in a reported value.
