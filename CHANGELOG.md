@@ -17,7 +17,7 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 ## [0.1.0] - pending first release
 
-This release candidate contains 113 LESO classes, 16 LESO individuals, one LESO annotation property, and 253 OEO seed terms.
+This release candidate contains 115 LESO classes, 16 LESO individuals, one LESO annotation property, and 255 OEO seed terms.
 The local OEO import is pinned to version 2.14.0.
 
 ### Changed
@@ -45,6 +45,8 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Added
 
+- `LESO_00000135` `energy transformation input value` and `LESO_00000136` `energy transformation output value`: Energy values for amounts reported on the input and output sides of energy transformation. Both use `dct:subject` to reference the transformation type without requiring a process occurrence. Carriers and accounting conventions remain row-level annotations.
+- `OEO_00050019` `energy value` and `OEO_00020003` `energy transformation`: Recorded as direct seed dependencies for the parent class and topic of the two transformation values. Both are already supplied by the pinned OEO import.
 - `LESO_00000134` `traditional bioenergy use role`: Role borne by solid biofuel used or designated for household cooking or heating with an open fire or an inefficient stove. No new import dependencies.
 - `BFO_0000008` `temporal region`: Recorded as a direct seed dependency through the existing OEO import for the reporting-time context of heated building area; no separate BFO import was added.
 - `BFO_0000148` `zero-dimensional temporal region`: Recorded as a direct seed dependency through the existing OEO import for the reference time of stock quantity values; no separate BFO import was added.

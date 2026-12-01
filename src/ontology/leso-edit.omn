@@ -30,6 +30,9 @@ AnnotationProperty: dc:description
 AnnotationProperty: dct:license
 
     
+AnnotationProperty: dct:subject
+
+
 AnnotationProperty: dct:title
 
     
@@ -662,6 +665,32 @@ Class: leso:LESO_00000094
              or (oeo:OEO_00010489
                  and (oeo:OEO_00010473 some obo:UO_0000111)
                  and (oeo:OEO_00010477 some obo:UO_0000003)))
+
+
+Class: leso:LESO_00000135
+
+    Annotations:
+        dct:subject <https://openenergyplatform.org/ontology/oeo/OEO_00020003>,
+        obo:IAO_0000115 "An energy transformation input value is an energy value that reports the amount of energy counted on the input side of an energy transformation for a specified reporting scope and period."@en,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=12>,
+        rdfs:comment "Record the energy carrier or energy form, transformation type, reporting period, and accounting basis in the row annotations. This is a period amount, not a power value. The subject annotation identifies a process type without requiring that a transformation occurred."@en,
+        rdfs:label "energy transformation input value"@en
+
+    SubClassOf:
+        oeo:OEO_00050019
+
+
+Class: leso:LESO_00000136
+
+    Annotations:
+        dct:subject <https://openenergyplatform.org/ontology/oeo/OEO_00020003>,
+        obo:IAO_0000115 "An energy transformation output value is an energy value that reports the amount of energy counted on the output side of an energy transformation for a specified reporting scope and period."@en,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=12>,
+        rdfs:comment "Record the energy carrier or energy form, transformation type, reporting period, and gross or net accounting basis in the row annotations. This is a period amount, not a power value. The subject annotation identifies a process type without requiring that a transformation occurred."@en,
+        rdfs:label "energy transformation output value"@en
+
+    SubClassOf:
+        oeo:OEO_00050019
 
 
 Class: leso:LESO_00000095
