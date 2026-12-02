@@ -658,11 +658,11 @@ Individual: leso:LESO_00000103
 Individual: leso:LESO_00000104
 
     Annotations:
-        obo:IAO_0000115 "The chemicals sector is an industry sector aggregation used in long-term energy scenarios to group industrial activities involving the production of chemical substances and products."@en,
+        obo:IAO_0000115 "The chemicals sector is an industry sector aggregation of the AGEB basic chemicals sector and the AGEB other chemical industry sector, covering manufacture of chemical and pharmaceutical products in WZ 2008 divisions C20 and C21."@en,
         obo:IAO_0000118 "Chemicals"@en,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
-        leso:LESO_00000116 "WZ 2008 C20",
-        rdfs:comment "This scenario category is aligned to WZ 2008 C20. AGEB line 49 (Grundstoffchemie) covers C20.1. AGEB line 50 (Sonstige chemische Industrie) covers the rest of C20 plus C21 pharmaceuticals. The C20 grouping therefore corresponds to line 49 plus the C20 portion of line 50, not either line or the unadjusted sum. The CRF chemical industry closeMatch is approximate."@en,
+        leso:LESO_00000116 "WZ 2008 C20, C21",
+        rdfs:comment "AGEB line 49 (Grundstoffchemie) covers C20.1 and AGEB line 50 (Sonstige chemische Industrie) covers the rest of C20 plus C21 pharmaceuticals. The aggregate includes both complete lines. Scenario categories restricted to C20 are narrower. The CRF chemical industry closeMatch is approximate."@en,
         rdfs:label "chemicals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010166>
@@ -671,7 +671,10 @@ Individual: leso:LESO_00000104
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000117
+        oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00010467 leso:LESO_00000139,
+        oeo:OEO_00010467 leso:LESO_00000140,
+        oeo:OEO_00010466 leso:LESO_00000118
 
 
 Individual: leso:LESO_00000105
@@ -697,7 +700,8 @@ Individual: leso:LESO_00000105
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000117
+        oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00010466 leso:LESO_00000118
 
 
 Individual: leso:LESO_00000106
@@ -718,7 +722,9 @@ Individual: leso:LESO_00000106
     Facts:
         oeo:OEO_00000504 leso:LESO_00000117,
         oeo:OEO_00010467 leso:LESO_00000119,
-        oeo:OEO_00010467 leso:LESO_00000120
+        oeo:OEO_00010467 leso:LESO_00000120,
+        oeo:OEO_00010467 leso:LESO_00000142,
+        oeo:OEO_00010467 leso:LESO_00000143
 
 
 Individual: leso:LESO_00000107
@@ -737,7 +743,8 @@ Individual: leso:LESO_00000107
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000117
+        oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00010466 leso:LESO_00000118
 
 
 Individual: leso:LESO_00000108
@@ -757,7 +764,8 @@ Individual: leso:LESO_00000108
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000117
+        oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00010466 leso:LESO_00000118
 
 
 Individual: leso:LESO_00000119
@@ -778,7 +786,8 @@ Individual: leso:LESO_00000119
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000117
+        oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00010466 leso:LESO_00000118
 
 
 Individual: leso:LESO_00000120
@@ -799,7 +808,8 @@ Individual: leso:LESO_00000120
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000117
+        oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00010466 leso:LESO_00000118
 
 
 Individual: leso:LESO_00000118
@@ -810,8 +820,8 @@ Individual: leso:LESO_00000118
         obo:IAO_0000118 "energieintensive Industrie"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         obo:IAO_0000119 <https://www.energieintensive.de/>,
-        leso:LESO_00000116 "WZ 2008 aggregate: C17, C20, C23, C24.1, C24.4, C24.53, C24.54",
-        rdfs:comment "The Energy-Intensive Industries in Germany platform provides the six-branch grouping, not the WZ codes. No single line in the AGEB detailed balance represents this LESO aggregate. A crosswalk by WZ group uses AGEB lines 48, 49, 50, 52, 53, 54 and 55, but must exclude C21 pharmaceuticals from line 50 and C24.51 and C24.52 ferrous foundries from line 55. The aggregate is not an official WZ category or equivalent to a CRF sector."@en,
+        leso:LESO_00000116 "WZ 2008 aggregate: C17, C20, C21, C23, C24.1, C24.4, C24.53, C24.54",
+        rdfs:comment "The Energy-Intensive Industries in Germany platform provides the six-branch grouping, not the WZ codes. No single line in the AGEB detailed balance represents this LESO aggregate. A crosswalk by WZ group uses AGEB lines 48, 49, 50, 52, 53, 54 and 55, excluding C24.51 and C24.52 ferrous foundries from line 55. C21 pharmaceuticals are included through the LESO chemicals subsector. The aggregate is not an official WZ category or equivalent to a CRF sector."@en,
         rdfs:label "energy-intensive industry sector"@en
 
     Types:
@@ -866,7 +876,7 @@ Individual: leso:LESO_00000139
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
         leso:LESO_00000116 "WZ 2008 C20.1",
-        rdfs:comment "AGEB line 49 is narrower than the LESO chemicals sector (C20). CRF 1.A.2.c is the corresponding broad combustion heading. The CRF 2.B chemical industry match concerns related process emissions, not an identical WZ scope."@en,
+        rdfs:comment "AGEB line 49 (C20.1) is one of the two subsectors in the LESO chemicals sector (C20 and C21). CRF 1.A.2.c is the corresponding broad combustion heading. The CRF 2.B chemical industry match concerns related process emissions, not an identical WZ scope."@en,
         rdfs:label "AGEB basic chemicals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/leso/LESO_00000104>,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
@@ -876,7 +886,8 @@ Individual: leso:LESO_00000139
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000137
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000104
 
 
 Individual: leso:LESO_00000140
@@ -887,7 +898,7 @@ Individual: leso:LESO_00000140
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
         leso:LESO_00000116 "WZ 2008 (C20 excluding C20.1) plus C21",
-        rdfs:comment "AGEB line 50 includes C21 pharmaceuticals, which the LESO chemicals sector does not cover. It overlaps that scenario sector rather than being its equivalent or a strict subset. CRF 1.A.2.c is a related combustion heading, but its reporting scope differs."@en,
+        rdfs:comment "AGEB line 50 includes C21 pharmaceuticals, so it is not restricted to C20. Along with AGEB line 49, it is a subsector of the LESO chemicals sector. CRF 1.A.2.c is a related combustion heading, but its reporting scope differs."@en,
         rdfs:label "AGEB other chemical industry sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
@@ -895,7 +906,8 @@ Individual: leso:LESO_00000140
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000137
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000104
 
 
 Individual: leso:LESO_00000141
@@ -936,7 +948,8 @@ Individual: leso:LESO_00000142
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000137
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000106
 
 
 Individual: leso:LESO_00000143
@@ -957,7 +970,8 @@ Individual: leso:LESO_00000143
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000137
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000106
 
 
 Individual: leso:LESO_00000144
