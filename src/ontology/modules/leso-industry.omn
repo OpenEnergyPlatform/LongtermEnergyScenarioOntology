@@ -787,6 +787,7 @@ Individual: leso:LESO_00000119
 
     Facts:
         oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00010466 leso:LESO_00000106,
         oeo:OEO_00010466 leso:LESO_00000118
 
 
@@ -809,6 +810,7 @@ Individual: leso:LESO_00000120
 
     Facts:
         oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00010466 leso:LESO_00000106,
         oeo:OEO_00010466 leso:LESO_00000118
 
 

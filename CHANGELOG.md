@@ -22,6 +22,7 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Explicitly asserted `subsector of` the non-metallic minerals sector (`LESO_00000106`) on glass and building materials while retaining their links to energy-intensive industry.
 - Explicitly asserted `subsector of` the energy-intensive industry sector (`LESO_00000118`) on its six existing members: chemicals, non-ferrous metals, pulp and paper, steel, glass, and building materials. The aggregate's membership and scope are unchanged.
 - Added `has subsector` links from the non-metallic minerals sector (`LESO_00000106`) to AGEB lines 52 and 53 (`LESO_00000142` and `LESO_00000143`) and asserted the inverse `subsector of` links on both AGEB sectors. Together the two lines cover WZ 2008 C23. The existing glass and building materials links remain an alternative breakdown of C23.
 - Expanded the chemicals sector (`LESO_00000104`) from WZ 2008 C20 to C20 and C21. Added `has subsector` links to AGEB lines 49 and 50 (`LESO_00000139` and `LESO_00000140`) and asserted the inverse `subsector of` links on both AGEB sectors. The energy-intensive industry aggregate now documents C21 through its existing chemicals component. IDs, labels, CRF mappings, and OEO imports are unchanged.
