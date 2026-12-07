@@ -17,11 +17,13 @@ Every new LESO term and every new direct OEO import should be recorded in this c
 
 ## [0.1.0] - pending first release
 
-This release candidate contains 115 LESO classes, 26 LESO individuals, one LESO annotation property, and 255 OEO seed terms.
+This release candidate contains 116 LESO classes, 29 LESO individuals, one LESO annotation property, and 258 OEO seed terms.
 The local OEO import is pinned to version 2.14.0.
 
 ### Changed
 
+- Defined the existing food and tobacco, pulp and paper, steel, engineering, and vehicle construction sectors by the WZ 2008 boundaries of AGEB lines 47, 48, 54, 57, and 58, respectively. Added their AGEB division links while retaining IDs, scenario aliases, existing relationships, and CRF mappings. Matching a scenario label does not establish matching sector coverage.
+- Prefixed the English labels of 11 WZ 2008-annotated industry sectors with `AGEB`. This is a naming change only: IDs, alternative labels, definitions, mappings, and sector relationships are unchanged. The LESO residual sector remains unprefixed.
 - Explicitly asserted `subsector of` the non-metallic minerals sector (`LESO_00000106`) on glass and building materials while retaining their links to energy-intensive industry.
 - Explicitly asserted `subsector of` the energy-intensive industry sector (`LESO_00000118`) on its six existing members: chemicals, non-ferrous metals, pulp and paper, steel, glass, and building materials. The aggregate's membership and scope are unchanged.
 - Added `has subsector` links from the non-metallic minerals sector (`LESO_00000106`) to AGEB lines 52 and 53 (`LESO_00000142` and `LESO_00000143`) and asserted the inverse `subsector of` links on both AGEB sectors. Together the two lines cover WZ 2008 C23. The existing glass and building materials links remain an alternative breakdown of C23.
@@ -50,6 +52,9 @@ The local OEO import is pinned to version 2.14.0.
 
 ### Added
 
+- `LESO_00000149` `coastal and inland navigation`: Transport activity for AGEB line 64. The reporting note distinguishes fishing vessel fuel and separately booked seagoing bunkers from the activity definition.
+- `LESO_00000150` `AGEB transport sector`: Individual of OEO transport sector for the line 65 subtotal. Its `dct:subject` annotations reference the four activities for lines 61 to 64: rail, road, aviation, and coastal and inland navigation.
+- `OEO_00010285` `watercraft`: Recorded as a direct seed for the navigation activity's vehicle participant; already available in the pinned OEO import.
 - `LESO_00000137` `AGEB industry sector division`: Separate WZ 2008-based reporting division for the German energy balance, distinct from the LESO scenario and CRF divisions.
 - `LESO_00000138` `AGEB other mining and quarrying sector`: Non-fuel mining and quarrying in WZ 2008 B08 (AGEB line 46).
 - `LESO_00000139` `AGEB basic chemicals sector`: Basic chemical manufacturing in C20.1 (line 49).
@@ -60,7 +65,9 @@ The local OEO import is pinned to version 2.14.0.
 - `LESO_00000144` `AGEB non-ferrous metals and foundries sector`: Non-ferrous metal production and all C24.5 foundries, including iron and steel casting (line 55).
 - `LESO_00000145` `AGEB metalworking sector`: Steel tubes, other first processing of iron and steel, and fabricated metal products (line 56).
 - `LESO_00000146` `AGEB other economic branches sector`: Residual defined within the AGEB industrial balance and its WZ 2008 exclusions (line 59).
-- Kept the five existing WZ-aligned scenario tags for crosswalks to AGEB lines 47, 48, 54, 57, and 58. The new AGEB sectors use existing OEO CRF mapping targets; no new OEO imports or equivalence axioms.
+- `LESO_00000147` `AGEB mining, quarrying and manufacturing sector`: Industrial final energy reporting subtotal (AGEB line 60), with explicit `has subsector` and inverse `subsector of` assertions for all 14 constituent sectors (lines 46 to 59). No new OEO imports or equivalence axioms.
+- `LESO_00000148` `AGEB households and GHD sector`: AGEB line 68, the combined scope of households and GHD (lines 66 and 67). Reuses OEO household and commercial sector classes in `has subsector some` restrictions, without creating duplicate row individuals.
+- `OEO_00000128` `energy demand sector` and `OEO_00000214` `household sector`: Recorded as direct seeds for line 68; both are already available in the pinned OEO import.
 - `LESO_00000135` `energy transformation input value` and `LESO_00000136` `energy transformation output value`: Energy values for amounts reported on the input and output sides of energy transformation. Both use `dct:subject` to reference the transformation type without requiring a process occurrence. Carriers and accounting conventions remain row-level annotations.
 - `OEO_00050019` `energy value` and `OEO_00020003` `energy transformation`: Recorded as direct seed dependencies for the parent class and topic of the two transformation values. Both are already supplied by the pinned OEO import.
 - `LESO_00000134` `traditional bioenergy use role`: Role borne by solid biofuel used or designated for household cooking or heating with an open fire or an inefficient stove. No new import dependencies.

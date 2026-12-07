@@ -796,6 +796,22 @@ Individual: leso:LESO_00000123
         oeo:OEO_00000504 leso:LESO_00000121
     
     
+Individual: leso:LESO_00000148
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB households and GHD sector is an energy demand sector aggregation that covers activities assigned to private households and to commerce, trade and services in the German energy balance."@en,
+        obo:IAO_0000118 "Haushalte, Gewerbe, Handel und Dienstleistungen"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=9>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/167_2024_texte_0.pdf#page=167>,
+        rdfs:comment "AGEB line 68 is the final energy consumption subtotal for households (line 66) and GHD (line 67). GHD follows the AGEB reporting boundary, which also includes activities such as agriculture and construction; the generic OEO commercial sector is reused as a subsector type, not as an exact definition of AGEB line 67. This aggregate is not equivalent to the KSG buildings sector."@en,
+        rdfs:label "AGEB households and GHD sector"@en
+
+    Types:
+        oeo:OEO_00000128,
+        oeo:OEO_00010467 some oeo:OEO_00000214,
+        oeo:OEO_00010467 some oeo:OEO_00000405
+
+
 Class: obo:BFO_0000015
 
     

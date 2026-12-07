@@ -583,39 +583,43 @@ Individual: leso:LESO_00000117
 Individual: leso:LESO_00000100
 
     Annotations:
-        obo:IAO_0000115 "The engineering sector is an industry sector used in long-term energy scenarios to group industrial activities reported under Engineering and approximately corresponding to mechanical engineering activities."@en,
+        obo:IAO_0000115 "The AGEB engineering sector is an industry sector that covers manufacture of machinery and equipment classified in WZ 2008 division C28, excluding office machinery and equipment classified in C28.23."@en,
         obo:IAO_0000118 "Engineering"@en,
         obo:IAO_0000118 "Maschinenbau"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C28 excluding C28.23",
-        rdfs:comment "AGEB line 57 (Maschinenbau) covers WZ 2008 division 28 except class 28.23. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is machinery (CRF 1.A.2.h), which is not currently represented by a dedicated OEO individual."@en,
-        rdfs:label "engineering sector"@en,
+        rdfs:comment "This sector represents AGEB line 57 (Maschinenbau). An Engineering scenario label does not by itself establish the C28.23 exclusion. The related detailed CRF category is machinery (CRF 1.A.2.h)."@en,
+        rdfs:label "AGEB engineering sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
     Types:
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000117
+        oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000101
 
     Annotations:
-        obo:IAO_0000115 "The food and tobacco sector is an industry sector used in long-term energy scenarios to group industrial activities reported under Food and Tobacco."@en,
+        obo:IAO_0000115 "The AGEB food and tobacco sector is an industry sector that covers manufacture of food products, beverages, and tobacco products in WZ 2008 divisions C10, C11, and C12, respectively."@en,
         obo:IAO_0000118 "Food and Tobacco"@en,
         obo:IAO_0000118 "Ernährung und Tabak"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C10, C11, C12",
-        rdfs:comment "AGEB line 47 (Ernährung und Tabak) covers food, beverages and tobacco in WZ 2008 divisions C10, C11 and C12. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is food processing, beverages and tobacco (CRF 1.A.2.e), which is not currently represented by a dedicated OEO individual."@en,
-        rdfs:label "food and tobacco sector"@en,
+        rdfs:comment "This sector represents AGEB line 47. Check that a scenario's Food and Tobacco category includes beverages before reusing this sector. The related detailed CRF category is food processing, beverages and tobacco (CRF 1.A.2.e)."@en,
+        rdfs:label "AGEB food and tobacco sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
     Types:
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000117
+        oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000102
@@ -639,20 +643,22 @@ Individual: leso:LESO_00000102
 Individual: leso:LESO_00000103
 
     Annotations:
-        obo:IAO_0000115 "The vehicle construction sector is an industry sector used in long-term energy scenarios to group industrial activities reported under Vehicle Construction."@en,
+        obo:IAO_0000115 "The AGEB vehicle construction sector is an industry sector that covers manufacture of motor vehicles, trailers and semi-trailers, and of other transport equipment, as classified in WZ 2008 divisions C29 and C30."@en,
         obo:IAO_0000118 "Vehicle Construction"@en,
         obo:IAO_0000118 "Fahrzeugbau"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C29, C30",
-        rdfs:comment "AGEB line 58 (Fahrzeugbau) covers WZ 2008 divisions C29 and C30. LESO does not assert identical coverage because the scenario category is not defined by that classification. Its closest detailed CRF category is transport equipment (CRF 1.A.2.g), which is not currently represented by a dedicated OEO individual."@en,
-        rdfs:label "vehicle construction sector"@en,
+        rdfs:comment "This sector represents AGEB line 58 (Fahrzeugbau). It is not restricted to road vehicle manufacturing. The related detailed CRF category is transport equipment (CRF 1.A.2.g)."@en,
+        rdfs:label "AGEB vehicle construction sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
     Types:
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000117
+        oeo:OEO_00000504 leso:LESO_00000117,
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000104
@@ -663,7 +669,7 @@ Individual: leso:LESO_00000104
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C20, C21",
         rdfs:comment "AGEB line 49 (Grundstoffchemie) covers C20.1 and AGEB line 50 (Sonstige chemische Industrie) covers the rest of C20 plus C21 pharmaceuticals. The aggregate includes both complete lines. Scenario categories restricted to C20 are narrower. The CRF chemical industry closeMatch is approximate."@en,
-        rdfs:label "chemicals sector"@en,
+        rdfs:label "AGEB chemicals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010166>
     
@@ -687,7 +693,7 @@ Individual: leso:LESO_00000105
         obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/klassifikation-wz-2008.html>,
         leso:LESO_00000116 "WZ 2008 C24.4, C24.53, C24.54",
         rdfs:comment "AGEB line 55 (NE-Metalle und Eisen-, Leicht-, Buntmetallgießereien) covers C24.4 and all of C24.5. It is broader than the LESO boundary, which covers C24.4 and non-ferrous casting (C24.53, C24.54) but excludes iron and steel casting (C24.51, C24.52). The detailed CRF aluminium, magnesium, lead, zinc, and residual other metal industry sectors are narrower mappings of the LESO aggregate."@en,
-        rdfs:label "non-ferrous metals sector"@en,
+        rdfs:label "AGEB non-ferrous metals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010167>,
         skos:narrowMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010355>,
@@ -712,7 +718,7 @@ Individual: leso:LESO_00000106
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C23",
         rdfs:comment "The WZ 2008 C23 scope is covered by AGEB line 52 (Glas und Keramik) and line 53 (Verarbeitung von Steinen und Erden) together. Neither line alone represents the aggregate. The CRF mineral industry closeMatch does not assert the same reporting boundary or purpose."@en,
-        rdfs:label "non-metallic minerals sector"@en,
+        rdfs:label "AGEB non-metallic minerals sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010164>
 
@@ -730,13 +736,13 @@ Individual: leso:LESO_00000106
 Individual: leso:LESO_00000107
 
     Annotations:
-        obo:IAO_0000115 "The pulp and paper sector is an industry sector used in long-term energy scenarios to group industrial activities involving the production of pulp, paper, and paper products."@en,
+        obo:IAO_0000115 "The AGEB pulp and paper sector is an industry sector that covers manufacture of pulp, paper and paperboard, and of articles of paper and paperboard, in WZ 2008 division C17."@en,
         obo:IAO_0000118 "Pulp and Paper"@en,
         obo:IAO_0000118 "Papiergewerbe"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C17",
-        rdfs:comment "This scenario category approximately corresponds to AGEB line 48 (Papiergewerbe), WZ 2008 C17. Its closest detailed CRF category is pulp, paper and print (CRF 1.A.2.d), which is not currently represented by a dedicated OEO individual."@en,
-        rdfs:label "pulp and paper sector"@en,
+        rdfs:comment "This sector represents AGEB line 48 (Papiergewerbe). The related CRF pulp, paper and print category (CRF 1.A.2.d) does not define the WZ 2008 boundary."@en,
+        rdfs:label "AGEB pulp and paper sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>
 
     Types:
@@ -744,19 +750,21 @@ Individual: leso:LESO_00000107
 
     Facts:
         oeo:OEO_00000504 leso:LESO_00000117,
-        oeo:OEO_00010466 leso:LESO_00000118
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000118,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000108
 
     Annotations:
-        obo:IAO_0000115 "The steel sector is an industry sector used in long-term energy scenarios to group industrial activities involving the production and processing of steel."@en,
+        obo:IAO_0000115 "The AGEB steel sector is an industry sector that covers manufacture of basic iron, steel and ferro-alloys classified in WZ 2008 group C24.1."@en,
         obo:IAO_0000118 "Steel"@en,
         obo:IAO_0000118 "Metallerzeugung"@de,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
         leso:LESO_00000116 "WZ 2008 C24.1",
-        rdfs:comment "Both this scenario category and AGEB line 54 (Metallerzeugung) reference WZ 2008 C24.1, which includes pig iron, steel and ferroalloys. This does not establish identical scenario coverage. The CRF iron and steel production closeMatch is approximate because CRF 2.C.1 uses a process-emission boundary."@en,
-        rdfs:label "steel sector"@en,
+        rdfs:comment "This sector represents AGEB line 54 (Metallerzeugung). It includes pig iron and ferroalloys but excludes steel processing and casting assigned to other WZ groups. The CRF iron and steel production closeMatch is approximate because CRF 2.C.1 uses a process-emission boundary."@en,
+        rdfs:label "AGEB steel sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010168>
 
@@ -765,7 +773,9 @@ Individual: leso:LESO_00000108
 
     Facts:
         oeo:OEO_00000504 leso:LESO_00000117,
-        oeo:OEO_00010466 leso:LESO_00000118
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000118,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000119
@@ -778,7 +788,7 @@ Individual: leso:LESO_00000119
         obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
         leso:LESO_00000116 "WZ 2008 C23.1",
         rdfs:comment "The WZ 2008 C23.1 glass sector is only part of AGEB line 52 (Glas und Keramik), which also includes specified ceramics and refractories. The full line is not a glass-only value. The CRF mineral industry mapping is approximate because CRF uses a process-emission boundary."@en,
-        rdfs:label "glass sector"@en,
+        rdfs:label "AGEB glass sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010164>
 
@@ -801,7 +811,7 @@ Individual: leso:LESO_00000120
         obo:IAO_0000119 <https://www.destatis.de/DE/Methoden/Klassifikationen/Gueter-Wirtschaftsklassifikationen/Downloads/klassifikation-wz-2008-3100100089004-aktuell.pdf?__blob=publicationFile&v=2>,
         leso:LESO_00000116 "WZ 2008 C23 excluding C23.1",
         rdfs:comment "The documented WZ grouping spans AGEB line 53 (Verarbeitung von Steinen und Erden) and the non-glass part of line 52 (Glas und Keramik). Neither line alone matches: the C23.1 glass portion of line 52 must be excluded. The CRF mineral industry mapping remains approximate."@en,
-        rdfs:label "building materials sector"@en,
+        rdfs:label "AGEB building materials sector"@en,
         skos:broadMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010041>,
         skos:closeMatch <https://openenergyplatform.org/ontology/oeo/OEO_00010164>
 
@@ -824,7 +834,7 @@ Individual: leso:LESO_00000118
         obo:IAO_0000119 <https://www.energieintensive.de/>,
         leso:LESO_00000116 "WZ 2008 aggregate: C17, C20, C21, C23, C24.1, C24.4, C24.53, C24.54",
         rdfs:comment "The Energy-Intensive Industries in Germany platform provides the six-branch grouping, not the WZ codes. No single line in the AGEB detailed balance represents this LESO aggregate. A crosswalk by WZ group uses AGEB lines 48, 49, 50, 52, 53, 54 and 55, excluding C24.51 and C24.52 ferrous foundries from line 55. C21 pharmaceuticals are included through the LESO chemicals subsector. The aggregate is not an official WZ category or equivalent to a CRF sector."@en,
-        rdfs:label "energy-intensive industry sector"@en
+        rdfs:label "AGEB energy-intensive industry sector"@en
 
     Types:
         oeo:OEO_00000227
@@ -844,7 +854,7 @@ Individual: leso:LESO_00000137
     Annotations:
         obo:IAO_0000115 "The AGEB industry sector division is a sector division that groups economic activities for reporting industrial final energy consumption in the German energy balance."@en,
         obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
-        rdfs:comment "AGEB assigns WZ 2008 activities to energy-balance lines 46 to 59. This division is distinct from the LESO scenario industry sector division and the IPCC CRF emissions division. LESO adds the AGEB-specific groupings not already covered by WZ-aligned scenario tags; reusing a tag in a crosswalk does not assert identity between sectors in different divisions."@en,
+        rdfs:comment "AGEB assigns WZ 2008 activities to energy-balance lines 46 to 59 and reports their combined subtotal on line 60. This division is distinct from the LESO scenario industry sector division and the IPCC CRF emissions division. Reusing an AGEB industry sector in a scenario annotation does not establish that the source data follow the same reporting boundary."@en,
         rdfs:label "AGEB industry sector division"@en
 
     Types:
@@ -867,7 +877,8 @@ Individual: leso:LESO_00000138
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000137
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000139
@@ -889,7 +900,8 @@ Individual: leso:LESO_00000139
 
     Facts:
         oeo:OEO_00000504 leso:LESO_00000137,
-        oeo:OEO_00010466 leso:LESO_00000104
+        oeo:OEO_00010466 leso:LESO_00000104,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000140
@@ -909,7 +921,8 @@ Individual: leso:LESO_00000140
 
     Facts:
         oeo:OEO_00000504 leso:LESO_00000137,
-        oeo:OEO_00010466 leso:LESO_00000104
+        oeo:OEO_00010466 leso:LESO_00000104,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000141
@@ -928,7 +941,8 @@ Individual: leso:LESO_00000141
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000137
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000142
@@ -951,7 +965,8 @@ Individual: leso:LESO_00000142
 
     Facts:
         oeo:OEO_00000504 leso:LESO_00000137,
-        oeo:OEO_00010466 leso:LESO_00000106
+        oeo:OEO_00010466 leso:LESO_00000106,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000143
@@ -973,7 +988,8 @@ Individual: leso:LESO_00000143
 
     Facts:
         oeo:OEO_00000504 leso:LESO_00000137,
-        oeo:OEO_00010466 leso:LESO_00000106
+        oeo:OEO_00010466 leso:LESO_00000106,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000144
@@ -994,7 +1010,8 @@ Individual: leso:LESO_00000144
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000137
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000145
@@ -1013,7 +1030,8 @@ Individual: leso:LESO_00000145
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000137
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000147
 
 
 Individual: leso:LESO_00000146
@@ -1032,7 +1050,40 @@ Individual: leso:LESO_00000146
         oeo:OEO_00000227
 
     Facts:
-        oeo:OEO_00000504 leso:LESO_00000137
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010466 leso:LESO_00000147
+
+
+Individual: leso:LESO_00000147
+
+    Annotations:
+        obo:IAO_0000115 "The AGEB mining, quarrying and manufacturing sector is an industry sector aggregation that covers the industrial activities assigned to lines 46 to 59 of the German energy balance."@en,
+        obo:IAO_0000118 "Bergbau, Gewinnung von Steinen und Erden, Verarbeitendes Gewerbe"@de,
+        obo:IAO_0000118 "Bergbau, Gew. v. Steinen u. Erden, Verarb. Gewerbe"@de,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=20>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/167_2024_texte_0.pdf#page=167>,
+        rdfs:comment "AGEB line 60 is the industrial final energy consumption subtotal for lines 46 to 59. Its coverage follows the AGEB WZ 2008 groupings and exclusions, rather than all activities in WZ sections B and C."@en,
+        rdfs:label "AGEB mining, quarrying and manufacturing sector"@en
+
+    Types:
+        oeo:OEO_00000227
+
+    Facts:
+        oeo:OEO_00000504 leso:LESO_00000137,
+        oeo:OEO_00010467 leso:LESO_00000138,
+        oeo:OEO_00010467 leso:LESO_00000101,
+        oeo:OEO_00010467 leso:LESO_00000107,
+        oeo:OEO_00010467 leso:LESO_00000139,
+        oeo:OEO_00010467 leso:LESO_00000140,
+        oeo:OEO_00010467 leso:LESO_00000141,
+        oeo:OEO_00010467 leso:LESO_00000142,
+        oeo:OEO_00010467 leso:LESO_00000143,
+        oeo:OEO_00010467 leso:LESO_00000108,
+        oeo:OEO_00010467 leso:LESO_00000144,
+        oeo:OEO_00010467 leso:LESO_00000145,
+        oeo:OEO_00010467 leso:LESO_00000100,
+        oeo:OEO_00010467 leso:LESO_00000103,
+        oeo:OEO_00010467 leso:LESO_00000146
 
 
 Class: obo:BFO_0000015

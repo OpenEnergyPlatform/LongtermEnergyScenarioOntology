@@ -27,6 +27,9 @@ AnnotationProperty: dc:description
 AnnotationProperty: dct:license
 
 
+AnnotationProperty: dct:subject
+
+
 AnnotationProperty: dct:title
 
 
@@ -410,3 +413,36 @@ Class: leso:LESO_00000087
     SubClassOf:
         oeo:OEO_00320000,
         oeo:OEO_00040010 some oeo:OEO_00320061
+
+
+Class: leso:LESO_00000149
+
+    Annotations:
+        rdfs:label "coastal and inland navigation"@en,
+        obo:IAO_0000118 "Küsten- und Binnenschifffahrt"@de,
+        obo:IAO_0000115 "Coastal and inland navigation is transport by watercraft in coastal waters or on inland waterways."@en,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=7>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/167_2024_texte_0.pdf#page=167>,
+        rdfs:comment "This activity class corresponds to the mode reported in AGEB line 64. The AGEB row also accounts for fishing vessel fuel and excludes seagoing bunkers, which are reported separately."@en
+
+    SubClassOf:
+        oeo:OEO_00140003,
+        obo:RO_0000057 some oeo:OEO_00010285
+
+
+Individual: leso:LESO_00000150
+
+    Annotations:
+        rdfs:label "AGEB transport sector"@en,
+        obo:IAO_0000118 "Verkehr insgesamt"@de,
+        obo:IAO_0000115 "The AGEB transport sector is the transport sector whose final energy consumption is reported in line 65 of the German energy balance as the subtotal of lines 61 to 64."@en,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/2021/11/vorwort.pdf#page=8>,
+        obo:IAO_0000119 <https://ag-energiebilanzen.de/wp-content/uploads/167_2024_texte_0.pdf#page=167>,
+        dct:subject <https://openenergyplatform.org/ontology/leso/LESO_00000061>,
+        dct:subject <https://openenergyplatform.org/ontology/leso/LESO_00000062>,
+        dct:subject <https://openenergyplatform.org/ontology/leso/LESO_00000060>,
+        dct:subject <https://openenergyplatform.org/ontology/leso/LESO_00000149>,
+        rdfs:comment "The subjects identify the reporting modes in line order: rail, road, aviation, and coastal and inland navigation. These links do not assert process instances or sector parthood."@en
+
+    Types:
+        oeo:OEO_00000422
